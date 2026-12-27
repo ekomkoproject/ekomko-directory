@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -39,7 +39,7 @@
       "category": "carbon-accounting",
       "audience": "b2b",
       "pricing": "enterprise",
-      "aiPowered": false,
+      "aiPowered": true,
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Enterprise climate and carbon accounting platform",
@@ -61,6 +61,36 @@
           "ESG",
           "Обхват 3",
           "Декарбонизация"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Watershed is an enterprise sustainability platform that helps large companies measure, report and reduce their environmental impact. It brings environmental, social and governance data together in one place and gives sustainability teams a complete view of emissions across their operations and value chain, including Scope 1, 2 and 3.",
+          "For measurement, Watershed offers a large library of emission factors, benchmarks and methodologies, with visibility into how every number was calculated. Its reporting tools pre-populate data, support AI-assisted report drafting and adapt to regulatory change, while full data lineage, review workflows, peer benchmarks and transparent AI help teams stand behind the quality of their disclosures.",
+          "Beyond reporting, Watershed helps companies act: it surfaces cost savings, operational efficiencies and strategic decarbonization paths. Teams can buy into vetted clean power projects, work on decarbonizing their supply chain and forecast how changes at the material, product and company level affect their footprint. Purpose-built AI agents assist with data collection, cleaning, mapping and analysis, with human review built in."
+        ],
+        "bg": [
+          "Watershed е корпоративна платформа за устойчивост, която помага на големи компании да измерват, отчитат и намаляват своето въздействие върху околната среда. Тя обединява екологични, социални и управленски (ESG) данни на едно място и дава на екипите по устойчивост пълна картина на емисиите в дейността и веригата на стойността, включително по Обхват 1, 2 и 3.",
+          "За измерването Watershed предлага голяма библиотека с емисионни фактори, бенчмаркове и методологии, с възможност да се проследи как е изчислено всяко число. Инструментите за отчетност попълват данни автоматично, поддържат изготвяне на отчети с помощта на изкуствен интелект и се адаптират към промените в регулациите, а пълната проследимост на данните, процесите за преглед, сравненията с конкуренти и прозрачният AI помагат на екипите да гарантират качеството на своите оповестявания.",
+          "Освен отчетността, Watershed помага на компаниите да предприемат действия: платформата открива възможности за спестяване на разходи, оперативна ефективност и стратегически пътища за декарбонизация. Екипите могат да участват в проверени проекти за чиста енергия, да работят по декарбонизацията на веригата на доставки и да прогнозират как промените на ниво материал, продукт и компания влияят върху въглеродния отпечатък. Специализирани AI агенти подпомагат събирането, почистването, съпоставянето и анализа на данните, като е предвиден и човешки преглед."
+        ]
+      },
+      "features": {
+        "en": [
+          "Environmental, social and governance data brought together in one platform",
+          "Library of emission factors, benchmarks and methodologies with transparent calculations",
+          "Reporting across sustainability frameworks, including AI-assisted report drafting",
+          "Full data lineage, review workflows and peer benchmarks for reliable disclosures",
+          "AI agents that support data collection, cleaning and emission factor mapping",
+          "Decarbonization support, including vetted clean power projects and supply chain action"
+        ],
+        "bg": [
+          "Екологични, социални и управленски данни, обединени в една платформа",
+          "Библиотека с емисионни фактори, бенчмаркове и методологии с прозрачни изчисления",
+          "Отчетност по рамки за устойчивост, включително изготвяне на отчети с помощта на AI",
+          "Пълна проследимост на данните, процеси за преглед и сравнения с конкуренти за надеждни оповестявания",
+          "AI агенти, които подпомагат събирането, почистването и съпоставянето на данни с емисионни фактори",
+          "Подкрепа за декарбонизация, включително проверени проекти за чиста енергия и действия във веригата на доставки"
         ]
       }
     },
@@ -94,6 +124,36 @@
           "CSRD",
           "Изкуствен интелект"
         ]
+      },
+      "fullDescription": {
+        "en": [
+          "Persefoni is a carbon accounting and sustainability management platform used by enterprises and financial institutions. It calculates Scope 1, 2 and 3 carbon footprints for organizations of different sizes and complexities, and helps teams respond to disclosure requests from customers, investors and regulators.",
+          "The platform supports assurance-grade greenhouse gas emissions reporting aligned with major climate disclosure regulations and frameworks, with calculation methods aligned to widely trusted carbon accounting standards. For Scope 3, companies can start with spend-based estimates and move towards supplier-specific actual data as it becomes available.",
+          "Persefoni also supports decarbonization: net-zero target setting, reduction modeling and supplier engagement, as well as financed emissions measurement and analytics for financial services companies and their portfolio companies. PersefoniAI is embedded in the platform and includes a Copilot chat assistant for carbon accounting questions and anomaly detection for data sets such as electricity consumption."
+        ],
+        "bg": [
+          "Persefoni е платформа за въглеродно отчитане и управление на устойчивостта, използвана от предприятия и финансови институции. Тя изчислява въглеродния отпечатък по Обхват 1, 2 и 3 за организации с различен размер и сложност и помага на екипите да отговарят на искания за оповестяване от клиенти, инвеститори и регулатори.",
+          "Платформата поддържа отчитане на емисиите на парникови газове с качество, подходящо за заверка, съобразено с основните регулации и рамки за климатично оповестяване, като методите на изчисление следват широко признати стандарти за въглеродно отчитане. За Обхват 3 компаниите могат да започнат с оценки на база разходи и постепенно да преминат към реални данни от доставчиците, когато такива са налични.",
+          "Persefoni подпомага и декарбонизацията: поставяне на цели за нетни нулеви емисии, моделиране на намаленията и ангажиране на доставчиците, както и измерване и анализ на финансираните емисии за компании от финансовия сектор и дружествата в техните портфейли. PersefoniAI е вграден в платформата и включва чат асистент Copilot за въпроси по въглеродно отчитане и откриване на аномалии в набори от данни, например за потреблението на електроенергия."
+        ]
+      },
+      "features": {
+        "en": [
+          "Scope 1, 2 and 3 carbon footprint calculations for organizations of all sizes",
+          "Assurance-grade GHG reporting for major climate disclosure regulations",
+          "Scope 3 footprints from spend-based estimates through to supplier actuals",
+          "Net-zero target setting, reduction modeling and supplier engagement",
+          "Financed emissions measurement and analytics for financial institutions",
+          "PersefoniAI with Copilot chat assistant and anomaly detection"
+        ],
+        "bg": [
+          "Изчисляване на въглеродния отпечатък по Обхват 1, 2 и 3 за организации от всякакъв размер",
+          "Отчитане на парникови газове с качество за заверка съгласно основните регулации за климатично оповестяване",
+          "Отпечатък по Обхват 3 — от оценки на база разходи до реални данни от доставчици",
+          "Поставяне на цели за нетни нулеви емисии, моделиране на намаленията и ангажиране на доставчиците",
+          "Измерване и анализ на финансираните емисии за финансови институции",
+          "PersefoniAI с чат асистент Copilot и откриване на аномалии"
+        ]
       }
     },
     {
@@ -125,6 +185,36 @@
           "Данни в реално време",
           "API",
           "Обхват 2"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Electricity Maps is an electricity data platform that shows where electricity comes from and how carbon-intensive it is across power grids around the world. It combines historical data, live grid signals and forecasts, and its interactive map lets anyone explore production and consumption, switch between data layers and zoom into individual zones.",
+          "For sustainability teams, Electricity Maps provides granular carbon intensity data, including greenhouse gas emissions per unit of electricity consumed, that supports GHG Protocol compliant Scope 2 and Scope 3 accounting of emissions from electricity. Data centers and IT teams can use the same data to monitor and optimize their emissions, and organizations with flexible loads can shift consumption to cleaner hours using historical, real-time and forecast data delivered through the API.",
+          "The platform also serves power market professionals. Short-term forecasts of day-ahead prices, electricity mix, load and cross-border flows help energy traders, utilities, battery storage operators and industrial users plan production, hedge generation and optimize dispatch."
+        ],
+        "bg": [
+          "Electricity Maps е платформа за данни за електроенергията, която показва откъде идва електроенергията и колко въглеродно интензивна е тя в електроенергийните мрежи по света. Тя съчетава исторически данни, сигнали за мрежата в реално време и прогнози, а интерактивната ѝ карта позволява на всеки да разглежда производството и потреблението, да превключва между слоеве с данни и да разглежда отделни зони.",
+          "За екипите по устойчивост Electricity Maps предоставя детайлни данни за въглеродната интензивност, включително емисии на парникови газове за единица потребена електроенергия, които подпомагат отчитането на емисиите от електроенергия по Обхват 2 и 3 в съответствие с GHG Protocol. Центровете за данни и ИТ екипите могат да използват същите данни, за да наблюдават и оптимизират своите емисии, а организациите с гъвкаво потребление могат да го пренасочват към по-чисти часове с помощта на исторически данни, данни в реално време и прогнози, достъпни чрез API.",
+          "Платформата обслужва и професионалистите на енергийните пазари. Краткосрочните прогнози за цените „ден напред“, електроенергийния микс, товара и трансграничните потоци помагат на енергийни търговци, електроразпределителни и производствени дружества, оператори на батерийни системи за съхранение и индустриални потребители да планират производството, да хеджират генерацията и да оптимизират диспечирането."
+        ]
+      },
+      "features": {
+        "en": [
+          "Historical, real-time and forecast electricity grid data for zones worldwide",
+          "Interactive map with production and consumption views and switchable data layers",
+          "Carbon intensity data (gCO₂/kWh) for Scope 2 and Scope 3 carbon accounting",
+          "API for integrating grid and emissions data into products, dashboards and workflows",
+          "Carbon-aware flexibility: shift electricity use to cleaner hours",
+          "Short-term price and grid fundamentals forecasts for power markets"
+        ],
+        "bg": [
+          "Исторически данни, данни в реално време и прогнози за електроенергийните мрежи по света",
+          "Интерактивна карта с изгледи за производство и потребление и превключваеми слоеве с данни",
+          "Данни за въглеродната интензивност (gCO₂/kWh) за въглеродно отчитане по Обхват 2 и 3",
+          "API за интегриране на данни за мрежата и емисиите в продукти, табла и работни процеси",
+          "Гъвкавост, съобразена с въглеродните емисии: пренасочване на потреблението към по-чисти часове",
+          "Краткосрочни прогнози за цени и основни показатели на мрежата за енергийните пазари"
         ]
       }
     },
@@ -158,6 +248,36 @@
           "Умни устройства",
           "Зареждане на електромобили"
         ]
+      },
+      "fullDescription": {
+        "en": [
+          "WattTime is a nonprofit technology organization that provides electricity grid emissions data signals covering more than 200 countries and territories. Its flagship signal, the Marginal Operating Emissions Rate (MOER), describes the emissions of the power plants that respond when electricity demand changes, showing when and where using electricity causes more or fewer emissions.",
+          "The data is available with fine time granularity and in historical, real-time and forecast perspectives, and can be accessed through an API, with basic access available for free. It helps answer practical questions: when to use electricity, where to site new wind and solar projects so they displace more emissions, and which suppliers to procure from.",
+          "Because many devices such as electric vehicles, thermostats, water heaters and batteries are flexible about when they draw power from the grid, emissions signals can guide them to run during cleaner hours. Through Automated Emissions Reduction (AER), smart devices and software can use these signals to automatically shift energy use to lower-emission times."
+        ],
+        "bg": [
+          "WattTime е технологична организация с нестопанска цел, която предоставя сигнали с данни за емисиите на електроенергийните мрежи в над 200 държави и територии. Основният ѝ показател — пределният коефициент на експлоатационни емисии (MOER) — описва емисиите на електроцентралите, които реагират при промяна в търсенето на електроенергия, и показва кога и къде използването на електроенергия води до повече или по-малко емисии.",
+          "Данните са налични с висока времева детайлност и в историческа перспектива, в реално време и като прогнози, и са достъпни чрез API, като базовият достъп е безплатен. Те помагат да се отговори на практически въпроси: кога да се използва електроенергия, къде да се изграждат нови вятърни и соларни проекти, така че да изместват повече емисии, и от кои доставчици да се купува енергия.",
+          "Тъй като много устройства, като електромобили, термостати, бойлери и батерии, са гъвкави по отношение на това кога черпят енергия от мрежата, сигналите за емисиите могат да ги насочат да работят в по-чисти часове. Чрез Automated Emissions Reduction (AER) умни устройства и софтуер могат да използват тези сигнали, за да пренасочват автоматично потреблението на енергия към часове с по-ниски емисии."
+        ]
+      },
+      "features": {
+        "en": [
+          "Marginal emissions (MOER) signals showing the impact of using electricity at a given time",
+          "Coverage of more than 200 countries and territories",
+          "Historical, real-time and forecast data perspectives",
+          "API access, with basic access available for free",
+          "Automated Emissions Reduction (AER) for smart devices, EV charging and software",
+          "Insights for renewables siting and lower-emissions energy procurement"
+        ],
+        "bg": [
+          "Сигнали за пределните емисии (MOER), показващи въздействието от използването на електроенергия в даден момент",
+          "Покритие на над 200 държави и територии",
+          "Исторически данни, данни в реално време и прогнози",
+          "Достъп чрез API, като базовият достъп е безплатен",
+          "Automated Emissions Reduction (AER) за умни устройства, зареждане на електромобили и софтуер",
+          "Информация за избор на места за ВЕИ и за доставки на енергия с по-ниски емисии"
+        ]
       }
     },
     {
@@ -189,6 +309,36 @@
           "Емисионни фактори",
           "Разработчици",
           "AI съпоставяне"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Climatiq provides vetted emissions data and verified methodology that enterprises and software platforms can use to build and run carbon accounting in their own systems. Instead of adopting a separate platform, teams can connect Climatiq to their AI assistants and agents through its MCP server, or integrate it in code through the API.",
+          "Calculations run on a large emission factor database with more than one million scientifically vetted factors for spend-based and activity-based calculations, covering hundreds of regions and many economic sectors. The database is harmonized to a single schema, updated monthly and traceable to source, and Climatiq's methodology has been independently verified against standards including ISO 14067 and the GHG Protocol.",
+          "The calculations are deterministic, so the same input gives the same auditable result every time, with no black-box AI calculations. Climatiq is ISO 27001 certified and SOC 2 and GDPR compliant, and offers single sign-on and team- and project-level access management for enterprise use."
+        ],
+        "bg": [
+          "Climatiq предоставя проверени данни за емисиите и верифицирана методология, които предприятия и софтуерни платформи могат да използват, за да изграждат и управляват въглеродното си отчитане в собствените си системи. Вместо да внедряват отделна платформа, екипите могат да свържат Climatiq със своите AI асистенти и агенти чрез MCP сървъра или да го интегрират в код чрез API.",
+          "Изчисленията се основават на голяма база данни с над един милион научно проверени емисионни фактора за изчисления на база разходи и на база дейности, обхващаща стотици региони и множество икономически сектори. Базата данни е хармонизирана в единна схема, обновява се ежемесечно и е проследима до източника, а методологията на Climatiq е независимо верифицирана спрямо стандарти като ISO 14067 и GHG Protocol.",
+          "Изчисленията са детерминистични, така че един и същ вход винаги дава един и същ проверим резултат, без AI изчисления тип „черна кутия“. Climatiq е сертифициран по ISO 27001 и съответства на SOC 2 и GDPR, а за корпоративна употреба предлага единен вход (SSO) и управление на достъпа на ниво екип и проект."
+        ]
+      },
+      "features": {
+        "en": [
+          "Carbon calculation API and MCP server for AI assistants and agents",
+          "More than 1 million scientifically vetted emission factors for spend- and activity-based calculations",
+          "Coverage of 300+ regions and data from 125+ trusted datasets",
+          "Database harmonized, versioned, traceable to source and updated monthly",
+          "Deterministic, auditable calculations with methodology verified against ISO 14067 and GHG Protocol",
+          "ISO 27001 certified, SOC 2 and GDPR compliant, with SSO and access management"
+        ],
+        "bg": [
+          "API за изчисляване на въглеродни емисии и MCP сървър за AI асистенти и агенти",
+          "Над 1 милион научно проверени емисионни фактора за изчисления на база разходи и дейности",
+          "Покритие на над 300 региона и данни от над 125 надеждни набора от данни",
+          "Хармонизирана, версионирана и проследима до източника база данни с ежемесечни обновявания",
+          "Детерминистични, проверими изчисления с методология, верифицирана спрямо ISO 14067 и GHG Protocol",
+          "Сертификат ISO 27001, съответствие със SOC 2 и GDPR, SSO и управление на достъпа"
         ]
       }
     }

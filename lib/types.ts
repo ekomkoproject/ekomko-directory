@@ -2,6 +2,8 @@ export type Locale = "en" | "bg";
 
 export type Localized = Record<Locale, string>;
 
+export type LocalizedList = Record<Locale, string[]>;
+
 export type Audience = "b2b" | "consumer" | "both";
 
 export type Pricing = "free" | "freemium" | "paid" | "enterprise";
@@ -12,9 +14,10 @@ export interface Category {
 }
 
 export interface Tool {
-  /** Unique, URL-safe identifier (lowercase, hyphens). */
+  /** Unique, URL-safe identifier (lowercase, hyphens). Used in /tool/<slug> and /bg/tool/<slug>. */
   slug: string;
   name: string;
+  /** Official website of the tool. */
   url: string;
   /** Must match a Category id from the "categories" list. */
   category: string;
@@ -24,8 +27,13 @@ export interface Tool {
   /** ISO date (YYYY-MM-DD) the tool was added to the directory. */
   addedAt: string;
   tagline: Localized;
+  /** Short summary shown on the directory cards. */
   description: Localized;
-  tags: Record<Locale, string[]>;
+  tags: LocalizedList;
+  /** Optional detailed description for the tool page: 2–3 paragraphs per language. Falls back to "description". */
+  fullDescription?: LocalizedList;
+  /** Optional key benefits / features for the tool page: 5–6 bullet points per language. */
+  features?: LocalizedList;
 }
 
 export interface ToolsDatabase {

@@ -1,0 +1,277 @@
+import Link from "next/link";
+import type { Locale, Tool } from "@/lib/types";
+import { getDictionary, localePath } from "@/lib/i18n";
+import { getCategoryById, getRelatedTools } from "@/lib/tools";
+import { absoluteUrl, homePath, toolPath } from "@/lib/seo";
+import Footer from "./Footer";
+import Header from "./Header";
+import ToolCard from "./ToolCard";
+
+function formatDate(iso: string, locale: Locale) {
+  return new Intl.DateTimeFormat(locale === "bg" ? "bg-BG" : "en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(iso));
+}
+
+function hostname(url: string) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+}
+
+export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Locale }) {
+  const t = getDictionary(locale);
+  const category = getCategoryById(tool.category);
+  const home = localePath(locale);
+  const paragraphs = tool.fullDescription?.[locale]?.length ? tool.fullDescription[locale] : [tool.description[locale]];
+  const features = tool.features?.[locale] ?? [];
+  const related = getRelatedTools(tool, 3);
+  const aiLabel = tool.aiPowered ? t.aiBadge : t.aiStandard;
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: tool.name,
+    url: absoluteUrl(toolPath(locale, tool.slug)),
+    sameAs: tool.url,
+    description: paragraphs.join(" "),
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: category?.name[locale],
+    operatingSystem: "Web",
+    inLanguage: locale,
+    keywords: tool.tags[locale].join(", "),
+    ...(features.length > 0 ? { featureList: features } : {}),
+    audience: {
+      "@type": tool.audience === "consumer" ? "PeopleAudience" : "BusinessAudience",
+      audienceType: t.audiences[tool.audience],
+    },
+  };
+
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: t.breadcrumbHome, item: absoluteUrl(homePath(locale)) },
+      { "@type": "ListItem", position: 2, name: tool.name, item: absoluteUrl(toolPath(locale, tool.slug)) },
+    ],
+  };
+
+  const metaRow = "flex flex-col gap-1 border-b border-line py-3 last:border-b-0 sm:flex-row sm:items-start sm:justify-between sm:gap-4";
+  const metaLabel = "text-xs font-semibold uppercase tracking-wide text-gray-500 sm:pt-0.5";
+  const metaValue = "text-sm font-medium text-gray-900 sm:text-right";
+
+  return (
+    <>
+      <Header locale={locale} />
+      <main>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c") }}
+        />
+
+        <section className="border-b border-line bg-mist">
+          <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+            <nav aria-label="Breadcrumb" className="text-sm text-gray-600">
+              <ol className="flex flex-wrap items-center gap-2">
+                <li>
+                  <Link href={home} className="font-medium text-forest-800 hover:underline">
+                    {t.breadcrumbHome}
+                  </Link>
+                </li>
+                <li aria-hidden="true" className="text-gray-400">
+                  /
+                </li>
+                <li aria-current="page" className="text-gray-700">
+                  {tool.name}
+                </li>
+              </ol>
+            </nav>
+
+            <div className="mt-6 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-3xl">
+                <div className="flex items-center gap-4">
+                  <span
+                    aria-hidden="true"
+                    className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-forest-900 text-2xl font-semibold text-white"
+                  >
+                    {tool.name.charAt(0)}
+                  </span>
+                  <div>
+                    <h1 className="text-3xl font-semibold tracking-tight text-forest-900 sm:text-4xl">{tool.name}</h1>
+                    {category && (
+                      <p className="mt-1 text-sm font-medium text-forest-700">{category.name[locale]}</p>
+                    )}
+                  </div>
+                </div>
+                <p className="mt-5 text-lg leading-relaxed text-gray-700">{tool.tagline[locale]}</p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-forest-100 bg-white px-3 py-1 text-xs font-medium text-forest-800">
+                    {t.audiences[tool.audience]}
+                  </span>
+                  <span className="rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-gray-700">
+                    {t.pricingLabels[tool.pricing]}
+                  </span>
+                  <span
+                    className={`rounded-full px-3 py-1 text-xs font-medium ${
+                      tool.aiPowered ? "bg-forest-900 text-white" : "border border-line bg-white text-gray-700"
+                    }`}
+                  >
+                    {aiLabel}
+                  </span>
+                </div>
+              </div>
+
+              <div className="shrink-0">
+                <a
+                  href={tool.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-lg bg-forest-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-800"
+                >
+                  {t.visitOfficial}
+                  <span className="sr-only">
+                    {" "}
+                    — {tool.name} ({t.opensNewTab})
+                  </span>
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </a>
+                <p className="mt-2 text-xs text-gray-500">{hostname(tool.url)}</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px]">
+            <div>
+              <h2 className="text-2xl font-semibold tracking-tight text-forest-900">
+                {t.aboutTool} {tool.name}
+              </h2>
+              <div className="mt-4 space-y-4 leading-relaxed text-gray-700">
+                {paragraphs.map((paragraph, i) => (
+                  <p key={i}>{paragraph}</p>
+                ))}
+              </div>
+
+              {features.length > 0 && (
+                <>
+                  <h2 className="mt-10 text-2xl font-semibold tracking-tight text-forest-900">{t.featuresTitle}</h2>
+                  <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                    {features.map((feature) => (
+                      <li key={feature} className="flex gap-3 rounded-xl border border-line bg-white p-4 text-sm leading-relaxed text-gray-700">
+                        <svg
+                          viewBox="0 0 24 24"
+                          className="mt-0.5 h-5 w-5 shrink-0 text-forest-700"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2.2"
+                          aria-hidden="true"
+                        >
+                          <path d="m5 12 4.5 4.5L19 7" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+
+              <div className="mt-10">
+                <Link
+                  href={home}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-800 hover:text-forest-900 hover:underline"
+                >
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                    <path d="M19 12H5M11 6l-6 6 6 6" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                  {t.backToDirectory}
+                </Link>
+              </div>
+            </div>
+
+            <aside className="lg:sticky lg:top-24 lg:self-start">
+              <div className="rounded-2xl border border-line bg-mist p-6">
+                <h2 className="text-base font-semibold text-forest-900">{t.detailsTitle}</h2>
+                <dl className="mt-3">
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.category}</dt>
+                    <dd className={metaValue}>{category?.name[locale] ?? tool.category}</dd>
+                  </div>
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.audience}</dt>
+                    <dd className={metaValue}>{t.audiences[tool.audience]}</dd>
+                  </div>
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.pricing}</dt>
+                    <dd className={metaValue}>{t.pricingLabels[tool.pricing]}</dd>
+                  </div>
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.aiStatus}</dt>
+                    <dd className={metaValue}>{aiLabel}</dd>
+                  </div>
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.officialWebsite}</dt>
+                    <dd className={metaValue}>
+                      <a
+                        href={tool.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-forest-800 hover:underline"
+                      >
+                        {hostname(tool.url)}
+                        <span className="sr-only"> ({t.opensNewTab})</span>
+                      </a>
+                    </dd>
+                  </div>
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.addedOn}</dt>
+                    <dd className={metaValue}>
+                      <time dateTime={tool.addedAt}>{formatDate(tool.addedAt, locale)}</time>
+                    </dd>
+                  </div>
+                  {tool.tags[locale].length > 0 && (
+                    <div className="pt-3">
+                      <dt className={metaLabel}>{t.tags}</dt>
+                      <dd className="mt-2 flex flex-wrap gap-2">
+                        {tool.tags[locale].map((tag) => (
+                          <span key={tag} className="rounded-full border border-line bg-white px-2.5 py-0.5 text-xs text-gray-600">
+                            {tag}
+                          </span>
+                        ))}
+                      </dd>
+                    </div>
+                  )}
+                </dl>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        {related.length > 0 && (
+          <section className="border-t border-line bg-mist">
+            <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+              <h2 className="text-2xl font-semibold tracking-tight text-forest-900">{t.relatedTitle}</h2>
+              <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {related.map((other) => (
+                  <ToolCard key={other.slug} tool={other} category={getCategoryById(other.category)} locale={locale} />
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+      </main>
+      <Footer locale={locale} />
+    </>
+  );
+}

@@ -1,9 +1,28 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import type { Locale } from "@/lib/types";
 import { getDictionary } from "@/lib/i18n";
 
+/**
+ * Maps the current path to its English and Bulgarian equivalents, so the switcher
+ * keeps the visitor on the same page (e.g. /tool/watershed <-> /bg/tool/watershed).
+ */
+export function localizedPaths(pathname: string | null): Record<Locale, string> {
+  const path = (pathname ?? "/").replace(/\/+$/, "") || "/";
+  const toolMatch = path.match(/^\/(?:bg\/)?tool\/([^/]+)$/);
+  if (toolMatch) {
+    const slug = toolMatch[1];
+    return { en: `/tool/${slug}`, bg: `/bg/tool/${slug}` };
+  }
+  return { en: "/", bg: "/bg" };
+}
+
 export default function LanguageSwitcher({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
+  const pathname = usePathname();
+  const paths = localizedPaths(pathname);
   const base = "rounded-md px-2.5 py-1 text-sm font-semibold transition-colors";
   const active = "bg-forest-900 text-white";
   const inactive = "text-forest-900 hover:bg-forest-50";
@@ -14,7 +33,7 @@ export default function LanguageSwitcher({ locale }: { locale: Locale }) {
       className="flex items-center gap-0.5 rounded-lg border border-line bg-white p-0.5"
     >
       <Link
-        href="/"
+        href={paths.en}
         hrefLang="en"
         lang="en"
         aria-current={locale === "en" ? "true" : undefined}
@@ -26,7 +45,7 @@ export default function LanguageSwitcher({ locale }: { locale: Locale }) {
         /
       </span>
       <Link
-        href="/bg"
+        href={paths.bg}
         hrefLang="bg"
         lang="bg"
         aria-current={locale === "bg" ? "true" : undefined}
