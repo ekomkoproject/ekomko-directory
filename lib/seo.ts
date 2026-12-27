@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "./types";
 import { getDictionary } from "./i18n";
+import { getInfoPageContent } from "./infoPages";
 import { getCategoryById, getToolBySlug } from "./tools";
 
 export const SITE_URL = "https://ekomko.com";
@@ -15,6 +16,12 @@ export function toolPath(locale: Locale, slug: string): string {
 
 export function submitPath(locale: Locale): string {
   return locale === "bg" ? "/bg/submit" : "/submit";
+}
+
+export type InfoPageSlug = "about" | "privacy" | "terms";
+
+export function infoPagePath(locale: Locale, page: InfoPageSlug): string {
+  return locale === "bg" ? "/bg/" + page : "/" + page;
 }
 
 export function absoluteUrl(path: string): string {
@@ -84,6 +91,38 @@ export function toolMetadata(locale: Locale, slug: string): Metadata {
       card: "summary",
       title,
       description,
+    },
+  };
+}
+
+/** Metadata for the informational and legal pages (About, Privacy, Terms). */
+export function infoPageMetadata(page: InfoPageSlug, locale: Locale): Metadata {
+  const content = getInfoPageContent(page, locale);
+  const canonical = absoluteUrl(infoPagePath(locale, page));
+  const languages = {
+    en: absoluteUrl(infoPagePath("en", page)),
+    bg: absoluteUrl(infoPagePath("bg", page)),
+    "x-default": absoluteUrl(infoPagePath("en", page)),
+  };
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: content.metaTitle,
+    description: content.metaDescription,
+    alternates: { canonical, languages },
+    openGraph: {
+      title: content.metaTitle,
+      description: content.metaDescription,
+      url: canonical,
+      siteName: "Ekomko",
+      locale: locale === "bg" ? "bg_BG" : "en_US",
+      alternateLocale: locale === "bg" ? ["en_US"] : ["bg_BG"],
+      type: "website",
+    },
+    twitter: {
+      card: "summary",
+      title: content.metaTitle,
+      description: content.metaDescription,
     },
   };
 }

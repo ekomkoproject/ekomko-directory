@@ -33,8 +33,16 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
   const related = getRelatedTools(tool, 3);
   const aiLabel = tool.aiPowered ? t.aiBadge : t.aiStandard;
   const isFeatured = tool.featured === true;
-  // Featured listings get a direct DoFollow link; other listings are marked nofollow.
-  const externalRel = isFeatured ? "noopener noreferrer" : "noopener noreferrer nofollow";
+  // Affiliate link (if set) takes precedence and is marked sponsored.
+  // Otherwise: featured listings get a direct DoFollow link; other listings are marked nofollow.
+  const affiliateUrl = tool.affiliateUrl?.trim() ?? "";
+  const hasAffiliate = affiliateUrl.length > 0;
+  const externalHref = hasAffiliate ? affiliateUrl : tool.url;
+  const externalRel = hasAffiliate
+    ? "sponsored noopener noreferrer"
+    : isFeatured
+      ? "noopener noreferrer"
+      : "noopener noreferrer nofollow";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -143,7 +151,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
 
               <div className="shrink-0">
                 <a
-                  href={tool.url}
+                  href={externalHref}
                   target="_blank"
                   rel={externalRel}
                   className="inline-flex items-center gap-2 rounded-lg bg-forest-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-800"
@@ -235,7 +243,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                     <dt className={metaLabel}>{t.officialWebsite}</dt>
                     <dd className={metaValue}>
                       <a
-                        href={tool.url}
+                        href={externalHref}
                         target="_blank"
                         rel={externalRel}
                         className="text-forest-800 hover:underline"

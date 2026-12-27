@@ -130,6 +130,10 @@ export const dictionary = {
     aboutText:
       "Ekomko is a bilingual directory of digital tools, SaaS and AI applications in sustainability, energy efficiency and eco-optimization. New tools are added regularly for both businesses and consumers.",
     footerNote: "Directory of sustainable digital tools, SaaS and AI applications.",
+    footerAbout: "About",
+    footerPrivacy: "Privacy Policy",
+    footerTerms: "Terms & Affiliate Disclosure",
+    footerLinksLabel: "Information",
     footerRights: "All rights reserved.",
     lastUpdated: "Database updated",
   },
@@ -259,6 +263,10 @@ export const dictionary = {
     aboutText:
       "Ekomko е двуезична директория с дигитални инструменти, SaaS и AI приложения в сферата на устойчивото развитие, енергийната ефективност и еко-оптимизацията. Редовно добавяме нови инструменти както за бизнеса, така и за потребителите.",
     footerNote: "Директория за устойчиви дигитални инструменти, SaaS и AI приложения.",
+    footerAbout: "За нас",
+    footerPrivacy: "Политика за поверителност",
+    footerTerms: "Общи условия",
+    footerLinksLabel: "Информация",
     footerRights: "Всички права запазени.",
     lastUpdated: "Базата данни е обновена на",
   },

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "../globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { getDictionary } from "@/lib/i18n";
 
 const t = getDictionary("en");
@@ -25,7 +26,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-white font-sans text-gray-800 antialiased">{children}</body>
+      <body className="min-h-screen bg-white font-sans text-gray-800 antialiased">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

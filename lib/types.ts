@@ -19,6 +19,8 @@ export interface Tool {
   name: string;
   /** Official website of the tool. */
   url: string;
+  /** Optional affiliate (partner) link. When non-empty, the tool page's outbound links open it (rel="sponsored noopener noreferrer") instead of "url". */
+  affiliateUrl?: string;
   /** Must match a Category id from the "categories" list. */
   category: string;
   audience: Audience;

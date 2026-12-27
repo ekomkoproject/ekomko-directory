@@ -41,6 +41,7 @@
       "pricing": "enterprise",
       "aiPowered": true,
       "featured": false,
+      "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Enterprise climate and carbon accounting platform",
@@ -104,6 +105,7 @@
       "pricing": "freemium",
       "aiPowered": true,
       "featured": false,
+      "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "AI-powered carbon accounting and climate disclosure SaaS",
@@ -167,6 +169,7 @@
       "pricing": "freemium",
       "aiPowered": false,
       "featured": false,
+      "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Real-time global electricity grid carbon intensity data and API",
@@ -230,6 +233,7 @@
       "pricing": "freemium",
       "aiPowered": true,
       "featured": false,
+      "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Automated Emissions Reduction and real-time marginal emissions intelligence",
@@ -293,6 +297,7 @@
       "pricing": "freemium",
       "aiPowered": true,
       "featured": false,
+      "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Carbon calculation API with AI-assisted emission factor mapping",

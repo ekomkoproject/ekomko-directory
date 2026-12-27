@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl, homePath, submitPath, toolPath } from "@/lib/seo";
+import { absoluteUrl, homePath, infoPagePath, submitPath, toolPath, type InfoPageSlug } from "@/lib/seo";
 import { getDatabaseMeta, getTools } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -33,6 +33,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       alternates: { languages: submitLanguages },
     });
+  }
+
+  for (const page of ["about", "privacy", "terms"] as InfoPageSlug[]) {
+    const languages = {
+      en: absoluteUrl(infoPagePath("en", page)),
+      bg: absoluteUrl(infoPagePath("bg", page)),
+      "x-default": absoluteUrl(infoPagePath("en", page)),
+    };
+    for (const locale of ["en", "bg"] as const) {
+      entries.push({
+        url: absoluteUrl(infoPagePath(locale, page)),
+        lastModified: new Date(updatedAt),
+        changeFrequency: "yearly",
+        priority: 0.4,
+        alternates: { languages },
+      });
+    }
   }
 
   for (const tool of getTools()) {

@@ -1,5 +1,7 @@
+import Link from "next/link";
 import type { Locale } from "@/lib/types";
 import { getDictionary } from "@/lib/i18n";
+import { infoPagePath } from "@/lib/seo";
 import { getDatabaseMeta } from "@/lib/tools";
 
 export default function Footer({ locale }: { locale: Locale }) {
@@ -19,6 +21,23 @@ export default function Footer({ locale }: { locale: Locale }) {
           <p className="font-semibold text-forest-900">ekomko.com</p>
           <p className="mt-1">{t.footerNote}</p>
         </div>
+        <nav aria-label={t.footerLinksLabel} className="sm:text-center">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {(
+              [
+                ["about", t.footerAbout],
+                ["privacy", t.footerPrivacy],
+                ["terms", t.footerTerms],
+              ] as const
+            ).map(([page, label]) => (
+              <li key={page}>
+                <Link href={infoPagePath(locale, page)} className="font-medium text-forest-800 hover:text-forest-900 hover:underline">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <div className="sm:text-right">
           <p>
             {t.lastUpdated}: {date}
