@@ -6,7 +6,8 @@ Bilingual (English / Bulgarian) directory of digital tools, SaaS and AI applicat
 - Bulgarian: `/bg`
 - Tool pages (English): `/tool/<slug>` (e.g. `/tool/watershed`)
 - Tool pages (Bulgarian): `/bg/tool/<slug>` (e.g. `/bg/tool/watershed`)
-- Language switcher (EN / BG) in the top-right header; on a tool page it switches to the same tool in the other language.
+- Submit pages: `/submit` (English) and `/bg/submit` (Bulgarian), linked from the “+ Submit Tool” / “+ Добави софтуер” button in the top-right header.
+- Language switcher (EN / BG) in the top-right header; on a tool page it switches to the same tool in the other language, and on a submit page it switches between `/submit` and `/bg/submit`.
 - `/sitemap.xml` and `/robots.txt` are generated automatically for `https://ekomko.com` and list all pages in both languages.
 
 Live site: [https://ekomko.com](https://ekomko.com)
@@ -33,6 +34,7 @@ All tools live in `data/tools.json`. To add a tool, append an object to the `too
   "audience": "b2b",
   "pricing": "freemium",
   "aiPowered": true,
+  "featured": false,
   "addedAt": "2026-12-28",
   "tagline": { "en": "Short English tagline", "bg": "Кратко описание на български" },
   "description": {
@@ -79,6 +81,7 @@ Field values:
 - `audience`: `b2b`, `consumer` or `both`.
 - `pricing`: `free`, `freemium`, `paid` or `enterprise`.
 - `aiPowered`: `true` or `false`.
+- `featured`: `true` or `false` (default `false`). Tools with `featured: true` (paid Featured Listing) are always pinned at the top of the directory, keeping the alphabetical order within the featured and non-featured groups. They show a “Featured” (EN) / “Препоръчан” (BG) badge and a dark-green highlight border on the card and the tool page, and their official website link on the tool page is DoFollow (`rel="noopener noreferrer"`). Non-featured tools use `rel="noopener noreferrer nofollow"`.
 - `addedAt`: ISO date (`YYYY-MM-DD`); shown on the tool page and used as `lastModified` in the sitemap.
 - `description`: short summary for the directory card.
 - `fullDescription` (recommended): 2–3 paragraphs per language for the tool page. If omitted, the tool page shows `description` instead.
@@ -86,16 +89,24 @@ Field values:
 
 After editing, update `updatedAt` at the top of the file, then commit and push to `main` — Vercel rebuilds and deploys automatically.
 
+## Tool submissions
+
+The submit pages present two plans — **Standard Listing** (Free: standard review and listing within 14 days) and **Featured Listing** (€49 one-time: published within 24 hours, “Featured” badge, pinned at the top, direct DoFollow link) — and a form with 8 required fields: software name, official website, short description, category, audience, pricing model, plan and contact email.
+
+The form (`components/SubmitForm.tsx`) sends the submission to the [Web3Forms](https://web3forms.com) API (`POST https://api.web3forms.com/submit`, JSON) with the fields `access_key`, `subject`, `from_name`, `botcheck` (honeypot), `software_name`, `website_url`, `short_description`, `category`, `audience`, `pricing_model`, `plan`, `contact_email` and `locale`. After a successful submission it shows a localized confirmation; for the Featured plan it states that a payment link will be sent to the provided email within 24 hours. Approved Featured tools are added to `data/tools.json` with `"featured": true`.
+
 ## Project structure
 
 ```
 app/(en)/                  English root layout and home page (/)
 app/(en)/tool/[slug]/      English tool pages (/tool/<slug>)
+app/(en)/submit/           English submit page (/submit)
 app/bg/                    Bulgarian root layout and home page (/bg)
 app/bg/tool/[slug]/        Bulgarian tool pages (/bg/tool/<slug>)
-app/sitemap.ts             Dynamic sitemap.xml (home + all tool pages, EN and BG, hreflang alternates)
+app/bg/submit/             Bulgarian submit page (/bg/submit)
+app/sitemap.ts             Dynamic sitemap.xml (home + submit + all tool pages, EN and BG, hreflang alternates)
 app/robots.ts              robots.txt pointing to the sitemap
-components/                Header, LanguageSwitcher, HomePage, Directory (search + filters), ToolCard, ToolDetail, Footer
+components/                Header, LanguageSwitcher, HomePage, Directory (search + filters), ToolCard, ToolDetail, SubmitForm, Footer
 data/tools.json            Tool database (categories + tools, bilingual texts)
 lib/                       Types, data access, UI translations (i18n), SEO helpers (URLs, tool metadata)
 ```

@@ -7,8 +7,14 @@ export function getCategories(): Category[] {
   return database.categories;
 }
 
+/**
+ * All tools sorted alphabetically by name, with featured tools always pinned at the top.
+ * The alphabetical order is preserved within the featured and non-featured groups.
+ */
 export function getTools(): Tool[] {
-  return [...database.tools].sort((a, b) => a.name.localeCompare(b.name));
+  return [...database.tools].sort(
+    (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || a.name.localeCompare(b.name),
+  );
 }
 
 export function getToolBySlug(slug: string): Tool | undefined {

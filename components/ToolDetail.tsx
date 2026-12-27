@@ -32,6 +32,9 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
   const features = tool.features?.[locale] ?? [];
   const related = getRelatedTools(tool, 3);
   const aiLabel = tool.aiPowered ? t.aiBadge : t.aiStandard;
+  const isFeatured = tool.featured === true;
+  // Featured listings get a direct DoFollow link; other listings are marked nofollow.
+  const externalRel = isFeatured ? "noopener noreferrer" : "noopener noreferrer nofollow";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -78,7 +81,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c") }}
         />
 
-        <section className="border-b border-line bg-mist">
+        <section className={`border-b bg-mist ${isFeatured ? "border-forest-800" : "border-line"}`}>
           <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
             <nav aria-label="Breadcrumb" className="text-sm text-gray-600">
               <ol className="flex flex-wrap items-center gap-2">
@@ -114,6 +117,14 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 </div>
                 <p className="mt-5 text-lg leading-relaxed text-gray-700">{tool.tagline[locale]}</p>
                 <div className="mt-5 flex flex-wrap gap-2">
+                  {isFeatured && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-forest-800 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
+                      <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden="true">
+                        <path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z" />
+                      </svg>
+                      {t.featuredBadge}
+                    </span>
+                  )}
                   <span className="rounded-full border border-forest-100 bg-white px-3 py-1 text-xs font-medium text-forest-800">
                     {t.audiences[tool.audience]}
                   </span>
@@ -134,7 +145,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 <a
                   href={tool.url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={externalRel}
                   className="inline-flex items-center gap-2 rounded-lg bg-forest-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-800"
                 >
                   {t.visitOfficial}
@@ -201,7 +212,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
             </div>
 
             <aside className="lg:sticky lg:top-24 lg:self-start">
-              <div className="rounded-2xl border border-line bg-mist p-6">
+              <div className={`rounded-2xl border bg-mist p-6 ${isFeatured ? "border-forest-800 ring-1 ring-forest-800" : "border-line"}`}>
                 <h2 className="text-base font-semibold text-forest-900">{t.detailsTitle}</h2>
                 <dl className="mt-3">
                   <div className={metaRow}>
@@ -226,7 +237,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                       <a
                         href={tool.url}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel={externalRel}
                         className="text-forest-800 hover:underline"
                       >
                         {hostname(tool.url)}

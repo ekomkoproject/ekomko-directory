@@ -1,5 +1,7 @@
+import Link from "next/link";
 import type { Locale } from "@/lib/types";
 import { getDictionary, localePath } from "@/lib/i18n";
+import { submitPath } from "@/lib/seo";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 
@@ -12,7 +14,7 @@ export default function Header({ locale }: { locale: Locale }) {
     <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Logo locale={locale} />
-        <div className="flex items-center gap-6">
+        <div className="flex items-center gap-3 sm:gap-6">
           <nav className="hidden items-center gap-6 md:flex" aria-label="Main">
             <a href={`${home}#directory`} className={link}>
               {t.navDirectory}
@@ -24,6 +26,12 @@ export default function Header({ locale }: { locale: Locale }) {
               {t.navAbout}
             </a>
           </nav>
+          <Link
+            href={submitPath(locale)}
+            className="inline-flex shrink-0 items-center whitespace-nowrap rounded-lg bg-forest-900 px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-forest-800 sm:px-3.5"
+          >
+            {t.navSubmit}
+          </Link>
           <LanguageSwitcher locale={locale} />
         </div>
       </div>

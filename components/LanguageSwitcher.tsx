@@ -7,10 +7,14 @@ import { getDictionary } from "@/lib/i18n";
 
 /**
  * Maps the current path to its English and Bulgarian equivalents, so the switcher
- * keeps the visitor on the same page (e.g. /tool/watershed <-> /bg/tool/watershed).
+ * keeps the visitor on the same page (e.g. /tool/watershed <-> /bg/tool/watershed,
+ * /submit <-> /bg/submit).
  */
 export function localizedPaths(pathname: string | null): Record<Locale, string> {
   const path = (pathname ?? "/").replace(/\/+$/, "") || "/";
+  if (path === "/submit" || path === "/bg/submit") {
+    return { en: "/submit", bg: "/bg/submit" };
+  }
   const toolMatch = path.match(/^\/(?:bg\/)?tool\/([^/]+)$/);
   if (toolMatch) {
     const slug = toolMatch[1];

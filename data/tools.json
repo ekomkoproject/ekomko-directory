@@ -40,6 +40,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
+      "featured": false,
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Enterprise climate and carbon accounting platform",
@@ -102,6 +103,7 @@
       "audience": "b2b",
       "pricing": "freemium",
       "aiPowered": true,
+      "featured": false,
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "AI-powered carbon accounting and climate disclosure SaaS",
@@ -164,6 +166,7 @@
       "audience": "both",
       "pricing": "freemium",
       "aiPowered": false,
+      "featured": false,
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Real-time global electricity grid carbon intensity data and API",
@@ -226,6 +229,7 @@
       "audience": "both",
       "pricing": "freemium",
       "aiPowered": true,
+      "featured": false,
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Automated Emissions Reduction and real-time marginal emissions intelligence",
@@ -288,6 +292,7 @@
       "audience": "b2b",
       "pricing": "freemium",
       "aiPowered": true,
+      "featured": false,
       "addedAt": "2026-12-27",
       "tagline": {
         "en": "Carbon calculation API with AI-assisted emission factor mapping",

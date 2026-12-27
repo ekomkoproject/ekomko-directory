@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl, homePath, toolPath } from "@/lib/seo";
+import { absoluteUrl, homePath, submitPath, toolPath } from "@/lib/seo";
 import { getDatabaseMeta, getTools } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -18,6 +18,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: locale === "en" ? 1 : 0.9,
     alternates: { languages: homeLanguages },
   }));
+
+  const submitLanguages = {
+    en: absoluteUrl(submitPath("en")),
+    bg: absoluteUrl(submitPath("bg")),
+    "x-default": absoluteUrl(submitPath("en")),
+  };
+
+  for (const locale of ["en", "bg"] as const) {
+    entries.push({
+      url: absoluteUrl(submitPath(locale)),
+      lastModified: new Date(updatedAt),
+      changeFrequency: "monthly",
+      priority: 0.6,
+      alternates: { languages: submitLanguages },
+    });
+  }
 
   for (const tool of getTools()) {
     const languages = {

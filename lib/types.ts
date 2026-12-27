@@ -24,6 +24,8 @@ export interface Tool {
   audience: Audience;
   pricing: Pricing;
   aiPowered: boolean;
+  /** Featured (paid priority) listing: pinned at the top of the directory with a "Featured" / "Препоръчан" badge and a DoFollow link to the official website. Defaults to false. */
+  featured?: boolean;
   /** ISO date (YYYY-MM-DD) the tool was added to the directory. */
   addedAt: string;
   tagline: Localized;
