@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27",
+  "categories": [
+    {
+      "id": "carbon-accounting",
+      "name": {
+        "en": "Carbon Accounting",
+        "bg": "Въглеродно отчитане"
+      }
+    },
+    {
+      "id": "esg-reporting",
+      "name": {
+        "en": "ESG & Reporting",
+        "bg": "ESG и отчетност"
+      }
+    },
+    {
+      "id": "energy-management",
+      "name": {
+        "en": "Energy Management",
+        "bg": "Енергиен мениджмънт"
+      }
+    },
+    {
+      "id": "green-cloud-it",
+      "name": {
+        "en": "Green Cloud & IT",
+        "bg": "Зелен облак и ИТ"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "slug": "watershed",
+      "name": "Watershed",
+      "url": "https://watershed.com",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": false,
+      "addedAt": "2026-12-27",
+      "tagline": {
+        "en": "Enterprise climate and carbon accounting platform",
+        "bg": "Корпоративна платформа за климатично и въглеродно отчитане"
+      },
+      "description": {
+        "en": "Watershed helps large companies measure, report and reduce their carbon footprint. It brings together emissions data across Scopes 1, 2 and 3, supports climate disclosures and helps teams plan and track decarbonization actions across their operations and supply chain.",
+        "bg": "Watershed помага на големи компании да измерват, отчитат и намаляват своя въглероден отпечатък. Платформата обединява данни за емисиите по Обхват 1, 2 и 3, подпомага климатичното оповестяване и позволява на екипите да планират и проследяват мерки за декарбонизация в дейността и веригата на доставки."
+      },
+      "tags": {
+        "en": [
+          "Carbon accounting",
+          "ESG",
+          "Scope 3",
+          "Decarbonization"
+        ],
+        "bg": [
+          "Въглеродно отчитане",
+          "ESG",
+          "Обхват 3",
+          "Декарбонизация"
+        ]
+      }
+    },
+    {
+      "slug": "persefoni",
+      "name": "Persefoni",
+      "url": "https://www.persefoni.com",
+      "category": "esg-reporting",
+      "audience": "b2b",
+      "pricing": "freemium",
+      "aiPowered": true,
+      "addedAt": "2026-12-27",
+      "tagline": {
+        "en": "AI-powered carbon accounting and climate disclosure SaaS",
+        "bg": "SaaS с изкуствен интелект за въглеродно отчитане и климатично оповестяване"
+      },
+      "description": {
+        "en": "Persefoni is a climate management and carbon accounting platform for enterprises and financial institutions. It calculates greenhouse gas emissions, uses AI to streamline data collection and mapping, and supports disclosure under frameworks and regulations such as the GHG Protocol, CSRD and ISSB.",
+        "bg": "Persefoni е платформа за управление на климата и въглеродно отчитане за предприятия и финансови институции. Тя изчислява емисиите на парникови газове, използва изкуствен интелект за улесняване на събирането и съпоставянето на данни и подпомага оповестяването съгласно рамки и регулации като GHG Protocol, CSRD и ISSB."
+      },
+      "tags": {
+        "en": [
+          "Carbon accounting",
+          "Climate disclosure",
+          "CSRD",
+          "AI"
+        ],
+        "bg": [
+          "Въглеродно отчитане",
+          "Климатично оповестяване",
+          "CSRD",
+          "Изкуствен интелект"
+        ]
+      }
+    },
+    {
+      "slug": "electricity-maps",
+      "name": "Electricity Maps",
+      "url": "https://www.electricitymaps.com",
+      "category": "energy-management",
+      "audience": "both",
+      "pricing": "freemium",
+      "aiPowered": false,
+      "addedAt": "2026-12-27",
+      "tagline": {
+        "en": "Real-time global electricity grid carbon intensity data and API",
+        "bg": "Данни и API в реално време за въглеродната интензивност на електроенергийните мрежи по света"
+      },
+      "description": {
+        "en": "Electricity Maps shows where electricity comes from and how carbon-intensive it is, hour by hour, for grids around the world. Individuals can explore the live map and app, while businesses use the API and data products to track Scope 2 emissions and shift consumption to cleaner hours.",
+        "bg": "Electricity Maps показва откъде идва електроенергията и колко въглеродно интензивна е тя, час по час, за електроенергийните мрежи по света. Потребителите могат да разглеждат картата и приложението на живо, а бизнесът използва API и данните, за да проследява емисиите по Обхват 2 и да пренасочва потреблението към по-чисти часове."
+      },
+      "tags": {
+        "en": [
+          "Grid carbon intensity",
+          "Real-time data",
+          "API",
+          "Scope 2"
+        ],
+        "bg": [
+          "Въглеродна интензивност на мрежата",
+          "Данни в реално време",
+          "API",
+          "Обхват 2"
+        ]
+      }
+    },
+    {
+      "slug": "watttime",
+      "name": "WattTime",
+      "url": "https://watttime.org",
+      "category": "energy-management",
+      "audience": "both",
+      "pricing": "freemium",
+      "aiPowered": true,
+      "addedAt": "2026-12-27",
+      "tagline": {
+        "en": "Automated Emissions Reduction and real-time marginal emissions intelligence",
+        "bg": "Автоматизирано намаляване на емисиите и данни в реално време за пределните емисии"
+      },
+      "description": {
+        "en": "WattTime, a nonprofit tech organization, provides real-time and forecast marginal emissions data that shows when electricity on the grid is cleaner or dirtier. Through Automated Emissions Reduction (AER), smart devices, EV chargers and software automatically shift energy use to lower-emission times.",
+        "bg": "WattTime е организация с нестопанска цел в сферата на технологиите, която предоставя данни в реално време и прогнози за пределните емисии, показващи кога електроенергията в мрежата е по-чиста или по-замърсяваща. Чрез Automated Emissions Reduction (AER) умни устройства, зарядни станции за електромобили и софтуер автоматично пренасочват потреблението на енергия към часове с по-ниски емисии."
+      },
+      "tags": {
+        "en": [
+          "Marginal emissions",
+          "AER",
+          "Smart devices",
+          "EV charging"
+        ],
+        "bg": [
+          "Пределни емисии",
+          "AER",
+          "Умни устройства",
+          "Зареждане на електромобили"
+        ]
+      }
+    },
+    {
+      "slug": "climatiq",
+      "name": "Climatiq",
+      "url": "https://www.climatiq.io",
+      "category": "green-cloud-it",
+      "audience": "b2b",
+      "pricing": "freemium",
+      "aiPowered": true,
+      "addedAt": "2026-12-27",
+      "tagline": {
+        "en": "Carbon calculation API with AI-assisted emission factor mapping",
+        "bg": "API за изчисляване на въглеродни емисии с AI съпоставяне на емисионни фактори"
+      },
+      "description": {
+        "en": "Climatiq offers a carbon calculation API and a large, audited database of emission factors, so software companies and enterprises can embed carbon estimates into their own products and workflows. AI-assisted mapping helps match activities, purchases and procurement data to the right emission factors.",
+        "bg": "Climatiq предлага API за изчисляване на въглеродни емисии и голяма, проверена база данни с емисионни фактори, така че софтуерните компании и предприятията да вграждат оценки на въглеродните емисии в собствените си продукти и процеси. Съпоставянето с помощта на изкуствен интелект помага дейности, покупки и данни за доставки да бъдат свързани с правилните емисионни фактори."
+      },
+      "tags": {
+        "en": [
+          "Carbon API",
+          "Emission factors",
+          "Developers",
+          "AI mapping"
+        ],
+        "bg": [
+          "API за въглеродни емисии",
+          "Емисионни фактори",
+          "Разработчици",
+          "AI съпоставяне"
+        ]
+      }
+    }
+  ]
+}
