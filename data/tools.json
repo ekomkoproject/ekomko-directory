@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "categories": [
     {
       "id": "carbon-accounting",
@@ -349,6 +349,994 @@
           "Хармонизирана, версионирана и проследима до източника база данни с ежемесечни обновявания",
           "Детерминистични, проверими изчисления с методология, верифицирана спрямо ISO 14067 и GHG Protocol",
           "Сертификат ISO 27001, съответствие със SOC 2 и GDPR, SSO и управление на достъпа"
+        ]
+      }
+    },
+    {
+      "slug": "plan-a",
+      "name": "Plan A",
+      "url": "https://plana.earth",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Certified carbon accounting and decarbonisation software for businesses",
+        "bg": "Сертифициран софтуер за въглеродно отчитане и декарбонизация на бизнеса"
+      },
+      "description": {
+        "en": "Plan A helps companies measure, report and reduce their carbon footprint on one platform. It combines GHG Protocol compliant carbon accounting, carbon and ESG reporting, and decarbonisation planning with target setting.",
+        "bg": "Plan A помага на компаниите да измерват, отчитат и намаляват въглеродния си отпечатък в една платформа. Тя съчетава въглеродно отчитане в съответствие с GHG Protocol, въглеродна и ESG отчетност и планиране на декарбонизацията с поставяне на цели."
+      },
+      "tags": {
+        "en": [
+          "Carbon accounting",
+          "Decarbonisation",
+          "CSRD",
+          "Scope 3"
+        ],
+        "bg": [
+          "Въглеродно отчитане",
+          "Декарбонизация",
+          "CSRD",
+          "Обхват 3"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Plan A is a carbon accounting and decarbonisation platform for businesses. Its certified software helps companies measure their corporate carbon footprint, disclose their sustainability progress and plan emission reductions, with the stated aim of turning decarbonisation into business results.",
+          "The platform covers carbon accounting, carbon reporting and decarbonisation in one place. Calculation methods are developed and maintained by Plan A's scientific experts, and the software is GHG Protocol compliant and certified by TÜV Rheinland. Plan A is also a certified B Corp. AI-enhanced features support data management and reporting, and stakeholder-ready corporate carbon footprint reports can be generated quickly.",
+          "Beyond measurement, Plan A puts emission reduction at the centre of the sustainability strategy. Companies can engage suppliers to understand their position and uncover reduction opportunities, set targets and build a net-zero strategy. The platform also supports ESG reporting in line with international standards and provides guidance on regulations such as CSRD, ESRS, CSDDD, the EU Taxonomy and CBAM."
+        ],
+        "bg": [
+          "Plan A е платформа за въглеродно отчитане и декарбонизация на бизнеса. Сертифицираният ѝ софтуер помага на компаниите да измерват корпоративния си въглероден отпечатък, да оповестяват напредъка си в областта на устойчивостта и да планират намаляване на емисиите, с цел декарбонизацията да носи реални бизнес резултати.",
+          "Платформата обединява въглеродното отчитане, въглеродната отчетност и декарбонизацията на едно място. Методите за изчисление се разработват и поддържат от научните експерти на Plan A, а софтуерът е в съответствие с GHG Protocol и е сертифициран от TÜV Rheinland. Plan A е и сертифицирана B Corp компания. Функциите с изкуствен интелект подпомагат управлението на данните и отчетността, а готови за заинтересованите страни отчети за корпоративния въглероден отпечатък могат да се генерират бързо.",
+          "Освен измерването, Plan A поставя намаляването на емисиите в центъра на стратегията за устойчивост. Компаниите могат да ангажират доставчиците си, за да оценят позицията си и да открият възможности за намаляване на емисиите, да поставят цели и да изградят стратегия за нетни нулеви емисии. Платформата подпомага и ESG отчетността съгласно международните стандарти и предоставя насоки за регулации като CSRD, ESRS, CSDDD, Таксономията на ЕС и CBAM."
+        ]
+      },
+      "features": {
+        "en": [
+          "Corporate carbon footprint measurement and analysis",
+          "GHG Protocol compliant software certified by TÜV Rheinland",
+          "Integrated carbon footprint and ESG reporting",
+          "Decarbonisation planning with target setting and emission reduction forecasts",
+          "Supplier engagement to identify Scope 3 reduction opportunities",
+          "AI-enhanced interface and ready-to-use calculation methods"
+        ],
+        "bg": [
+          "Измерване и анализ на корпоративния въглероден отпечатък",
+          "Софтуер в съответствие с GHG Protocol, сертифициран от TÜV Rheinland",
+          "Интегрирана отчетност за въглеродния отпечатък и ESG",
+          "Планиране на декарбонизацията с поставяне на цели и прогнози за намаляване на емисиите",
+          "Ангажиране на доставчиците за откриване на възможности за намаляване на емисиите по Обхват 3",
+          "Интерфейс с изкуствен интелект и готови методи за изчисление"
+        ]
+      }
+    },
+    {
+      "slug": "sweep",
+      "name": "Sweep",
+      "url": "https://www.sweep.net",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Sustainability intelligence platform for carbon management and ESG reporting",
+        "bg": "Платформа за устойчивост за управление на въглеродните емисии и ESG отчетност"
+      },
+      "description": {
+        "en": "Sweep centralizes sustainability data across an organization and its value chain so companies can manage carbon, report against multiple ESG frameworks and plan decarbonization. Its AI assistant Sweepy helps map data, answer questionnaires and draft disclosures.",
+        "bg": "Sweep централизира данните за устойчивостта в организацията и нейната верига на стойността, така че компаниите да управляват въглеродните си емисии, да отчитат по различни ESG рамки и да планират декарбонизацията. AI асистентът Sweepy помага за съпоставяне на данни, попълване на въпросници и изготвяне на оповестявания."
+      },
+      "tags": {
+        "en": [
+          "Carbon management",
+          "ESG reporting",
+          "CSRD",
+          "Supplier emissions",
+          "AI assistant"
+        ],
+        "bg": [
+          "Управление на въглеродните емисии",
+          "ESG отчетност",
+          "CSRD",
+          "Емисии на доставчиците",
+          "AI асистент"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Sweep is a sustainability intelligence platform for businesses. It centralizes and clarifies sustainability data across an organization and its value chain, giving teams a single trusted source for carbon management, sustainability reporting and decarbonization strategy.",
+          "Companies can upload their data once and use it across reporting frameworks. Sweep supports requirements such as CSRD, ISSB, UK SRS, CDP, California SB 253 and extended producer responsibility (EPR) rules, with domain-specific AI, governance and reporting templates designed to replace manual spreadsheets and reduce re-keying errors. Sweepy, Sweep's AI assistant, lets users ask in plain language to map purchase data, answer a questionnaire, draft a disclosure or build a dashboard, while keeping the user in control.",
+          "Sweep also helps companies act on their data: identifying high-cost activities and inefficiencies, prioritizing actions with the biggest savings impact, and collecting supplier data with AI assistance to reduce supply chain risk. Sweep was named a Leader in the IDC MarketScape 2026 for carbon management and in the Verdantix 2026 Green Quadrant for enterprise carbon management."
+        ],
+        "bg": [
+          "Sweep е платформа за устойчивост за бизнеса. Тя централизира и структурира данните за устойчивостта в организацията и нейната верига на стойността, като дава на екипите единен надежден източник за управление на въглеродните емисии, отчетност за устойчивостта и стратегия за декарбонизация.",
+          "Компаниите могат да качат данните си веднъж и да ги използват за различни рамки за отчетност. Sweep подпомага изисквания като CSRD, ISSB, UK SRS, CDP, калифорнийския закон SB 253 и правилата за разширена отговорност на производителя (EPR), с AI, специализиран в областта, управление на данните и шаблони за отчетност, които заменят ръчните таблици и намаляват грешките при повторно въвеждане. Sweepy, AI асистентът на Sweep, позволява на потребителите да поискат на естествен език съпоставяне на данни за покупки, попълване на въпросник, изготвяне на оповестяване или създаване на табло, като контролът остава у потребителя.",
+          "Sweep помага на компаниите и да действат въз основа на данните си: да откриват дейности с високи разходи и неефективности, да приоритизират мерките с най-голям ефект върху спестяванията и да събират данни от доставчици с помощта на AI, за да намалят риска във веригата на доставки. Sweep е обявен за лидер в IDC MarketScape 2026 за управление на въглеродните емисии и в Verdantix Green Quadrant 2026 за корпоративно управление на въглеродните емисии."
+        ]
+      },
+      "features": {
+        "en": [
+          "Centralized sustainability data across the organization and value chain",
+          "Upload data once and report across multiple ESG frameworks",
+          "Sweepy AI assistant for data mapping, questionnaires, disclosures and dashboards",
+          "Supplier emissions data collection with AI assistance",
+          "Decarbonization strategy and identification of cost-saving actions",
+          "Support for CSRD, ISSB, CDP, California SB 253 and EPR requirements"
+        ],
+        "bg": [
+          "Централизирани данни за устойчивостта в организацията и веригата на стойността",
+          "Еднократно качване на данните и отчетност по различни ESG рамки",
+          "AI асистент Sweepy за съпоставяне на данни, въпросници, оповестявания и табла",
+          "Събиране на данни за емисиите на доставчиците с помощта на AI",
+          "Стратегия за декарбонизация и откриване на мерки за спестяване на разходи",
+          "Поддръжка на изискванията на CSRD, ISSB, CDP, калифорнийския SB 253 и EPR"
+        ]
+      }
+    },
+    {
+      "slug": "greenly",
+      "name": "Greenly",
+      "url": "https://greenly.earth",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Carbon accounting, product footprints and ESG compliance on one platform",
+        "bg": "Въглеродно отчитане, продуктови отпечатъци и ESG съответствие в една платформа"
+      },
+      "description": {
+        "en": "Greenly helps companies measure, report and reduce their carbon and environmental footprint, from corporate GHG assessments to life cycle assessment of products. Its EcoPilot AI agents and dedicated climate experts support reporting and compliance.",
+        "bg": "Greenly помага на компаниите да измерват, отчитат и намаляват своя въглероден и екологичен отпечатък – от корпоративни оценки на парниковите газове до оценка на жизнения цикъл на продуктите. AI агентите EcoPilot и специализираните климатични експерти подпомагат отчетността и съответствието."
+      },
+      "tags": {
+        "en": [
+          "Carbon accounting",
+          "Life cycle assessment",
+          "CSRD",
+          "CBAM",
+          "AI agents"
+        ],
+        "bg": [
+          "Въглеродно отчитане",
+          "Оценка на жизнения цикъл",
+          "CSRD",
+          "CBAM",
+          "AI агенти"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Greenly is a carbon and sustainability management platform used by companies ranging from SMEs to large groups. It helps organizations measure, report and reduce the carbon and environmental footprint of their business and their products on a single platform that is aligned with international standards and ready for audit.",
+          "The platform covers corporate GHG assessments and climate strategy, including Bilan Carbone, decarbonization strategy and SBTi targets, as well as reporting for investors, customers and boards under frameworks such as CSRD, VSME, TCFD and EcoVadis. For products and supply chains, Greenly offers life cycle assessment (LCA), digital product passport (DPP) support and supplier engagement, and helps companies meet market access rules such as CBAM, EUDR and PPWR.",
+          "Greenly draws on a large library of emission factors and uses EcoPilot, its AI model with dedicated agents, to structure emissions data, explore supplier information and support climate strategy. Data is structured and traceable for auditors, and each customer has access to a dedicated climate specialist. In September 2026 Greenly and Normative announced that they are joining forces, and in December 2026 Greenly acquired the food carbon accounting platform Foodsteps."
+        ],
+        "bg": [
+          "Greenly е платформа за управление на въглеродните емисии и устойчивостта, използвана от компании – от малки и средни предприятия до големи групи. Тя помага на организациите да измерват, отчитат и намаляват въглеродния и екологичния отпечатък на дейността и продуктите си в една платформа, съобразена с международните стандарти и готова за одит.",
+          "Платформата обхваща корпоративните оценки на парниковите газове и климатичната стратегия, включително Bilan Carbone, стратегия за декарбонизация и цели по SBTi, както и отчетността пред инвеститори, клиенти и ръководство по рамки като CSRD, VSME, TCFD и EcoVadis. За продуктите и веригите на доставки Greenly предлага оценка на жизнения цикъл (LCA), поддръжка на цифровия продуктов паспорт (DPP) и ангажиране на доставчиците, и помага на компаниите да отговорят на изискванията за достъп до пазари като CBAM, EUDR и PPWR.",
+          "Greenly използва голяма библиотека от емисионни фактори и EcoPilot – свой AI модел със специализирани агенти, който структурира данните за емисиите, проучва информацията за доставчиците и подпомага климатичната стратегия. Данните са структурирани и проследими за одиторите, а всеки клиент има достъп до специализиран климатичен експерт. През септември 2026 г. Greenly и Normative обявиха, че обединяват силите си, а през декември 2026 г. Greenly придоби платформата за въглеродно отчитане в хранителния сектор Foodsteps."
+        ]
+      },
+      "features": {
+        "en": [
+          "Corporate GHG assessment and carbon footprint monitoring",
+          "Life cycle assessment (LCA) and product carbon footprints",
+          "Reporting support for CSRD, VSME, TCFD and EcoVadis",
+          "Supplier engagement to refine Scope 3 emissions",
+          "EcoPilot AI agents for data structuring, Scope 3 research and strategy",
+          "Support for CBAM, EUDR, PPWR and digital product passport requirements"
+        ],
+        "bg": [
+          "Корпоративна оценка на парниковите газове и проследяване на въглеродния отпечатък",
+          "Оценка на жизнения цикъл (LCA) и въглеродни отпечатъци на продукти",
+          "Поддръжка на отчетността по CSRD, VSME, TCFD и EcoVadis",
+          "Ангажиране на доставчиците за прецизиране на емисиите по Обхват 3",
+          "AI агенти EcoPilot за структуриране на данни, проучване на Обхват 3 и стратегия",
+          "Поддръжка на изискванията на CBAM, EUDR, PPWR и цифровия продуктов паспорт"
+        ]
+      }
+    },
+    {
+      "slug": "carboncloud",
+      "name": "CarbonCloud",
+      "url": "https://carboncloud.com",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Product carbon footprints and supplier collaboration platform",
+        "bg": "Платформа за въглеродни отпечатъци на продукти и сътрудничество с доставчици"
+      },
+      "description": {
+        "en": "CarbonCloud calculates product carbon footprints and connects suppliers so food brands, retailers and producers can prove and reduce climate impact. Every product gets a benchmark footprint from day one, which improves as supplier data comes in.",
+        "bg": "CarbonCloud изчислява въглеродните отпечатъци на продукти и свързва доставчиците, така че хранителни марки, търговци и производители да доказват и намаляват климатичното си въздействие. Всеки продукт получава базов отпечатък от първия ден, който се прецизира с постъпването на данни от доставчиците."
+      },
+      "tags": {
+        "en": [
+          "Product carbon footprint",
+          "Scope 3",
+          "Supplier engagement",
+          "Food and beverage",
+          "PPWR"
+        ],
+        "bg": [
+          "Въглероден отпечатък на продукт",
+          "Обхват 3",
+          "Ангажиране на доставчиците",
+          "Храни и напитки",
+          "PPWR"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "CarbonCloud is a platform for product carbon footprints (PCFs) and supplier collaboration, focused in particular on food and beverage brands, retailers, wholesalers, suppliers and packaging converters. It calculates footprints farm to shelf by default and covers the full life cycle when needed.",
+          "Instead of relying on spend-based averages, CarbonCloud gives every product a benchmark footprint from the start, based on its own emission factors, and then lets suppliers enter their data into the same model, so that numbers can be compared. Suppliers can join for free, and their results are shared without exposing recipes. Each footprint carries a Primary Data Share, a Data Quality Rating and a Change Log that separates real reductions from data changes.",
+          "The platform supports Scope 3 calculations, corporate carbon footprints, SBTi and SBTi FLAG targets, and regulatory needs such as CSRD/ESRS, EUDR and the EU Packaging Regulation (PPWR). AI helps read bills of materials, while the footprint itself is calculated by the model. CarbonCloud also offers data and API access and add-ons for climate risk and impacts beyond carbon."
+        ],
+        "bg": [
+          "CarbonCloud е платформа за въглеродни отпечатъци на продукти (PCF) и сътрудничество с доставчици, насочена най-вече към марки за храни и напитки, търговци на дребно и едро, доставчици и производители на опаковки. По подразбиране тя изчислява отпечатъците от фермата до рафта, а при нужда обхваща целия жизнен цикъл.",
+          "Вместо да разчита на средни стойности на база разходи, CarbonCloud дава на всеки продукт базов отпечатък от самото начало, изчислен със собствени емисионни фактори, след което позволява на доставчиците да въвеждат данните си в същия модел, така че резултатите да са сравними. Доставчиците могат да се включат безплатно, а резултатите им се споделят, без да се разкриват рецепти. Всеки отпечатък е придружен от дял на първичните данни (Primary Data Share), оценка на качеството на данните и дневник на промените, който разграничава реалните намаления от промените в данните.",
+          "Платформата подпомага изчисленията по Обхват 3, корпоративните въглеродни отпечатъци, целите по SBTi и SBTi FLAG, както и регулаторни изисквания като CSRD/ESRS, EUDR и Регламента на ЕС за опаковките (PPWR). AI помага при разчитането на спецификациите на материалите, а самият отпечатък се изчислява от модела. CarbonCloud предлага и достъп до данни и API, както и допълнителни модули за климатичен риск и въздействия извън въглерода."
+        ]
+      },
+      "features": {
+        "en": [
+          "Benchmark product carbon footprint for every product from day one",
+          "Supplier data collected in one shared, comparable model",
+          "Primary Data Share, Data Quality Rating and Change Log for every footprint",
+          "Scope 3.1 and 3.4 calculations that feed existing accounting and reporting",
+          "Packaging data collection for PPWR and origin data for land-sector rules",
+          "ClimateHub database, data access and API"
+        ],
+        "bg": [
+          "Базов въглероден отпечатък за всеки продукт от първия ден",
+          "Данни от доставчиците, събирани в един общ и сравним модел",
+          "Дял на първичните данни, оценка на качеството на данните и дневник на промените за всеки отпечатък",
+          "Изчисления по Обхват 3.1 и 3.4, които допълват съществуващото отчитане",
+          "Събиране на данни за опаковките за PPWR и данни за произхода за правилата за сектора на земеползването",
+          "База данни ClimateHub, достъп до данни и API"
+        ]
+      }
+    },
+    {
+      "slug": "sylvera",
+      "name": "Sylvera",
+      "url": "https://www.sylvera.com",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "freemium",
+      "aiPowered": false,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Carbon credit ratings, pricing data and market intelligence",
+        "bg": "Рейтинги на въглеродни кредити, данни за цени и пазарна информация"
+      },
+      "description": {
+        "en": "Sylvera provides independent ratings of carbon credit quality, together with pricing data and market intelligence for buyers, investors and project developers. A freemium plan gives free access to project lists, headline scores and market commentary.",
+        "bg": "Sylvera предоставя независими рейтинги на качеството на въглеродните кредити, както и данни за цените и пазарна информация за купувачи, инвеститори и разработчици на проекти. Безплатният план дава достъп до списъци с проекти, общи оценки и пазарни коментари."
+      },
+      "tags": {
+        "en": [
+          "Carbon credits",
+          "Carbon markets",
+          "Ratings",
+          "Due diligence",
+          "CORSIA"
+        ],
+        "bg": [
+          "Въглеродни кредити",
+          "Въглеродни пазари",
+          "Рейтинги",
+          "Надлежна проверка",
+          "CORSIA"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Sylvera is a carbon market data platform that rates the quality of carbon credits and provides pricing data and market intelligence. It helps buyers, investors, project developers, governments and standards bodies make decisions in carbon and environmental commodity markets.",
+          "Sylvera's carbon credit ratings give an independent view of credit quality, including pillar scores for carbon, additionality, permanence and co-benefits. Market intelligence covers supply, demand and pricing signals, and an Article 6 and CORSIA hub addresses compliance supply, demand and risk. The platform also covers environmental attribute certificates (EACs), commodity carbon intensity data and a Market Gateway for accessing credit and commodity inventory.",
+          "Buyers and offtakers can use Sylvera to source quality credits and verify project claims, investors to value portfolios, and developers to design, price and sell credits and secure project finance. Sylvera also offers a free decarbonization toolkit that shows how carbon credits, EACs and lower-carbon commodities count under SBTi V2."
+        ],
+        "bg": [
+          "Sylvera е платформа за данни за въглеродните пазари, която оценява качеството на въглеродните кредити и предоставя данни за цените и пазарна информация. Тя помага на купувачи, инвеститори, разработчици на проекти, правителства и организации по стандарти да вземат решения на пазарите на въглеродни и екологични стоки.",
+          "Рейтингите на Sylvera за въглеродни кредити дават независима оценка на качеството, включително оценки по стълбове за въглерод, допълняемост, трайност и съпътстващи ползи. Пазарната информация обхваща сигнали за търсенето, предлагането и цените, а разделът за член 6 и CORSIA разглежда предлагането, търсенето и рисковете за съответствие. Платформата обхваща и сертификати за екологични атрибути (EAC), данни за въглеродната интензивност на стоки и Market Gateway за достъп до налични кредити и стоки.",
+          "Купувачите могат да използват Sylvera, за да намират качествени кредити и да проверяват твърденията за проекти, инвеститорите – да оценяват портфейли, а разработчиците – да проектират, остойностяват и продават кредити и да осигуряват финансиране на проекти. Sylvera предлага и безплатен инструмент за декарбонизация, който показва как въглеродните кредити, EAC и стоките с по-ниски въглеродни емисии се отчитат съгласно SBTi V2."
+        ]
+      },
+      "features": {
+        "en": [
+          "Independent carbon credit ratings from AAA to D",
+          "Market intelligence on supply, demand and pricing",
+          "Article 6 and CORSIA hub for compliance risk",
+          "EAC assurance and intelligence",
+          "Biomass and geospatial project data for due diligence",
+          "Freemium plan with free access to project lists and headline scores"
+        ],
+        "bg": [
+          "Независими рейтинги на въглеродни кредити от AAA до D",
+          "Пазарна информация за търсенето, предлагането и цените",
+          "Раздел за член 6 и CORSIA за рисковете за съответствие",
+          "Проверка и анализ на сертификати за екологични атрибути (EAC)",
+          "Данни за биомасата и геопространствени данни за проекти за надлежна проверка",
+          "Безплатен план с достъп до списъци с проекти и общи оценки"
+        ]
+      }
+    },
+    {
+      "slug": "sphera",
+      "name": "Sphera",
+      "url": "https://sphera.com",
+      "category": "esg-reporting",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "AI-powered platform for operational risk, safety and sustainability management",
+        "bg": "Платформа с изкуствен интелект за управление на оперативния риск, безопасността и устойчивостта"
+      },
+      "description": {
+        "en": "Sphera helps complex organizations manage sustainability, environment, health and safety, product stewardship and supply chain risk. Its platform supports sustainability reporting, carbon and Scope 3 accounting, life cycle assessment and compliance.",
+        "bg": "Sphera помага на сложни организации да управляват устойчивостта, околната среда, здравето и безопасността, управлението на продуктите и риска във веригата на доставки. Платформата подпомага ESG отчетността, отчитането на въглеродните емисии и Обхват 3, оценката на жизнения цикъл и съответствието."
+      },
+      "tags": {
+        "en": [
+          "ESG reporting",
+          "EHS",
+          "Life cycle assessment",
+          "Scope 3",
+          "Product stewardship"
+        ],
+        "bg": [
+          "ESG отчетност",
+          "Околна среда, здраве и безопасност",
+          "Оценка на жизнения цикъл",
+          "Обхват 3",
+          "Управление на продуктите"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Sphera provides an AI-powered operational intelligence platform that helps organizations manage risk, safety and sustainability as one connected discipline. It serves complex enterprises across industries such as chemicals, manufacturing, oil and gas, financial services and data centers.",
+          "On the sustainability side, Sphera connects sustainability data, reporting and action across the enterprise. Focus areas include sustainability reporting and assurance, carbon and Scope 3 emissions, supply chain sustainability and due diligence, product sustainability and life cycle assessment (LCA), decarbonization and transition planning, and environmental accounting.",
+          "Sphera also covers environment, health and safety, including workplace safety, control of work, chemical management and process safety, as well as product stewardship such as supplier substance compliance, recycling compliance (EPR) and safety data sheets. Supply chain risk management adds multi-tier supplier visibility, supplier engagement and due diligence."
+        ],
+        "bg": [
+          "Sphera предлага платформа за оперативна интелигентност с изкуствен интелект, която помага на организациите да управляват риска, безопасността и устойчивостта като една свързана дисциплина. Тя обслужва сложни предприятия в отрасли като химическата промишленост, производството, нефта и газа, финансовите услуги и центровете за данни.",
+          "В областта на устойчивостта Sphera свързва данните, отчетността и действията в цялото предприятие. Основните направления включват отчетност и заверка на устойчивостта, въглеродни емисии и Обхват 3, устойчивост и надлежна проверка във веригата на доставки, устойчивост на продуктите и оценка на жизнения цикъл (LCA), декарбонизация и планиране на прехода, както и екологично отчитане.",
+          "Sphera обхваща и околната среда, здравето и безопасността, включително безопасността на работното място, контрола на работата, управлението на химикалите и безопасността на процесите, както и управлението на продуктите – съответствие на доставчиците по отношение на веществата, съответствие при рециклирането (EPR) и информационни листове за безопасност. Управлението на риска във веригата на доставки добавя видимост към доставчиците на няколко нива, ангажиране на доставчиците и надлежна проверка."
+        ]
+      },
+      "features": {
+        "en": [
+          "Sustainability reporting and assurance",
+          "Carbon and Scope 3 emissions management",
+          "Product sustainability and life cycle assessment (LCA)",
+          "Environment, health and safety (EHS) and process safety management",
+          "Product stewardship, chemical compliance and EPR",
+          "Multi-tier supply chain risk and supplier due diligence"
+        ],
+        "bg": [
+          "Отчетност и заверка на устойчивостта",
+          "Управление на въглеродните емисии и емисиите по Обхват 3",
+          "Устойчивост на продуктите и оценка на жизнения цикъл (LCA)",
+          "Околна среда, здраве и безопасност (EHS) и управление на безопасността на процесите",
+          "Управление на продуктите, съответствие за химикали и EPR",
+          "Риск във веригата на доставки на няколко нива и надлежна проверка на доставчиците"
+        ]
+      }
+    },
+    {
+      "slug": "ecovadis",
+      "name": "EcoVadis",
+      "url": "https://ecovadis.com",
+      "category": "esg-reporting",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Business sustainability ratings and supply chain sustainability intelligence",
+        "bg": "Рейтинги за устойчивост на бизнеса и информация за устойчивостта на веригите на доставки"
+      },
+      "description": {
+        "en": "EcoVadis rates the sustainability performance of companies and helps buyers manage supply chain sustainability, risk and regulatory due diligence. Suppliers can get rated, access improvement tools and share their scorecards with customers.",
+        "bg": "EcoVadis оценява представянето на компаниите в областта на устойчивостта и помага на купувачите да управляват устойчивостта, риска и регулаторната надлежна проверка във веригата на доставки. Доставчиците могат да получат рейтинг, да използват инструменти за подобрение и да споделят оценките си с клиентите."
+      },
+      "tags": {
+        "en": [
+          "Sustainability ratings",
+          "Supply chain",
+          "Due diligence",
+          "CSDDD",
+          "Scope 3"
+        ],
+        "bg": [
+          "Рейтинги за устойчивост",
+          "Верига на доставки",
+          "Надлежна проверка",
+          "CSDDD",
+          "Обхват 3"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "EcoVadis is a sustainability intelligence platform known for its business sustainability ratings. It helps companies assess and improve sustainability across their value chains, combining AI and human expertise with the data of its network.",
+          "Buyers use EcoVadis to manage supply chain sustainability and regulatory requirements, including sustainable procurement and supplier resilience, supply chain decarbonization, regulatory and human rights due diligence, risk management and sustainable finance. The platform supports regulations and standards such as CSDDD, CSRD, the German Supply Chain Act (LkSG), modern slavery acts and Scope 3 reporting.",
+          "Suppliers can request a rating, understand how the assessment works and earn medals and recognition. EcoVadis products include sustainability ratings, risk mapping and disclosure (IQ Plus), supplier questionnaires (Vitals), Scope 3 carbon management and worker voice through Ulula. Enterprise subscriptions for buyers include unlimited supplier assessments and users, with annual fees that vary by company size."
+        ],
+        "bg": [
+          "EcoVadis е платформа за информация за устойчивостта, известна с рейтингите си за устойчивост на бизнеса. Тя помага на компаниите да оценяват и подобряват устойчивостта във веригите си на стойността, като съчетава изкуствен интелект и човешка експертиза с данните от своята мрежа.",
+          "Купувачите използват EcoVadis, за да управляват устойчивостта и регулаторните изисквания във веригата на доставки, включително устойчиви обществени и корпоративни покупки и устойчивост на доставчиците, декарбонизация на веригата на доставки, регулаторна надлежна проверка и надлежна проверка за правата на човека, управление на риска и устойчиво финансиране. Платформата подпомага регулации и стандарти като CSDDD, CSRD, германския закон за веригите на доставки (LkSG), законите за съвременното робство и отчитането по Обхват 3.",
+          "Доставчиците могат да заявят рейтинг, да разберат как протича оценката и да получат медали и признание. Продуктите на EcoVadis включват рейтинги за устойчивост, картографиране на риска и оповестяване (IQ Plus), въпросници за доставчици (Vitals), управление на въглеродните емисии по Обхват 3 и обратна връзка от работниците чрез Ulula. Корпоративните абонаменти за купувачи включват неограничен брой оценки на доставчици и потребители, като годишните такси зависят от размера на компанията."
+        ]
+      },
+      "features": {
+        "en": [
+          "Sustainability ratings of companies based on a standardized assessment",
+          "Supplier risk mapping and disclosure with IQ Plus",
+          "Supplier questionnaires with Vitals",
+          "Scope 3 carbon management for supply chains",
+          "Support for CSDDD, CSRD, LkSG and modern slavery due diligence",
+          "Medals and recognition for rated suppliers"
+        ],
+        "bg": [
+          "Рейтинги за устойчивост на компании въз основа на стандартизирана оценка",
+          "Картографиране на риска при доставчиците и оповестяване с IQ Plus",
+          "Въпросници за доставчици с Vitals",
+          "Управление на въглеродните емисии по Обхват 3 във веригите на доставки",
+          "Поддръжка на надлежната проверка по CSDDD, CSRD, LkSG и законите за съвременното робство",
+          "Медали и признание за оценените доставчици"
+        ]
+      }
+    },
+    {
+      "slug": "position-green",
+      "name": "Position Green",
+      "url": "https://www.positiongreen.com",
+      "category": "esg-reporting",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "ESG software for reporting, carbon management and business impact",
+        "bg": "ESG софтуер за отчетност, управление на въглеродните емисии и бизнес резултати"
+      },
+      "description": {
+        "en": "Position Green helps companies streamline ESG reporting, measure and reduce emissions across Scopes 1–3 and manage supplier data. Its modular platform supports frameworks such as ESRS, VSME, the EU Taxonomy, SFDR and GRI.",
+        "bg": "Position Green помага на компаниите да оптимизират ESG отчетността, да измерват и намаляват емисиите по Обхват 1–3 и да управляват данните от доставчиците. Модулната платформа поддържа рамки като ESRS, VSME, Таксономията на ЕС, SFDR и GRI."
+      },
+      "tags": {
+        "en": [
+          "ESG reporting",
+          "CSRD",
+          "ESRS",
+          "Carbon management",
+          "EU Taxonomy"
+        ],
+        "bg": [
+          "ESG отчетност",
+          "CSRD",
+          "ESRS",
+          "Управление на въглеродните емисии",
+          "Таксономия на ЕС"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Position Green is an ESG software platform that helps companies automate sustainability reporting, track and reduce carbon emissions, and turn sustainability data into business value. It is trusted by more than 1,000 companies and is designed to support complex organizational structures and reporting setups.",
+          "The platform's core capabilities include data management, controlling and audit, embedded AI, benchmarking, materiality assessment and integrations. Data is entered once and reused across the platform, and AI-powered reporting, data consolidation and recommendations are backed by human expertise. Position Green states that companies can save up to 60% of reporting time.",
+          "Use cases include carbon management across Scopes 1–3, mandatory reporting, supplier management, voluntary reporting and group reporting across entities. The platform supports frameworks such as ESRS, VSME, the EU Taxonomy, human rights due diligence (HRDD), SFDR and GRI, and serves industries including manufacturing, food and beverage, energy, shipping, retail, real estate and private equity."
+        ],
+        "bg": [
+          "Position Green е ESG софтуерна платформа, която помага на компаниите да автоматизират отчетността за устойчивостта, да проследяват и намаляват въглеродните емисии и да превръщат данните за устойчивостта в бизнес стойност. На нея се доверяват над 1000 компании, а тя е проектирана да поддържа сложни организационни структури и схеми на отчетност.",
+          "Основните възможности на платформата включват управление на данните, контрол и одит, вграден изкуствен интелект, бенчмаркинг, оценка на съществеността и интеграции. Данните се въвеждат веднъж и се използват многократно в платформата, а отчетността, консолидирането на данни и препоръките с помощта на AI се допълват от човешка експертиза. Според Position Green компаниите могат да спестят до 60% от времето за отчетност.",
+          "Приложенията включват управление на въглеродните емисии по Обхват 1–3, задължителна отчетност, управление на доставчиците, доброволна отчетност и групова отчетност за множество дружества. Платформата поддържа рамки като ESRS, VSME, Таксономията на ЕС, надлежната проверка за правата на човека (HRDD), SFDR и GRI и обслужва отрасли като производство, храни и напитки, енергетика, корабоплаване, търговия на дребно, недвижими имоти и частни капиталови инвестиции."
+        ]
+      },
+      "features": {
+        "en": [
+          "ESG data hub: enter data once and reuse it across reports",
+          "Carbon management to measure, report and reduce Scopes 1–3",
+          "Mandatory reporting for ESRS, EU Taxonomy and other frameworks",
+          "Supplier data collection, evaluation and risk identification",
+          "Group reporting and consolidation across entities",
+          "Embedded AI for reporting, data consolidation and recommendations"
+        ],
+        "bg": [
+          "Център за ESG данни: еднократно въвеждане и многократно използване в отчетите",
+          "Управление на въглеродните емисии за измерване, отчитане и намаляване по Обхват 1–3",
+          "Задължителна отчетност по ESRS, Таксономията на ЕС и други рамки",
+          "Събиране на данни от доставчици, оценка и откриване на рискове",
+          "Групова отчетност и консолидация за множество дружества",
+          "Вграден AI за отчетност, консолидиране на данни и препоръки"
+        ]
+      }
+    },
+    {
+      "slug": "coolset",
+      "name": "Coolset",
+      "url": "https://www.coolset.com",
+      "category": "esg-reporting",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "AI-native supply chain and ESG compliance platform",
+        "bg": "Платформа с AI за съответствие във веригата на доставки и ESG"
+      },
+      "description": {
+        "en": "Coolset gives supply chain and ESG teams the structure and automation to meet requirements such as EUDR, PPWR and CSRD and to manage Scope 1–3 emissions. Documents uploaded once can be reused across its compliance modules.",
+        "bg": "Coolset дава на екипите по веригата на доставки и ESG структура и автоматизация, за да отговорят на изисквания като EUDR, PPWR и CSRD и да управляват емисиите по Обхват 1–3. Качените веднъж документи могат да се използват във всички модули за съответствие."
+      },
+      "tags": {
+        "en": [
+          "ESG compliance",
+          "EUDR",
+          "CSRD",
+          "Carbon management",
+          "Supply chain"
+        ],
+        "bg": [
+          "ESG съответствие",
+          "EUDR",
+          "CSRD",
+          "Управление на въглеродните емисии",
+          "Верига на доставки"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Coolset is an AI-native platform for supply chain and ESG compliance, built for compliance-focused procurement and sustainability teams. It gives teams the structure, automation and guidance to meet complex requirements such as the EU Deforestation Regulation (EUDR), the Packaging and Packaging Waste Regulation (PPWR) and CSRD, and to manage Scope 1–3 emissions.",
+          "For supply chain compliance, Coolset maps supply chains, collects supplier data across tiers, supports product traceability and risk assessments, and helps prepare due diligence statements. Supply chain intelligence tools support supplier onboarding, certificate tracking and early identification of supply chain risk.",
+          "For ESG and carbon management, Coolset supports CSRD, the EU Taxonomy, the voluntary SME standard (VSME) and EcoVadis, and calculates greenhouse gas emissions with scenarios and forecasting. The base platform includes auditable reporting, cross-team collaboration, analytics and a Coolset MCP connection for AI assistants, and customers receive support from a customer success manager and sustainability researchers."
+        ],
+        "bg": [
+          "Coolset е платформа с AI за съответствие във веригата на доставки и ESG, създадена за екипи по снабдяване и устойчивост, фокусирани върху съответствието. Тя дава на екипите структура, автоматизация и насоки, за да отговорят на сложни изисквания като Регламента на ЕС за обезлесяването (EUDR), Регламента за опаковките и отпадъците от опаковки (PPWR) и CSRD, и да управляват емисиите по Обхват 1–3.",
+          "За съответствието във веригата на доставки Coolset картографира веригите, събира данни от доставчици на различни нива, подпомага проследимостта на продуктите и оценките на риска и помага при подготовката на декларации за надлежна проверка. Инструментите за анализ на веригата на доставки подпомагат включването на доставчици, проследяването на сертификати и ранното откриване на рискове.",
+          "За ESG и управлението на въглеродните емисии Coolset поддържа CSRD, Таксономията на ЕС, доброволния стандарт за МСП (VSME) и EcoVadis и изчислява емисиите на парникови газове със сценарии и прогнози. Базовата платформа включва подлежаща на одит отчетност, сътрудничество между екипи, анализи и MCP връзка на Coolset за AI асистенти, а клиентите получават подкрепа от мениджър за успех на клиентите и изследователи в областта на устойчивостта."
+        ]
+      },
+      "features": {
+        "en": [
+          "EUDR and PPWR supply chain compliance workflows",
+          "Supplier onboarding, certificate tracking and supply chain risk monitoring",
+          "ESG reporting support for CSRD, EU Taxonomy, VSME and EcoVadis",
+          "Scope 1–3 greenhouse gas calculations with scenarios and forecasting",
+          "Auditable reporting and cross-team collaboration",
+          "Coolset MCP for working with AI assistants"
+        ],
+        "bg": [
+          "Работни процеси за съответствие във веригата на доставки по EUDR и PPWR",
+          "Включване на доставчици, проследяване на сертификати и наблюдение на риска във веригата на доставки",
+          "Поддръжка на ESG отчетността по CSRD, Таксономията на ЕС, VSME и EcoVadis",
+          "Изчисляване на парниковите газове по Обхват 1–3 със сценарии и прогнози",
+          "Подлежаща на одит отчетност и сътрудничество между екипи",
+          "Coolset MCP за работа с AI асистенти"
+        ]
+      }
+    },
+    {
+      "slug": "schneider-electric-resource-advisor",
+      "name": "Schneider Electric EcoStruxure Resource Advisor",
+      "url": "https://www.se.com/us/en/work/services/se-advisory-services/intelligent-software/resource-advisor/",
+      "category": "energy-management",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Cloud platform for enterprise energy and sustainability data management",
+        "bg": "Облачна платформа за управление на корпоративни данни за енергия и устойчивост"
+      },
+      "description": {
+        "en": "EcoStruxure Resource Advisor brings cross-enterprise energy and sustainability information into a single cloud platform. It helps companies collect, analyze and automate the data behind their energy and sustainability goals.",
+        "bg": "EcoStruxure Resource Advisor обединява информацията за енергията и устойчивостта от цялото предприятие в една облачна платформа. Тя помага на компаниите да събират, анализират и автоматизират данните, свързани с целите им за енергия и устойчивост."
+      },
+      "tags": {
+        "en": [
+          "Energy management",
+          "Sustainability data",
+          "Reporting",
+          "Cloud platform",
+          "Schneider Electric"
+        ],
+        "bg": [
+          "Енергиен мениджмънт",
+          "Данни за устойчивостта",
+          "Отчетност",
+          "Облачна платформа",
+          "Schneider Electric"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "EcoStruxure Resource Advisor is Schneider Electric's cloud-based energy and sustainability management software. It aggregates cross-enterprise energy and sustainability information in a single platform and turns that data into insights that support business operations and sustainability goals.",
+          "The platform centralizes resource data on supply, demand and sustainability, drawing on more than 400 data streams across the enterprise. AI and human expertise can then be applied to the data to produce more accurate analysis. Resource Advisor provides actionable reporting, is configurable to an organization's needs and is designed to evolve with future challenges.",
+          "Resource Advisor is designed to complement existing infrastructure and energy management systems rather than replace them. It offers a user community that supports collaboration on resource initiatives and energy efficiency projects across a portfolio, along with secure access to projects, reports and summaries."
+        ],
+        "bg": [
+          "EcoStruxure Resource Advisor е облачният софтуер на Schneider Electric за управление на енергията и устойчивостта. Той обединява информацията за енергията и устойчивостта от цялото предприятие в една платформа и я превръща в изводи, които подпомагат бизнес дейността и целите за устойчивост.",
+          "Платформата централизира данните за ресурсите – предлагане, потребление и устойчивост, като използва над 400 потока от данни в предприятието. След това върху данните могат да се прилагат изкуствен интелект и човешка експертиза за по-точни анализи. Resource Advisor предоставя практична отчетност, може да се конфигурира според нуждите на организацията и е проектиран да се развива заедно с бъдещите предизвикателства.",
+          "Resource Advisor е създаден да допълва съществуващата инфраструктура и системи за енергиен мениджмънт, а не да ги заменя. Той предлага потребителска общност, която подпомага сътрудничеството по инициативи за ресурсите и проекти за енергийна ефективност в рамките на портфейла, както и защитен достъп до проекти, отчети и обобщения."
+        ]
+      },
+      "features": {
+        "en": [
+          "Single enterprise platform for energy and sustainability data",
+          "Analysis of more than 400 data streams across the enterprise",
+          "AI-supported analysis of energy and sustainability data",
+          "Actionable reporting for plans and projects",
+          "Configurable and scalable to organizational needs",
+          "Interoperability with existing energy management systems"
+        ],
+        "bg": [
+          "Единна корпоративна платформа за данни за енергия и устойчивост",
+          "Анализ на над 400 потока от данни в предприятието",
+          "Анализ на данни за енергия и устойчивост с подкрепата на AI",
+          "Практична отчетност за планове и проекти",
+          "Конфигурируемост и мащабируемост според нуждите на организацията",
+          "Оперативна съвместимост със съществуващи системи за енергиен мениджмънт"
+        ]
+      }
+    },
+    {
+      "slug": "sense",
+      "name": "Sense",
+      "url": "https://sense.com",
+      "category": "energy-management",
+      "audience": "both",
+      "pricing": "free",
+      "aiPowered": false,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Real-time home energy insights through smart meters",
+        "bg": "Информация в реално време за енергопотреблението у дома чрез интелигентни електромери"
+      },
+      "description": {
+        "en": "Sense helps households see how much electricity their home is using in real time and understand which devices drive consumption. Its software is built into next-generation smart meters, and the Sense Home app is offered free to eligible customers through their utility.",
+        "bg": "Sense помага на домакинствата да виждат в реално време колко електроенергия използва домът им и кои уреди формират потреблението. Софтуерът е вграден в интелигентните електромери от ново поколение, а приложението Sense Home се предлага безплатно на отговарящите на условията клиенти чрез тяхното електроразпределително дружество."
+      },
+      "tags": {
+        "en": [
+          "Home energy",
+          "Smart meter",
+          "Energy monitoring",
+          "Utilities",
+          "Energy savings"
+        ],
+        "bg": [
+          "Домашна енергия",
+          "Интелигентен електромер",
+          "Мониторинг на енергията",
+          "Електроразпределителни дружества",
+          "Спестяване на енергия"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Sense is an energy intelligence company founded in 2013 with the mission of reducing global carbon emissions. Its consumer app makes homes smarter by helping people make better use of their energy, lower electricity bills and reduce their carbon footprint.",
+          "With the Sense Home app, customers can see how much electricity their home is using at any moment, understand what drives household usage through device-level patterns, track progress over time and receive personalized insights and alerts about avoidable waste or unusual increases in consumption. Since the end of 2025 Sense no longer sells its home energy monitor hardware; instead, its technology is built directly into next-generation smart meters through partnerships with utilities, and the app is free for people with one of those meters.",
+          "For utilities, Sense brings distributed intelligence to the grid edge. Sense-enabled smart meters give grid operators visibility from behind the meter, helping them identify and locate faults, balance loads, improve demand forecasting and engage customers in demand flexibility programs. Sense works with meter manufacturers such as Landis+Gyr, Itron, EDMI and Sensus."
+        ],
+        "bg": [
+          "Sense е компания за енергийна интелигентност, основана през 2013 г. с мисията да намали глобалните въглеродни емисии. Приложението ѝ за потребители прави домовете по-умни, като помага на хората да използват енергията по-добре, да намалят сметките си за ток и да свият въглеродния си отпечатък.",
+          "С приложението Sense Home клиентите могат да виждат колко електроенергия използва домът им във всеки момент, да разберат какво формира потреблението чрез модели на ниво отделни уреди, да проследяват напредъка във времето и да получават персонализирани съвети и известия за предотвратими загуби или необичайно увеличение на потреблението. От края на 2025 г. Sense вече не продава своя домашен енергиен монитор; вместо това технологията се вгражда директно в интелигентните електромери от ново поколение чрез партньорства с електроразпределителни дружества, а приложението е безплатно за хората с такъв електромер.",
+          "За електроразпределителните дружества Sense осигурява разпределена интелигентност в края на мрежата. Интелигентните електромери със Sense дават на операторите видимост зад електромера и им помагат да откриват и локализират повреди, да балансират товарите, да подобряват прогнозите за потреблението и да ангажират клиентите в програми за гъвкавост на търсенето. Sense работи с производители на електромери като Landis+Gyr, Itron, EDMI и Sensus."
+        ]
+      },
+      "features": {
+        "en": [
+          "Real-time view of household electricity use",
+          "Device-level insights into what drives consumption",
+          "Tracking of energy use by day, week or month",
+          "Personalized insights and alerts about energy waste",
+          "Free Sense Home app for eligible smart meter customers",
+          "Grid-edge intelligence for utilities through Sense-enabled smart meters"
+        ],
+        "bg": [
+          "Преглед в реално време на потреблението на електроенергия в дома",
+          "Информация на ниво уреди за това какво формира потреблението",
+          "Проследяване на потреблението по дни, седмици или месеци",
+          "Персонализирани съвети и известия за загуби на енергия",
+          "Безплатно приложение Sense Home за клиенти с подходящ интелигентен електромер",
+          "Интелигентност в края на мрежата за електроразпределителните дружества чрез електромери със Sense"
+        ]
+      }
+    },
+    {
+      "slug": "arcadia",
+      "name": "Arcadia",
+      "url": "https://www.arcadia.com",
+      "category": "energy-management",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Energy intelligence platform for enterprise energy management",
+        "bg": "Платформа за енергийна интелигентност за корпоративен енергиен мениджмънт"
+      },
+      "description": {
+        "en": "Arcadia gives businesses one platform to pay utility bills, buy energy and advance sustainability. It combines unified energy data, AI-powered analytics and expert advisory to help enterprises save money, mitigate risk and cut carbon.",
+        "bg": "Arcadia дава на бизнеса една платформа за плащане на сметки за комунални услуги, закупуване на енергия и напредък в устойчивостта. Тя съчетава обединени енергийни данни, анализи с изкуствен интелект и експертни консултации, за да помага на предприятията да пестят средства, да намаляват риска и да съкращават въглеродните емисии."
+      },
+      "tags": {
+        "en": [
+          "Energy management",
+          "Utility bills",
+          "Energy procurement",
+          "Carbon management",
+          "AI analytics"
+        ],
+        "bg": [
+          "Енергиен мениджмънт",
+          "Сметки за комунални услуги",
+          "Закупуване на енергия",
+          "Управление на въглеродните емисии",
+          "AI анализи"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Arcadia is an energy intelligence platform for businesses that replaces fragmented tools and manual workflows with one place to pay utility bills, buy energy and advance sustainability. It serves more than 1,000 enterprise customers globally and manages millions of meters.",
+          "The platform covers utility expense management, which centralizes, validates and pays utility invoices across a portfolio, and energy management and procurement, which supports procurement strategies aligned with a company's risk tolerance. Sustainability advising provides audit-ready emissions data for reporting and disclosure, backed by expert advisory.",
+          "Arcadia's data layer consolidates energy data from various sources into a unified model, using AI to standardize inputs, fill data gaps and reconcile anomalies. Advanced analytics turn this data into cost modeling, forecasts and scenario simulations. Arcadia also offers APIs for utility bill and interval data, tariff calculations and solar and storage analysis, and in 2026 it acquired ENGIE Impact."
+        ],
+        "bg": [
+          "Arcadia е платформа за енергийна интелигентност за бизнеса, която заменя разпокъсаните инструменти и ръчните процеси с едно място за плащане на сметки за комунални услуги, закупуване на енергия и напредък в устойчивостта. Тя обслужва над 1000 корпоративни клиенти по света и управлява милиони електромери.",
+          "Платформата обхваща управлението на разходите за комунални услуги, което централизира, проверява и плаща фактурите за целия портфейл, както и енергийния мениджмънт и закупуването на енергия, което подпомага стратегии за доставка, съобразени с допустимия риск на компанията. Консултациите по устойчивост предоставят готови за одит данни за емисиите за отчетност и оповестяване, подкрепени от експертни консултации.",
+          "Слоят с данни на Arcadia обединява енергийни данни от различни източници в единен модел, като използва AI за стандартизиране на входящите данни, попълване на липсващи данни и съгласуване на аномалии. Усъвършенстваните анализи превръщат тези данни в моделиране на разходите, прогнози и симулации на сценарии. Arcadia предлага и API за данни от сметки и интервални данни, изчисления на тарифи и анализ на соларни системи и системи за съхранение, а през 2026 г. придоби ENGIE Impact."
+        ]
+      },
+      "features": {
+        "en": [
+          "Utility expense management with centralized invoice validation and payment",
+          "Energy procurement and risk management",
+          "Audit-ready emissions data and sustainability reporting",
+          "Unified energy data model powered by AI",
+          "Cost modeling, forecasts and scenario simulations",
+          "APIs for utility data, tariffs and solar and storage analysis"
+        ],
+        "bg": [
+          "Управление на разходите за комунални услуги с централизирана проверка и плащане на фактури",
+          "Закупуване на енергия и управление на риска",
+          "Готови за одит данни за емисиите и отчетност за устойчивостта",
+          "Единен модел на енергийните данни, базиран на AI",
+          "Моделиране на разходите, прогнози и симулации на сценарии",
+          "API за данни за комунални услуги, тарифи и анализ на соларни системи и системи за съхранение"
+        ]
+      }
+    },
+    {
+      "slug": "greengeeks",
+      "name": "GreenGeeks",
+      "url": "https://www.greengeeks.com",
+      "category": "green-cloud-it",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Eco-friendly web hosting with a 300% renewable energy match",
+        "bg": "Екологичен уеб хостинг с компенсиране на 300% от енергията с възобновяема енергия"
+      },
+      "description": {
+        "en": "GreenGeeks is a web hosting provider focused on environmentally responsible hosting. It matches 300% of the electricity used by its hosting through renewable energy certificates and plants trees for each hosting account.",
+        "bg": "GreenGeeks е доставчик на уеб хостинг, фокусиран върху екологично отговорния хостинг. Той компенсира 300% от електроенергията, използвана за хостинга, чрез сертификати за възобновяема енергия и засажда дървета за всеки хостинг акаунт."
+      },
+      "tags": {
+        "en": [
+          "Green hosting",
+          "Web hosting",
+          "WordPress",
+          "Renewable energy",
+          "Reseller hosting"
+        ],
+        "bg": [
+          "Зелен хостинг",
+          "Уеб хостинг",
+          "WordPress",
+          "Възобновяема енергия",
+          "Риселър хостинг"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "GreenGeeks is a web hosting provider that positions itself as a leading provider of green energy web hosting. It offers hosting for websites, WordPress sites, WooCommerce stores and reseller hosting, with plans aimed at individuals, businesses and agencies.",
+          "GreenGeeks works with the Bonneville Environmental Foundation to purchase renewable energy certificates equal to three times the electricity use included in its annual calculation, covering servers and staff workstations. The electricity supplied to each data center still comes from its local grid. GreenGeeks has been a Green Power Partner since 2009 and works with One Tree Planted to plant a tree for each hosting account provisioned.",
+          "Alongside its environmental commitments, GreenGeeks offers performance and security features, a 99.9% uptime commitment, 24/7 support from hosting experts and a 30-day money-back guarantee."
+        ],
+        "bg": [
+          "GreenGeeks е доставчик на уеб хостинг, който се представя като водещ доставчик на хостинг със зелена енергия. Той предлага хостинг за уебсайтове, сайтове на WordPress, магазини на WooCommerce и риселър хостинг, с планове за физически лица, бизнеси и агенции.",
+          "GreenGeeks работи с Bonneville Environmental Foundation, за да закупува сертификати за възобновяема енергия, равни на три пъти потреблението на електроенергия в годишното му изчисление, включително за сървърите и работните станции на служителите. Електроенергията, доставяна до всеки център за данни, все пак идва от местната електроенергийна мрежа. GreenGeeks е партньор в програмата Green Power от 2009 г. и работи с One Tree Planted, за да засажда дърво за всеки създаден хостинг акаунт.",
+          "Освен екологичните си ангажименти, GreenGeeks предлага функции за производителност и сигурност, гаранция за 99,9% непрекъсната работа, денонощна поддръжка от хостинг експерти и 30-дневна гаранция за връщане на парите."
+        ]
+      },
+      "features": {
+        "en": [
+          "300% renewable energy match through renewable energy certificates",
+          "A tree planted with One Tree Planted for each hosting account",
+          "Hosting for websites, WordPress and WooCommerce",
+          "Reseller web hosting",
+          "99.9% uptime commitment",
+          "24/7 support and 30-day money-back guarantee"
+        ],
+        "bg": [
+          "Компенсиране на 300% от енергията чрез сертификати за възобновяема енергия",
+          "Засадено дърво с One Tree Planted за всеки хостинг акаунт",
+          "Хостинг за уебсайтове, WordPress и WooCommerce",
+          "Риселър уеб хостинг",
+          "Гаранция за 99,9% непрекъсната работа",
+          "Денонощна поддръжка и 30-дневна гаранция за връщане на парите"
+        ]
+      }
+    },
+    {
+      "slug": "kualo",
+      "name": "Kualo",
+      "url": "https://www.kualo.com",
+      "category": "green-cloud-it",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Fast, secure web hosting powered by 100% renewable energy",
+        "bg": "Бърз и сигурен уеб хостинг, захранван със 100% възобновяема енергия"
+      },
+      "description": {
+        "en": "Kualo is an independent web hosting company that has run its hosting on renewable energy since 2011. It offers web, WordPress, eCommerce and reseller hosting, as well as cloud VPS and dedicated servers, with support from real people around the clock.",
+        "bg": "Kualo е независима хостинг компания, която използва възобновяема енергия за своя хостинг от 2011 г. Тя предлага уеб, WordPress, eCommerce и риселър хостинг, както и облачни VPS и наети сървъри, с денонощна поддръжка от реални хора."
+      },
+      "tags": {
+        "en": [
+          "Green hosting",
+          "Renewable energy",
+          "WordPress",
+          "Cloud VPS",
+          "Reseller hosting"
+        ],
+        "bg": [
+          "Зелен хостинг",
+          "Възобновяема енергия",
+          "WordPress",
+          "Облачен VPS",
+          "Риселър хостинг"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Kualo is an independent web hosting provider that has hosted websites since 2000. It offers fast, secure hosting for websites, online shops and agencies, powered by 100% renewable energy and supported by real people day and night.",
+          "Its hosting range includes shared web hosting on NVMe storage, managed WordPress hosting, performance hosting, and hosting for WooCommerce, Magento and other eCommerce platforms. Agencies and resellers can host client sites under their own brand, and businesses that need their own server can choose cloud VPS, dedicated or self-managed servers. Every plan includes a free site move, and Kualo also offers an AI website builder.",
+          "Kualo first switched to renewable energy in 2011 and has planted tens of thousands of trees with Ecologi. It offers a 99.9%+ uptime guarantee, 24/7 support on live chat and tickets, and free hosting of its smallest plan for small registered charities."
+        ],
+        "bg": [
+          "Kualo е независим доставчик на уеб хостинг, който хоства уебсайтове от 2000 г. Той предлага бърз и сигурен хостинг за уебсайтове, онлайн магазини и агенции, захранван със 100% възобновяема енергия и с денонощна поддръжка от реални хора.",
+          "Гамата включва споделен уеб хостинг на NVMe хранилище, управляван WordPress хостинг, хостинг с повишена производителност и хостинг за WooCommerce, Magento и други eCommerce платформи. Агенциите и риселърите могат да хостват сайтовете на клиентите си под собствената си марка, а бизнесите, които се нуждаят от собствен сървър, могат да изберат облачен VPS, нает или самостоятелно управляван сървър. Всеки план включва безплатно преместване на сайта, а Kualo предлага и AI конструктор на уебсайтове.",
+          "Kualo преминава към възобновяема енергия през 2011 г. и е засадил десетки хиляди дървета с Ecologi. Компанията предлага гаранция за над 99,9% непрекъсната работа, денонощна поддръжка чрез чат на живо и заявки, както и безплатен най-малък план за малки регистрирани благотворителни организации."
+        ]
+      },
+      "features": {
+        "en": [
+          "Hosting powered by 100% renewable energy",
+          "Web, WordPress, performance and eCommerce hosting on NVMe storage",
+          "Reseller hosting and agency servers",
+          "Cloud VPS, dedicated and self-managed servers",
+          "Free site move with every plan and an AI website builder",
+          "24/7 support from real people and 99.9%+ uptime guarantee"
+        ],
+        "bg": [
+          "Хостинг, захранван със 100% възобновяема енергия",
+          "Уеб, WordPress, високопроизводителен и eCommerce хостинг на NVMe хранилище",
+          "Риселър хостинг и сървъри за агенции",
+          "Облачни VPS, наети и самостоятелно управлявани сървъри",
+          "Безплатно преместване на сайта с всеки план и AI конструктор на уебсайтове",
+          "Денонощна поддръжка от реални хора и гаранция за над 99,9% непрекъсната работа"
+        ]
+      }
+    },
+    {
+      "slug": "ecosia",
+      "name": "Ecosia",
+      "url": "https://www.ecosia.org",
+      "category": "green-cloud-it",
+      "audience": "consumer",
+      "pricing": "free",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-28",
+      "tagline": {
+        "en": "Not-for-profit search engine that funds tree planting and climate action",
+        "bg": "Търсачка с нестопанска цел, която финансира засаждане на дървета и климатични действия"
+      },
+      "description": {
+        "en": "Ecosia is a free, privacy-focused search engine from Berlin that dedicates 100% of its profits to climate action, primarily planting trees. It publishes monthly financial reports and updates from its tree-planting projects.",
+        "bg": "Ecosia е безплатна търсачка от Берлин, фокусирана върху поверителността, която отделя 100% от печалбата си за климатични действия, най-вече за засаждане на дървета. Тя публикува месечни финансови отчети и новини от проектите си за залесяване."
+      },
+      "tags": {
+        "en": [
+          "Search engine",
+          "Tree planting",
+          "Climate action",
+          "Privacy",
+          "Consumer app"
+        ],
+        "bg": [
+          "Търсачка",
+          "Засаждане на дървета",
+          "Климатични действия",
+          "Поверителност",
+          "Приложение за потребители"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Ecosia is a not-for-profit search engine and social business. It generates income through advertising, like other search engines, and dedicates 100% of its profits to climate action, primarily by planting trees where they are needed most.",
+          "Ecosia earns money when users click on ads in its search results, which are delivered through partnerships with Google AdSense and the Microsoft Advertising network. It describes itself as privacy-focused and publishes a monthly financial report showing how much money it makes, how much it invests in planting trees and which projects it supports.",
+          "Ecosia is available as a website, browser extensions and mobile apps. According to its 2026 wrap-up published on 28 December 2026, users' searches helped plant 32 million trees across 37 countries in 2026, with a record €13.8 million directed to tree-planting projects."
+        ],
+        "bg": [
+          "Ecosia е търсачка с нестопанска цел и социално предприятие. Подобно на други търсачки, тя генерира приходи от реклама и отделя 100% от печалбата си за климатични действия, най-вече чрез засаждане на дървета там, където са най-необходими.",
+          "Ecosia печели, когато потребителите кликват върху реклами в резултатите от търсенето, които се показват чрез партньорства с Google AdSense и Microsoft Advertising. Тя се определя като фокусирана върху поверителността и публикува месечен финансов отчет, който показва колко пари печели, колко инвестира в засаждане на дървета и кои проекти подкрепя.",
+          "Ecosia е достъпна като уебсайт, разширения за браузъри и мобилни приложения. Според годишния ѝ обзор за 2026 г., публикуван на 28 декември 2026 г., търсенията на потребителите са помогнали през 2026 г. да бъдат засадени 32 милиона дървета в 37 държави, като рекордните 13,8 милиона евро са насочени към проекти за залесяване."
+        ]
+      },
+      "features": {
+        "en": [
+          "Free web search on the website, browser extensions and mobile apps",
+          "100% of profits dedicated to climate action, primarily tree planting",
+          "Monthly published financial reports",
+          "Privacy-focused search",
+          "Tree-planting and restoration projects in dozens of countries",
+          "AI search features alongside regular search results"
+        ],
+        "bg": [
+          "Безплатно търсене в интернет чрез уебсайта, разширения за браузъри и мобилни приложения",
+          "100% от печалбата се отделя за климатични действия, най-вече засаждане на дървета",
+          "Ежемесечно публикувани финансови отчети",
+          "Търсене, фокусирано върху поверителността",
+          "Проекти за залесяване и възстановяване в десетки държави",
+          "AI функции за търсене наред с обичайните резултати"
         ]
       }
     }
