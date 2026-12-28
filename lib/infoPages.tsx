@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { Locale } from "@/lib/types";
-import { ContactEmail, InternalLink, infoLink, infoList, infoParagraph, type InfoSection } from "@/components/InfoPage";
+import { CompanyDetails, ContactEmail, InternalLink, infoLink, infoList, infoParagraph, type InfoSection } from "@/components/InfoPage";
 
 export type InfoPageKey = "about" | "privacy" | "terms";
 
@@ -172,10 +172,13 @@ function privacy(locale: Locale): InfoPageContent {
         {
           title: "Администратор на данните",
           content: (
-            <p className={infoParagraph}>
-              Администратор на данните за ekomko.com е екипът на Ekomko. За всички въпроси относно личните данни можете да
-              се свържете с нас на <ContactEmail />.
-            </p>
+            <>
+              <p className={infoParagraph}>
+                Собственик и оператор на уебсайта ekomko.com и администратор на личните данни е Биоевибул ЕООД. За всички
+                въпроси относно личните данни можете да се свържете с нас на <ContactEmail />.
+              </p>
+              <CompanyDetails locale="bg" heading="Данни за администратора" />
+            </>
           ),
         },
         {
@@ -286,10 +289,13 @@ function privacy(locale: Locale): InfoPageContent {
       {
         title: "Data controller",
         content: (
-          <p className={infoParagraph}>
-            The data controller for ekomko.com is the Ekomko team. For any questions about personal data, contact us at{" "}
-            <ContactEmail />.
-          </p>
+          <>
+            <p className={infoParagraph}>
+              The owner and operator of the website ekomko.com and the controller of personal data is Bioevibul EOOD.
+              For any questions about personal data, contact us at <ContactEmail />.
+            </p>
+            <CompanyDetails locale="en" heading="Controller details" />
+          </>
         ),
       },
       {
@@ -399,6 +405,18 @@ function terms(locale: Locale): InfoPageContent {
       ),
       sections: [
         {
+          id: "owner",
+          title: "Собственик и оператор",
+          content: (
+            <>
+              <p className={infoParagraph}>
+                Уебсайтът ekomko.com (директорията Ekomko) е собственост на и се управлява от Биоевибул ЕООД.
+              </p>
+              <CompanyDetails locale="bg" />
+            </>
+          ),
+        },
+        {
           title: "Информационен каталог",
           content: (
             <p className={infoParagraph}>
@@ -504,6 +522,18 @@ function terms(locale: Locale): InfoPageContent {
     title: "Terms & Affiliate Disclosure",
     intro: <p>These terms govern the use of ekomko.com. By using the site, you accept the terms below.</p>,
     sections: [
+      {
+        id: "owner",
+        title: "Owner and operator",
+        content: (
+          <>
+            <p className={infoParagraph}>
+              The website ekomko.com (the Ekomko directory) is owned and operated by Bioevibul EOOD.
+            </p>
+            <CompanyDetails locale="en" />
+          </>
+        ),
+      },
       {
         title: "Informational catalog",
         content: (
