@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "categories": [
     {
       "id": "carbon-accounting",
@@ -1337,6 +1337,142 @@
           "Търсене, фокусирано върху поверителността",
           "Проекти за залесяване и възстановяване в десетки държави",
           "AI функции за търсене наред с обичайните резултати"
+        ]
+      }
+    },
+    {
+      "slug": "ecologi",
+      "name": "Ecologi",
+      "url": "https://ecologi.com",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": false,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-29",
+      "tagline": {
+        "en": "B Corp-certified climate action platform to measure, reduce and report emissions and fund climate projects",
+        "bg": "Сертифицирана B Corp платформа за климатични действия за измерване, намаляване и отчитане на емисии и финансиране на климатични проекти"
+      },
+      "description": {
+        "en": "Ecologi is a UK climate action platform for businesses that combines Scope 1, 2 and 3 emissions management, science-based target setting and reporting with funding of verified carbon and nature restoration projects.",
+        "bg": "Ecologi е британска платформа за климатични действия за бизнеса, която съчетава управление на емисиите от обхват 1, 2 и 3, поставяне на научно обосновани цели и отчитане с финансиране на проверени въглеродни проекти и проекти за възстановяване на природата."
+      },
+      "tags": {
+        "en": [
+          "Carbon accounting",
+          "Scope 1-3",
+          "Net zero",
+          "Carbon credits",
+          "Tree planting",
+          "B Corp"
+        ],
+        "bg": [
+          "Въглеродно счетоводство",
+          "Обхват 1-3",
+          "Нетни нулеви емисии",
+          "Въглеродни кредити",
+          "Засаждане на дървета",
+          "B Corp"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Ecologi describes itself as the UK's most trusted B Corp-certified climate action platform. What started as a way for individuals to take personal climate action has grown into a carbon management platform used by more than 16,000 businesses, from one-person startups to multinational organisations navigating CSRD, SECR and science-based target setting.",
+          "The platform is built around Ecologi's 3Rs framework: Reduce, Restore, Report. Companies measure and manage their full Scope 1, 2 and 3 emissions, set science-aligned targets, fund verified carbon credits and nature restoration projects, and communicate progress in line with frameworks such as the GHG Protocol, SBTi, ISO 14064-1, SECR, PPN 006 and B Corp.",
+          "All carbon and nature projects are assessed through Ecologi's own Carbon Project Assessment Framework (CPAF) and Nature Project Assessment Framework (NPAF), and climate action is evidenced on a Public Impact Ledger. Businesses can also embed climate action into their sales through Ecologi's API or Shopify app."
+        ],
+        "bg": [
+          "Ecologi се определя като най-надеждната във Великобритания платформа за климатични действия със сертификат B Corp. Започнала като начин хората лично да предприемат климатични действия, днес тя е платформа за управление на въглеродните емисии, използвана от над 16 000 компании – от стартъпи с един служител до мултинационални организации, които се съобразяват с CSRD, SECR и научно обосновани цели.",
+          "Платформата е изградена около рамката 3Rs на Ecologi: Reduce, Restore, Report (намаляване, възстановяване, отчитане). Компаниите измерват и управляват пълните си емисии от обхват 1, 2 и 3, поставят научно обосновани цели, финансират проверени въглеродни кредити и проекти за възстановяване на природата и отчитат напредъка си според рамки като GHG Protocol, SBTi, ISO 14064-1, SECR, PPN 006 и B Corp.",
+          "Всички въглеродни и природни проекти се оценяват чрез собствените рамки на Ecologi – Carbon Project Assessment Framework (CPAF) и Nature Project Assessment Framework (NPAF), а климатичните действия се документират в публичен регистър на въздействието (Public Impact Ledger). Бизнесът може да вгради климатични действия и в продажбите си чрез API или приложението на Ecologi за Shopify."
+        ]
+      },
+      "features": {
+        "en": [
+          "Management and reporting of Scope 1, 2 and 3 emissions",
+          "Science-based target setting aligned with SBTi and the GHG Protocol",
+          "Funding of verified carbon credits and nature restoration projects",
+          "Reporting support for SECR, CSRD, PPN 006 and B Corp",
+          "API and Shopify app to embed climate action into sales",
+          "Public Impact Ledger with traceable evidence of climate action"
+        ],
+        "bg": [
+          "Управление и отчитане на емисии от обхват 1, 2 и 3",
+          "Поставяне на научно обосновани цели според SBTi и GHG Protocol",
+          "Финансиране на проверени въглеродни кредити и проекти за възстановяване на природата",
+          "Подкрепа при отчитане по SECR, CSRD, PPN 006 и B Corp",
+          "API и приложение за Shopify за вграждане на климатични действия в продажбите",
+          "Публичен регистър на въздействието с проследими доказателства"
+        ]
+      }
+    },
+    {
+      "slug": "normative",
+      "name": "Normative",
+      "url": "https://normative.io",
+      "category": "carbon-accounting",
+      "audience": "b2b",
+      "pricing": "enterprise",
+      "aiPowered": true,
+      "featured": false,
+      "affiliateUrl": "",
+      "addedAt": "2026-12-29",
+      "tagline": {
+        "en": "Audit-ready Scope 1, 2 and 3 carbon accounting with a dedicated climate advisor",
+        "bg": "Готово за одит въглеродно счетоводство за обхват 1, 2 и 3 с личен климатичен съветник"
+      },
+      "description": {
+        "en": "Normative is a carbon accounting platform that helps companies calculate, report and reduce Scope 1, 2 and 3 emissions using 349,000 emission factors, AI-driven data matching and a named GHG Protocol-certified Climate Strategy Advisor on every account.",
+        "bg": "Normative е платформа за въглеродно счетоводство, която помага на компаниите да изчисляват, отчитат и намаляват емисиите си от обхват 1, 2 и 3 с помощта на 349 000 емисионни фактора, AI съпоставяне на данни и личен сертифициран по GHG Protocol климатичен съветник за всеки клиент."
+      },
+      "tags": {
+        "en": [
+          "Carbon accounting",
+          "Scope 3",
+          "GHG Protocol",
+          "CSRD",
+          "SBTi",
+          "AI"
+        ],
+        "bg": [
+          "Въглеродно счетоводство",
+          "Обхват 3",
+          "GHG Protocol",
+          "CSRD",
+          "SBTi",
+          "Изкуствен интелект"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Normative is a carbon accounting platform that helps companies calculate, report and reduce Scope 1, 2 and 3 emissions. Calculations are built to GHG Protocol standards, independently verified by TÜV SÜD and fully traceable from source data to output, so the numbers can be defended in front of auditors, boards and CFOs.",
+          "Every Normative account includes a named, GHG Protocol-certified Climate Strategy Advisor who supports the company from data collection to SBTi target setting and audit preparation. The platform automates data ingestion with AI-driven categorisation, emission factor matching and quality control, drawing on a database of more than 349,000 emission factors covering over 200 countries.",
+          "Normative is offered in Essential and Premium packages, with a reporting suite built for SECR, CSRD, CDP and other standards, and verified supplier data through its Carbon Network for value chain emissions. Normative has announced that it is joining forces with Greenly to create a global leader in climate software."
+        ],
+        "bg": [
+          "Normative е платформа за въглеродно счетоводство, която помага на компаниите да изчисляват, отчитат и намаляват емисиите си от обхват 1, 2 и 3. Изчисленията следват стандартите на GHG Protocol, проверени са независимо от TÜV SÜD и са напълно проследими от изходните данни до резултата, така че могат да бъдат защитени пред одитори, бордове и финансови директори.",
+          "Всеки клиент на Normative получава личен климатичен съветник (Climate Strategy Advisor), сертифициран по GHG Protocol, който подкрепя компанията от събирането на данни до поставянето на цели по SBTi и подготовката за одит. Платформата автоматизира въвеждането на данни с AI категоризиране, съпоставяне на емисионни фактори и контрол на качеството, като използва база от над 349 000 емисионни фактора за повече от 200 държави.",
+          "Normative се предлага в пакети Essential и Premium, с модул за отчети по SECR, CSRD, CDP и други стандарти, както и с проверени данни от доставчици чрез своята мрежа Carbon Network за емисиите във веригата на доставки. Normative обяви, че обединява усилия с Greenly, за да създадат световен лидер в климатичния софтуер."
+        ]
+      },
+      "features": {
+        "en": [
+          "Scope 1, 2 and 3 calculations built to GHG Protocol standards and verified by TÜV SÜD",
+          "Named GHG Protocol-certified Climate Strategy Advisor on every account",
+          "AI-driven data ingestion, categorisation and emission factor matching",
+          "Database of 349,000+ emission factors covering 200+ countries",
+          "Reporting suite for SECR, CSRD, CDP and other standards",
+          "Verified supplier data through the Carbon Network"
+        ],
+        "bg": [
+          "Изчисления за обхват 1, 2 и 3 по стандартите на GHG Protocol, проверени от TÜV SÜD",
+          "Личен климатичен съветник, сертифициран по GHG Protocol, за всеки клиент",
+          "AI въвеждане, категоризиране на данни и съпоставяне на емисионни фактори",
+          "База с над 349 000 емисионни фактора за над 200 държави",
+          "Модул за отчети по SECR, CSRD, CDP и други стандарти",
+          "Проверени данни от доставчици чрез мрежата Carbon Network"
         ]
       }
     }
