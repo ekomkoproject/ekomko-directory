@@ -1,5 +1,8 @@
 import db from "@/data/tools.json";
 import type { Category, Tool, ToolsDatabase } from "./types";
+import { sortFeaturedFirst, validateToolFields } from "./tool-links";
+
+validateToolFields(db);
 
 const database = db as ToolsDatabase;
 
@@ -12,9 +15,7 @@ export function getCategories(): Category[] {
  * The alphabetical order is preserved within the featured and non-featured groups.
  */
 export function getTools(): Tool[] {
-  return [...database.tools].sort(
-    (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || a.name.localeCompare(b.name),
-  );
+  return sortFeaturedFirst([...database.tools].sort((a, b) => a.name.localeCompare(b.name)));
 }
 
 export function getToolBySlug(slug: string): Tool | undefined {
@@ -25,16 +26,17 @@ export function getCategoryById(id: string): Category | undefined {
   return database.categories.find((category) => category.id === id);
 }
 
-/** Related tools: same category first, then tools with the same audience, then the rest. */
+/** Related tools: selected by same category first, then same audience, then the rest. Featured tools are shown first among the selected tools. */
 export function getRelatedTools(tool: Tool, limit = 3): Tool[] {
   const score = (other: Tool) =>
     (other.category === tool.category ? 2 : 0) + (other.audience === tool.audience ? 1 : 0);
-  return database.tools
+  const related = database.tools
     .filter((other) => other.slug !== tool.slug)
     .map((other, index) => ({ other, index, score: score(other) }))
     .sort((a, b) => b.score - a.score || a.other.name.localeCompare(b.other.name))
     .slice(0, limit)
     .map((entry) => entry.other);
+  return sortFeaturedFirst(related);
 }
 
 export function getDatabaseMeta() {

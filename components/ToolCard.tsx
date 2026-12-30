@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Category, Locale, Tool } from "@/lib/types";
 import { getDictionary } from "@/lib/i18n";
 import { toolPath } from "@/lib/seo";
+import { isFeaturedTool } from "@/lib/tool-links";
 
 interface Props {
   tool: Tool;
@@ -15,12 +16,13 @@ interface Props {
  */
 export default function ToolCard({ tool, category, locale }: Props) {
   const t = getDictionary(locale);
+  const featured = isFeaturedTool(tool);
 
   return (
     <Link
       href={toolPath(locale, tool.slug)}
       className={`group flex h-full flex-col rounded-2xl border bg-white p-6 transition-all hover:shadow-md ${
-        tool.featured
+        featured
           ? "border-forest-800 ring-1 ring-forest-800 hover:border-forest-900"
           : "border-line hover:border-forest-700"
       }`}
@@ -42,7 +44,7 @@ export default function ToolCard({ tool, category, locale }: Props) {
             </div>
           </div>
           <div className="flex shrink-0 flex-col items-end gap-1.5">
-            {tool.featured && (
+            {featured && (
               <span className="inline-flex items-center gap-1 rounded-full bg-forest-800 px-2.5 py-1 text-xs font-semibold uppercase tracking-wide text-white ring-1 ring-forest-950/10">
                 <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden="true">
                   <path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z" />

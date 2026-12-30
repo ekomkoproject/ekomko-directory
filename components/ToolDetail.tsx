@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Locale, Tool } from "@/lib/types";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { getCategoryById, getRelatedTools } from "@/lib/tools";
+import { getToolExternalLink, isFeaturedTool } from "@/lib/tool-links";
 import { absoluteUrl, homePath, toolPath } from "@/lib/seo";
 import Footer from "./Footer";
 import Header from "./Header";
@@ -32,17 +33,8 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
   const features = tool.features?.[locale] ?? [];
   const related = getRelatedTools(tool, 3);
   const aiLabel = tool.aiPowered ? t.aiBadge : t.aiStandard;
-  const isFeatured = tool.featured === true;
-  // Affiliate link (if set) takes precedence and is marked sponsored.
-  // Otherwise: featured listings get a direct DoFollow link; other listings are marked nofollow.
-  const affiliateUrl = tool.affiliateUrl?.trim() ?? "";
-  const hasAffiliate = affiliateUrl.length > 0;
-  const externalHref = hasAffiliate ? affiliateUrl : tool.url;
-  const externalRel = hasAffiliate
-    ? "sponsored noopener noreferrer"
-    : isFeatured
-      ? "noopener noreferrer"
-      : "noopener noreferrer nofollow";
+  const isFeatured = isFeaturedTool(tool);
+  const { href: externalHref, rel: externalRel } = getToolExternalLink(tool);
 
   const jsonLd = {
     "@context": "https://schema.org",

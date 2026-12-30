@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import type { Audience, Category, Locale, Pricing, Tool } from "@/lib/types";
 import { getDictionary } from "@/lib/i18n";
 import ToolCard from "./ToolCard";
+import { sortFeaturedFirst } from "@/lib/tool-links";
 
 interface Props {
   tools: Tool[];
@@ -30,7 +31,7 @@ export default function Directory({ tools, categories, locale }: Props) {
 
   const filtered = useMemo(() => {
     const q = normalize(query.trim());
-    return tools.filter((tool) => {
+    return sortFeaturedFirst(tools.filter((tool) => {
       if (category !== "all" && tool.category !== category) return false;
       // "Both" tools serve B2B and consumers, so they appear under either audience filter.
       if (audience !== "all" && tool.audience !== audience && tool.audience !== "both") return false;
@@ -56,7 +57,7 @@ export default function Directory({ tools, categories, locale }: Props) {
         ].join(" "),
       );
       return q.split(/\s+/).every((word) => haystack.includes(word));
-    });
+    }));
   }, [tools, query, category, audience, pricing, aiOnly, categoryById]);
 
   const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly;

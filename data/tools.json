@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "categories": [
     {
       "id": "carbon-accounting",
@@ -40,7 +40,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
@@ -104,7 +104,7 @@
       "audience": "b2b",
       "pricing": "freemium",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
@@ -168,7 +168,7 @@
       "audience": "both",
       "pricing": "freemium",
       "aiPowered": false,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
@@ -232,7 +232,7 @@
       "audience": "both",
       "pricing": "freemium",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
@@ -296,7 +296,7 @@
       "audience": "b2b",
       "pricing": "freemium",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-27",
       "tagline": {
@@ -360,7 +360,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -424,7 +424,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -490,7 +490,7 @@
       "audience": "b2b",
       "pricing": "paid",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -556,7 +556,7 @@
       "audience": "b2b",
       "pricing": "paid",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -622,7 +622,7 @@
       "audience": "b2b",
       "pricing": "freemium",
       "aiPowered": false,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -688,7 +688,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -754,7 +754,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -820,7 +820,7 @@
       "audience": "b2b",
       "pricing": "paid",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -886,7 +886,7 @@
       "audience": "b2b",
       "pricing": "paid",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -952,7 +952,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -1018,7 +1018,7 @@
       "audience": "both",
       "pricing": "free",
       "aiPowered": false,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -1084,7 +1084,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -1150,7 +1150,7 @@
       "audience": "both",
       "pricing": "paid",
       "aiPowered": false,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -1216,7 +1216,7 @@
       "audience": "both",
       "pricing": "paid",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -1282,7 +1282,7 @@
       "audience": "consumer",
       "pricing": "free",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-28",
       "tagline": {
@@ -1348,7 +1348,7 @@
       "audience": "b2b",
       "pricing": "paid",
       "aiPowered": false,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-29",
       "tagline": {
@@ -1416,7 +1416,7 @@
       "audience": "b2b",
       "pricing": "enterprise",
       "aiPowered": true,
-      "featured": false,
+      "isFeatured": false,
       "affiliateUrl": "",
       "addedAt": "2026-12-29",
       "tagline": {

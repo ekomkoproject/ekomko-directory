@@ -36,7 +36,8 @@ All tools live in `data/tools.json`. To add a tool, append an object to the `too
   "audience": "b2b",
   "pricing": "freemium",
   "aiPowered": true,
-  "featured": false,
+  "isFeatured": false,
+  "isSponsored": false,
   "affiliateUrl": "",
   "addedAt": "2026-12-28",
   "tagline": { "en": "Short English tagline", "bg": "Кратко описание на български" },
@@ -79,17 +80,36 @@ All tools live in `data/tools.json`. To add a tool, append an object to the `too
 Field values:
 
 - `slug`: unique, lowercase, hyphens only. It becomes the URL: `/tool/<slug>` and `/bg/tool/<slug>`. The tool page, its metadata and the sitemap entry are generated automatically.
-- `url`: official website of the tool (the "Visit official website" button on the tool page opens it in a new tab).
+- `url`: official website of the tool (absolute HTTP or HTTPS URL). Outbound links on the tool page open it in a new tab with UTM parameters, unless a non-empty `affiliateUrl` is set. JSON-LD (`sameAs`) and the displayed hostname always use this official URL.
 - `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`). Add a new category there with `en` and `bg` names if needed.
 - `audience`: `b2b`, `consumer` or `both`.
 - `pricing`: `free`, `freemium`, `paid` or `enterprise`.
 - `aiPowered`: `true` or `false`.
-- `featured`: `true` or `false` (default `false`). Tools with `featured: true` (paid Featured Listing) are always pinned at the top of the directory, keeping the alphabetical order within the featured and non-featured groups. They show a “Featured” (EN) / “Препоръчан” (BG) badge and a dark-green highlight border on the card and the tool page, and their official website link on the tool page is DoFollow (`rel="noopener noreferrer"`). Non-featured tools use `rel="noopener noreferrer nofollow"`.
-- `affiliateUrl` (optional): affiliate (partner) link, or `""` if there is none. When it is a non-empty URL, the “Visit official website” button and the official website link on the tool page open `affiliateUrl` in a new tab with `rel="sponsored noopener noreferrer"`. When it is empty or omitted, they open `url` with the usual `rel` (DoFollow for featured tools, `nofollow` otherwise). The hostname shown under the button and in the details panel always stays the official website (`url`).
+- `isFeatured` (optional): `true` or `false` (default `false`). Tools with `isFeatured: true` (including paid Featured Listings) are always pinned at the top of the directory, category and search results, and related tools, keeping the existing order within the featured and non-featured groups. The main directory is alphabetical within each group. Featured tools show a “Featured” (EN) / “Препоръчан” (BG) badge and a dark-green highlight border on the card and the tool page. This field does not affect the outbound link’s `rel` attribute. It replaces the legacy `featured` field; use `isFeatured` for new and updated tools. Legacy `featured` is still read only if `isFeatured` is omitted.
+- `isSponsored` (optional): `true` or `false` (default `false`). When `true`, both outbound links on the tool page use `rel="nofollow sponsored"`. When `false` or omitted, they use `rel="noopener noreferrer"`. Set this to `true` for sponsored listings and whenever an affiliate link is added, so the link is disclosed to search engines.
+- `affiliateUrl` (optional): affiliate (partner) link, or `""` if there is none. When it is a non-empty URL, the “Visit official website” button and the official website link on the tool page open `affiliateUrl` unchanged in a new tab. When it is empty or omitted, they open `url` with `utm_source=ekomko.com&utm_medium=directory`. Existing query parameters and fragments are preserved, and a UTM parameter that is already present is not duplicated or overwritten. The `rel` attribute is determined only by `isSponsored`. The hostname shown under the button and in the details panel always stays the official website (`url`).
 - `addedAt`: ISO date (`YYYY-MM-DD`); shown on the tool page and used as `lastModified` in the sitemap.
 - `description`: short summary for the directory card.
 - `fullDescription` (recommended): 2–3 paragraphs per language for the tool page. If omitted, the tool page shows `description` instead.
 - `features` (recommended): 5–6 concrete key benefits / features per language. If omitted, the features section is hidden.
+
+### Manual and automated additions
+
+Every new entry, whether added manually or by an automated routine, follows the JSON format in this README and the `Tool` type in `lib/types.ts`. `affiliateUrl`, `isSponsored` and `isFeatured` are optional and independent of each other. For a standard new tool, omit the two boolean fields or set them to `false`, and set `"affiliateUrl": ""` until an actual partner link is available. Do not invent affiliate links.
+
+Example of a featured, sponsored tool with an affiliate link:
+
+```json
+{
+  "affiliateUrl": "https://example.com/?ref=ekomko",
+  "isSponsored": true,
+  "isFeatured": true
+}
+```
+
+Add these properties to the full tool object; they do not replace its required fields. When updating an existing tool, preserve its existing values unless they are intentionally being changed.
+
+`lib/tool-links.ts` validates the optional fields and URLs, and fails if they have invalid types. Run `npm run lint` and `npm run build` before publishing.
 
 After editing, update `updatedAt` at the top of the file, then commit and push to `main` — Vercel rebuilds and deploys automatically.
 
@@ -97,7 +117,7 @@ After editing, update `updatedAt` at the top of the file, then commit and push t
 
 The submit pages present two plans — **Standard Listing** (Free: standard review and listing within 14 days) and **Featured Listing** (€49 one-time: published within 24 hours, “Featured” badge, pinned at the top, direct DoFollow link) — and a form with 8 required fields: software name, official website, short description, category, audience, pricing model, plan and contact email.
 
-The form (`components/SubmitForm.tsx`) sends the submission to the [Web3Forms](https://web3forms.com) API (`POST https://api.web3forms.com/submit`, JSON) with the fields `access_key`, `subject`, `from_name`, `botcheck` (honeypot), `software_name`, `website_url`, `short_description`, `category`, `audience`, `pricing_model`, `plan`, `contact_email` and `locale`. After a successful submission it shows a localized confirmation; for the Featured plan it states that a payment link will be sent to the provided email within 24 hours. Approved Featured tools are added to `data/tools.json` with `"featured": true`.
+The form (`components/SubmitForm.tsx`) sends the submission to the [Web3Forms](https://web3forms.com) API (`POST https://api.web3forms.com/submit`, JSON) with the fields `access_key`, `subject`, `from_name`, `botcheck` (honeypot), `software_name`, `website_url`, `short_description`, `category`, `audience`, `pricing_model`, `plan`, `contact_email` and `locale`. After a successful submission it shows a localized confirmation; for the Featured plan it states that a payment link will be sent to the provided email within 24 hours. Approved Featured tools are added to `data/tools.json` with `"isFeatured": true`.
 
 ## Project structure
 
@@ -114,5 +134,5 @@ app/sitemap.ts             Dynamic sitemap.xml (home + submit + info/legal + all
 app/robots.ts              robots.txt pointing to the sitemap
 components/                Header, LanguageSwitcher, HomePage, Directory (search + filters), ToolCard, ToolDetail, SubmitForm, InfoPage, Footer
 data/tools.json            Tool database (categories + tools, bilingual texts)
-lib/                       Types, data access, UI translations (i18n), SEO helpers (URLs, page metadata), bilingual info/legal page content
+lib/                       Types, data access, outbound links, validation, UI translations (i18n), SEO helpers (URLs, page metadata), bilingual info/legal page content
 ```

@@ -19,14 +19,18 @@ export interface Tool {
   name: string;
   /** Official website of the tool. */
   url: string;
-  /** Optional affiliate (partner) link. When non-empty, the tool page's outbound links open it (rel="sponsored noopener noreferrer") instead of "url". */
+  /** Optional affiliate (partner) link. When non-empty, outbound links open it unchanged. Otherwise they open "url" with UTM parameters. */
   affiliateUrl?: string;
+  /** Optional: true marks outbound links rel="nofollow sponsored"; false or omitted uses rel="noopener noreferrer". */
+  isSponsored?: boolean;
+  /** Optional featured listing: pinned at the top of tool lists with a "Featured" / "Препоръчан" badge. Defaults to false. */
+  isFeatured?: boolean;
   /** Must match a Category id from the "categories" list. */
   category: string;
   audience: Audience;
   pricing: Pricing;
   aiPowered: boolean;
-  /** Featured (paid priority) listing: pinned at the top of the directory with a "Featured" / "Препоръчан" badge and a DoFollow link to the official website. Defaults to false. */
+  /** @deprecated Legacy featured flag. Use isFeatured instead; this is used only when isFeatured is omitted. */
   featured?: boolean;
   /** ISO date (YYYY-MM-DD) the tool was added to the directory. */
   addedAt: string;
