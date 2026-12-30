@@ -6,7 +6,7 @@ Bilingual (English / Bulgarian) directory of digital tools, SaaS and AI applicat
 - Bulgarian: `/bg`
 - Tool pages (English): `/tool/<slug>` (e.g. `/tool/watershed`)
 - Tool pages (Bulgarian): `/bg/tool/<slug>` (e.g. `/bg/tool/watershed`)
-- Submit pages: `/submit` (English) and `/bg/submit` (Bulgarian), linked from the “+ Submit Tool” / “+ Добави софтуер” button in the top-right header.
+- Submit pages: `/submit` (English) and `/bg/submit` (Bulgarian), linked from the “+ Submit Tool” / “+ Добави инструмент” button in the top-right header.
 - Informational and legal pages: `/about`, `/privacy`, `/terms` (English) and `/bg/about`, `/bg/privacy`, `/bg/terms` (Bulgarian), linked from the footer.
 - Language switcher (EN / BG) in the top-right header; on a tool page it switches to the same tool in the other language, and on a submit page or an informational page it switches to the same page in the other language.
 - Vercel Web Analytics (`<Analytics />` from `@vercel/analytics/next` in both root layouts) collects anonymous, cookie-free traffic statistics.
