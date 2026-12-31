@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "categories": [
     {
       "id": "carbon-accounting",
@@ -1473,6 +1473,142 @@
           "База с над 349 000 емисионни фактора за над 200 държави",
           "Модул за отчети по SECR, CSRD, CDP и други стандарти",
           "Проверени данни от доставчици чрез мрежата Carbon Network"
+        ]
+      }
+    },
+    {
+      "slug": "shortpixel",
+      "name": "ShortPixel",
+      "url": "https://shortpixel.com",
+      "category": "green-cloud-it",
+      "audience": "both",
+      "pricing": "freemium",
+      "aiPowered": true,
+      "affiliateUrl": "",
+      "isSponsored": false,
+      "isFeatured": false,
+      "addedAt": "2026-12-31",
+      "tagline": {
+        "en": "Compress and convert images for faster, lighter websites",
+        "bg": "Компресиране и конвертиране на изображения за по-бързи и по-леки уебсайтове"
+      },
+      "description": {
+        "en": "ShortPixel is an image optimization service that reduces file sizes and converts images to WebP and AVIF. It helps website owners, freelancers and agencies speed up their sites and reduce data transfer.",
+        "bg": "ShortPixel е услуга за оптимизация на изображения, която намалява размера на файловете и ги конвертира в WebP и AVIF. Тя помага на собственици на сайтове, фрийлансъри и агенции да ускорят сайтовете си и да намалят преноса на данни."
+      },
+      "tags": {
+        "en": [
+          "Image optimization",
+          "Green IT",
+          "WordPress",
+          "WebP",
+          "AVIF",
+          "Website performance"
+        ],
+        "bg": [
+          "Оптимизация на изображения",
+          "Зелени ИТ",
+          "WordPress",
+          "WebP",
+          "AVIF",
+          "Производителност на уебсайтове"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "ShortPixel is an image optimization service developed in Bucharest, Romania. It compresses and resizes images, including JPG, PNG, GIF and HEIC files, and also supports PDF compression. Smaller files load faster and reduce the load on network resources and the data consumed by visitors.",
+          "The ShortPixel Image Optimizer plugin for WordPress can optimize an entire media library in bulk and process new uploads automatically. The separate Adaptive Images plugin serves images scaled to the size needed for each placement through a global CDN. Developers who do not use WordPress can use ShortPixel's developer tools, and online tools are available for individual files.",
+          "Users can choose from Lossy, Glossy and Lossless compression, while AI-powered Smart Cropping creates thumbnails centered on the main subject. Original images are backed up locally and can be restored. ShortPixel offers a free plan, unlimited subscriptions and one-time payment options."
+        ],
+        "bg": [
+          "ShortPixel е услуга за оптимизация на изображения, разработена в Букурещ, Румъния. Тя компресира и променя размерите на изображения, включително файлове JPG, PNG, GIF и HEIC, и поддържа компресиране на PDF файлове. По-малките файлове се зареждат по-бързо, намаляват натоварването на мрежовите ресурси и спестяват данни на посетителите.",
+          "Разширението ShortPixel Image Optimizer за WordPress може да оптимизира групово цялата медийна библиотека и да обработва автоматично новите качени файлове. Отделното разширение Adaptive Images предоставя чрез глобална CDN мрежа изображения, оразмерени според мястото, на което се показват. Разработчиците, които не използват WordPress, разполагат с инструменти за разработчици, а за отделни файлове има онлайн инструменти.",
+          "Потребителите могат да избират между компресиране със загуби (Lossy), Glossy и без загуби (Lossless), а функцията Smart Cropping използва изкуствен интелект, за да създава миниатюри, фокусирани върху основния обект. Оригиналните изображения се архивират локално и могат да бъдат възстановени. ShortPixel предлага безплатен план, неограничени абонаменти и възможност за еднократно плащане."
+        ]
+      },
+      "features": {
+        "en": [
+          "Lossy, Glossy and Lossless compression for images, plus PDF compression",
+          "Conversion to next-generation WebP and AVIF formats",
+          "Bulk and automatic optimization with the WordPress plugin",
+          "Adaptive image sizing delivered through a global CDN",
+          "AI-powered Smart Cropping and control over EXIF metadata",
+          "Automatic backups of original images and one-click restoration"
+        ],
+        "bg": [
+          "Компресиране на изображения в режими Lossy, Glossy и Lossless, както и компресиране на PDF",
+          "Конвертиране в съвременните формати WebP и AVIF",
+          "Групова и автоматична оптимизация чрез разширението за WordPress",
+          "Адаптивно оразмеряване на изображенията и предоставянето им чрез глобална CDN мрежа",
+          "Интелигентно изрязване с изкуствен интелект и управление на EXIF метаданните",
+          "Автоматично архивиране на оригиналните изображения и възстановяване с едно щракване"
+        ]
+      }
+    },
+    {
+      "slug": "tado",
+      "name": "tado°",
+      "url": "https://www.tado.com/en",
+      "category": "energy-management",
+      "audience": "consumer",
+      "pricing": "paid",
+      "aiPowered": true,
+      "affiliateUrl": "",
+      "isSponsored": false,
+      "isFeatured": false,
+      "addedAt": "2026-12-31",
+      "tagline": {
+        "en": "Smart heating control that helps European homes save energy",
+        "bg": "Интелигентно управление на отоплението за пестене на енергия в европейските домове"
+      },
+      "description": {
+        "en": "tado° combines smart thermostats with a mobile app to help households control heating in each room and reduce energy use. It supports radiators, boilers, underfloor heating, air conditioners and heat pumps.",
+        "bg": "tado° съчетава интелигентни термостати с мобилно приложение, което помага на домакинствата да управляват отоплението във всяка стая и да намалят потреблението на енергия. Поддържа радиатори, котли, подово отопление, климатици и термопомпи."
+      },
+      "tags": {
+        "en": [
+          "Smart heating",
+          "Energy efficiency",
+          "Smart thermostat",
+          "Home energy",
+          "Heat pumps"
+        ],
+        "bg": [
+          "Интелигентно отопление",
+          "Енергийна ефективност",
+          "Интелигентен термостат",
+          "Енергия в дома",
+          "Термопомпи"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "tado° is a smart home climate control system created by a company based in Munich, Germany. With its smart thermostats and app, users can set individual temperatures and schedules for each room and control their heating from anywhere. The devices are designed for easy do-it-yourself installation, making them suitable for both homeowners and renters.",
+          "Every tado° device comes with the free version of the app, which includes remote control, smart schedules and smart home integration. The optional AI Assist subscription adds automation that learns household routines and room characteristics, lowers the temperature when nobody is home and detects open windows. It also provides reports on energy consumption and costs.",
+          "The same app can manage heat pumps and electric vehicle charging, including using solar energy when available. tado° requires the purchase of compatible hardware; users should check which products work with their heating system and are available in their country before buying."
+        ],
+        "bg": [
+          "tado° е система за интелигентно управление на микроклимата в дома, създадена от компания със седалище в Мюнхен, Германия. Чрез интелигентните термостати и приложението потребителите могат да задават отделни температури и графици за всяка стая и да управляват отоплението отвсякъде. Устройствата са създадени за лесен самостоятелен монтаж и са подходящи както за собственици, така и за наематели.",
+          "Към всяко устройство tado° се предоставя безплатната версия на приложението, която включва дистанционно управление, интелигентни графици и интеграция с интелигентен дом. Допълнителният абонамент AI Assist добавя автоматизация с изкуствен интелект, която научава навиците на домакинството и особеностите на стаите, понижава температурата, когато няма никого, и разпознава отворени прозорци. Той предлага и отчети за потреблението на енергия и разходите.",
+          "Същото приложение може да управлява термопомпи и зареждането на електрически автомобили, включително чрез използване на слънчева енергия, когато има такава. За използването на tado° е необходимо закупуване на съвместими устройства; преди покупка потребителите трябва да проверят кои продукти работят с тяхната отоплителна система и се предлагат в тяхната държава."
+        ]
+      },
+      "features": {
+        "en": [
+          "Individual temperatures and schedules for every room",
+          "Remote heating control from a smartphone",
+          "Support for radiators, boilers, underfloor heating, air conditioners and heat pumps",
+          "Optional AI Assist with adaptive heating, geofencing and open window detection",
+          "Electric vehicle charging based on electricity rates or home solar energy",
+          "Voice control with Alexa, Google and Apple, and Matter integration"
+        ],
+        "bg": [
+          "Отделни температури и графици за всяка стая",
+          "Дистанционно управление на отоплението от смартфон",
+          "Поддръжка на радиатори, котли, подово отопление, климатици и термопомпи",
+          "Допълнителен AI Assist с адаптивно отопление, геозони и разпознаване на отворени прозорци",
+          "Зареждане на електрически автомобили според цената на електроенергията или със слънчева енергия от дома",
+          "Гласово управление чрез Alexa, Google и Apple и интеграция с Matter"
         ]
       }
     }
