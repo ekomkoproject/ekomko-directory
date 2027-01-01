@@ -2513,6 +2513,359 @@
         "en": "Battery (3 × AA)",
         "bg": "Батерии (3 × AA)"
       }
+    },
+    {
+      "slug": "sensecap-s2120",
+      "name": "Seeed Studio SenseCAP S2120 8-in-1 LoRaWAN Weather Sensor",
+      "url": "https://www.seeedstudio.com/sensecap-s2120-lorawan-8-in-1-weather-sensor-p-5436.html",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Eight weather measurements in one solar-assisted LoRaWAN station",
+        "bg": "Осем метеорологични показателя в една LoRaWAN станция със соларен панел"
+      },
+      "description": {
+        "en": "The SenseCAP S2120 from Seeed Studio measures temperature, humidity, wind speed and direction, rainfall intensity, light intensity, UV index and barometric pressure. It sends local weather data over LoRaWAN for farms, gardens and environmental monitoring.",
+        "bg": "SenseCAP S2120 на Seeed Studio измерва температура, влажност, скорост и посока на вятъра, интензивност на валежите, осветеност, UV индекс и атмосферно налягане. Станцията изпраща местни метеорологични данни чрез LoRaWAN за стопанства, градини и екологичен мониторинг."
+      },
+      "tags": {
+        "en": [
+          "Weather station",
+          "LoRaWAN",
+          "Smart agriculture",
+          "Rainfall",
+          "Meteorology"
+        ],
+        "bg": [
+          "Метеорологична станция",
+          "LoRaWAN",
+          "Интелигентно земеделие",
+          "Валежи",
+          "Метеорология"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Seeed Studio SenseCAP S2120 brings local weather observations to a single outdoor device. It measures air temperature from −40 to 80 °C, relative humidity, wind speed up to 50 m/s, wind direction, rainfall intensity, light intensity, UV index and barometric pressure, giving farmers and researchers a detailed picture of conditions on site.",
+          "The station transmits data using LoRaWAN v1.0.3 and supports the European EU868 frequency plan as well as several other regional plans. It works with networks such as The Things Network, Loriot, ChirpStack and Helium; LoRaWAN coverage is required. Current and historical readings can be viewed in the SenseCAP Mate app and SenseCAP Portal, while Bluetooth lets users configure the device without writing code.",
+          "A 0.5 W solar panel powers the station when sunlight is available, and three AA batteries (not included) take over otherwise. Optional support for an external six-battery compartment extends operating time. The S2120 can be combined with SenseCAP soil sensors to base irrigation and crop management on both weather and soil data. Seeed Studio notes that the station still requires maintenance, particularly in harsh environments."
+        ],
+        "bg": [
+          "Seeed Studio SenseCAP S2120 събира местните метеорологични наблюдения в едно устройство за външен монтаж. Станцията измерва температура на въздуха от −40 до 80 °C, относителна влажност, скорост на вятъра до 50 m/s, посока на вятъра, интензивност на валежите, осветеност, UV индекс и атмосферно налягане, като дава на земеделските производители и изследователите подробна представа за условията на място.",
+          "Станцията предава данните чрез LoRaWAN v1.0.3 и поддържа европейския честотен план EU868 и няколко други регионални плана. Работи с мрежи като The Things Network, Loriot, ChirpStack и Helium; необходимо е LoRaWAN покритие. Текущите и историческите показания могат да се преглеждат в приложението SenseCAP Mate и в SenseCAP Portal, а чрез Bluetooth устройството се настройва без писане на код.",
+          "При наличие на слънчева светлина станцията се захранва от соларен панел с мощност 0,5 W, а в останалото време използва три батерии AA (не са включени в комплекта). Допълнително външно отделение за шест батерии удължава времето за работа. S2120 може да се използва заедно с почвените сензори SenseCAP, за да се планират напояването и грижата за културите според времето и състоянието на почвата. Seeed Studio отбелязва, че станцията се нуждае от поддръжка, особено при тежки условия на средата."
+        ]
+      },
+      "features": {
+        "en": [
+          "Eight weather parameters measured by one compact outdoor station",
+          "Air temperature accuracy of ±0.5 °C between 0 and 80 °C",
+          "LoRaWAN range of 2–10 km, depending on the gateway antenna and surroundings",
+          "Solar panel with replaceable AA batteries for backup",
+          "No-code Bluetooth configuration through the SenseCAP Mate app",
+          "Supports EU868 and other selectable regional frequency plans"
+        ],
+        "bg": [
+          "Осем метеорологични показателя, измервани от една компактна външна станция",
+          "Точност при измерване на температурата на въздуха ±0,5 °C в диапазона от 0 до 80 °C",
+          "Обхват на LoRaWAN от 2 до 10 km в зависимост от антената на шлюза и околната среда",
+          "Соларен панел и сменяеми батерии AA за резервно захранване",
+          "Настройка чрез Bluetooth без писане на код в приложението SenseCAP Mate",
+          "Поддръжка на EU868 и други избираеми регионални честотни планове"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Air temperature",
+          "Air humidity",
+          "Wind speed",
+          "Wind direction",
+          "Rainfall intensity",
+          "Light intensity",
+          "UV index",
+          "Barometric pressure"
+        ],
+        "bg": [
+          "Температура на въздуха",
+          "Влажност на въздуха",
+          "Скорост на вятъра",
+          "Посока на вятъра",
+          "Интензивност на валежите",
+          "Осветеност",
+          "UV индекс",
+          "Атмосферно налягане"
+        ]
+      },
+      "connectivity": [
+        "LoRaWAN",
+        "Bluetooth (setup only)"
+      ],
+      "power": {
+        "en": "Solar panel (0.5 W) and batteries (3 × 1.5 V AA, not included)",
+        "bg": "Соларен панел (0,5 W) и батерии (3 × AA 1,5 V, не са включени)"
+      }
+    },
+    {
+      "slug": "sensecap-s2104",
+      "name": "Seeed Studio SenseCAP S2104 LoRaWAN Soil Moisture and Temperature Sensor",
+      "url": "https://www.seeedstudio.com/SenseCAP-S2104-LoRaWAN-Soil-Temperature-and-Moisture-Sensor-p-5357.html",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Long-range LoRaWAN soil monitoring for irrigation and drought tracking",
+        "bg": "Следене на почвата чрез LoRaWAN на големи разстояния за напояване и контрол на засушаването"
+      },
+      "description": {
+        "en": "The SenseCAP S2104 is a battery-powered LoRaWAN sensor that measures soil moisture and temperature and sends the readings from fields, greenhouses and gardens. Its IP66 enclosure and battery life of up to 10 years suit long-term outdoor monitoring.",
+        "bg": "SenseCAP S2104 е LoRaWAN сензор на батерия, който измерва влажността и температурата на почвата и изпраща показанията от ниви, оранжерии и градини. Корпусът IP66 и животът на батерията до 10 години го правят подходящ за дългосрочен мониторинг на открито."
+      },
+      "tags": {
+        "en": [
+          "Soil moisture",
+          "Soil temperature",
+          "LoRaWAN",
+          "Irrigation",
+          "Drought monitoring"
+        ],
+        "bg": [
+          "Почвена влажност",
+          "Температура на почвата",
+          "LoRaWAN",
+          "Напояване",
+          "Мониторинг на засушаване"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Seeed Studio SenseCAP S2104 helps growers decide when and how much to irrigate by measuring volumetric water content in the soil (0–100%) and soil temperature (−40 to +80 °C). The probe is attached by a 5 m cable. Typical applications include agricultural irrigation, greenhouses, gardens, drought monitoring and turf management.",
+          "Data travels over LoRaWAN v1.0.3 across a range of 2–10 km, depending on the gateway antenna and the environment. Every device supports seven frequency plans, including EU868, and works with standard LoRaWAN networks such as The Things Network, Loriot and ChirpStack, as well as Helium. A LoRaWAN network is required. Remote readings are available through SenseCAP Portal and the SenseCAP Mate app, and the portal offers MQTT and an HTTP API for further integration.",
+          "The IP66 enclosure protects the transmitter in rain, dust and strong sunlight. A replaceable, non-rechargeable Li-SOCl2 battery provides up to 10 years of operation, although actual life depends on the upload interval, data payload and distance to the gateway. At first power-up, users select the frequency plan over Bluetooth in the SenseCAP Mate app, which guides them through a four-step, no-code setup."
+        ],
+        "bg": [
+          "Seeed Studio SenseCAP S2104 помага на земеделските производители да решават кога и колко да поливат, като измерва обемното съдържание на вода в почвата (0–100%) и температурата на почвата (−40 до +80 °C). Сондата е свързана с кабел с дължина 5 m. Типичните приложения са напояване в земеделието, оранжерии, градини, мониторинг на засушаване и поддържане на тревни площи.",
+          "Данните се предават чрез LoRaWAN v1.0.3 на разстояние от 2 до 10 km в зависимост от антената на шлюза и околната среда. Всяко устройство поддържа седем честотни плана, включително EU868, и работи със стандартни LoRaWAN мрежи като The Things Network, Loriot и ChirpStack, както и с Helium. Необходима е LoRaWAN мрежа. Показанията могат да се следят дистанционно чрез SenseCAP Portal и приложението SenseCAP Mate, а порталът предлага MQTT и HTTP API за по-нататъшна интеграция.",
+          "Корпусът IP66 предпазва предавателя от дъжд, прах и силно слънце. Сменяема литиева батерия Li-SOCl2, която не се презарежда, осигурява до 10 години работа, като действителният срок зависи от интервала на изпращане, обема на данните и разстоянието до шлюза. При първото включване честотният план се избира чрез Bluetooth в приложението SenseCAP Mate, което води потребителя през настройка в четири стъпки без писане на код."
+        ]
+      },
+      "features": {
+        "en": [
+          "Soil moisture accuracy of ±3% in the 0–50% range",
+          "Soil temperature measurement from −40 to +80 °C",
+          "5 m cable between the probe and the transmitter",
+          "IP66 transmitter enclosure for outdoor use",
+          "Replaceable battery lasting up to 10 years",
+          "Remote data access and integration via MQTT and HTTP API"
+        ],
+        "bg": [
+          "Точност при измерване на почвената влажност ±3% в диапазона 0–50%",
+          "Измерване на температурата на почвата от −40 до +80 °C",
+          "Кабел с дължина 5 m между сондата и предавателя",
+          "Корпус на предавателя със защита IP66 за употреба на открито",
+          "Сменяема батерия с живот до 10 години",
+          "Дистанционен достъп до данните и интеграция чрез MQTT и HTTP API"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Soil moisture",
+          "Soil temperature"
+        ],
+        "bg": [
+          "Почвена влажност",
+          "Температура на почвата"
+        ]
+      },
+      "connectivity": [
+        "LoRaWAN",
+        "Bluetooth (setup only)"
+      ],
+      "power": {
+        "en": "Replaceable Li-SOCl2 battery (ER34615)",
+        "bg": "Сменяема батерия Li-SOCl2 (ER34615)"
+      }
+    },
+    {
+      "slug": "sensecap-s2103",
+      "name": "Seeed Studio SenseCAP S2103 LoRaWAN CO2 Temperature and Humidity Sensor",
+      "url": "https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html",
+      "category": "environmental-monitoring",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Wireless CO₂ monitoring for greenhouses, farms and industrial sites",
+        "bg": "Безжичен мониторинг на CO₂ в оранжерии, ферми и промишлени обекти"
+      },
+      "description": {
+        "en": "The SenseCAP S2103 measures CO₂, air temperature and humidity indoors and outdoors and transmits the data over LoRaWAN. It helps monitor conditions and manage ventilation in greenhouses, livestock buildings, warehouses and workplaces.",
+        "bg": "SenseCAP S2103 измерва CO₂, температура и влажност на въздуха в помещения и на открито и предава данните чрез LoRaWAN. Сензорът помага за следене на условията и управление на вентилацията в оранжерии, животновъдни сгради, складове и работни помещения."
+      },
+      "tags": {
+        "en": [
+          "CO₂",
+          "Air quality",
+          "LoRaWAN",
+          "Industrial monitoring",
+          "Greenhouses"
+        ],
+        "bg": [
+          "CO₂",
+          "Качество на въздуха",
+          "LoRaWAN",
+          "Промишлен мониторинг",
+          "Оранжерии"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Seeed Studio SenseCAP S2103 is designed for indoor and outdoor air monitoring, including industrial environments. It measures carbon dioxide from 400 to 10,000 ppm, together with air temperature and relative humidity. Seeed Studio lists poultry farms, livestock sheds, greenhouses, offices, homes, cold chains and warehouses among its applications.",
+          "The sensor sends readings over LoRaWAN v1.0.3 at distances of 2–10 km, depending on the gateway antenna and surroundings. Support for seven frequency plans, including the European EU868, allows the same device to be used in different regions. It requires LoRaWAN coverage from a network such as The Things Network, Loriot, ChirpStack or Helium. Users can review data in SenseCAP Portal and the SenseCAP Mate app and integrate it into other systems through MQTT or the portal's HTTP API.",
+          "Its IP66 enclosure and replaceable Li-SOCl2 battery reduce the need for cabling and frequent maintenance, with battery life of up to 10 years depending on usage. The effective operating range for CO₂ measurement is 0 to +50 °C. Configuration is done without code over Bluetooth using the SenseCAP Mate app."
+        ],
+        "bg": [
+          "Seeed Studio SenseCAP S2103 е предназначен за мониторинг на въздуха в помещения и на открито, включително в промишлена среда. Сензорът измерва въглероден диоксид от 400 до 10 000 ppm, както и температура и относителна влажност на въздуха. Сред приложенията Seeed Studio посочва птицеферми, животновъдни помещения, оранжерии, офиси, домове, хладилни вериги и складове.",
+          "Сензорът изпраща показанията чрез LoRaWAN v1.0.3 на разстояние от 2 до 10 km в зависимост от антената на шлюза и околната среда. Поддръжката на седем честотни плана, включително европейския EU868, позволява едно и също устройство да се използва в различни региони. Необходимо е покритие от LoRaWAN мрежа като The Things Network, Loriot, ChirpStack или Helium. Потребителите могат да преглеждат данните в SenseCAP Portal и приложението SenseCAP Mate и да ги интегрират в други системи чрез MQTT или HTTP API на портала.",
+          "Корпусът IP66 и сменяемата батерия Li-SOCl2 намаляват нуждата от кабелни връзки и честа поддръжка, като животът на батерията достига до 10 години в зависимост от използването. Ефективният работен диапазон за измерване на CO₂ е от 0 до +50 °C. Настройката се извършва без писане на код чрез Bluetooth с приложението SenseCAP Mate."
+        ]
+      },
+      "features": {
+        "en": [
+          "CO₂ range of 400–10,000 ppm with 1 ppm resolution",
+          "Air temperature accuracy of ±0.2 °C and humidity accuracy of ±1.8% RH",
+          "LoRaWAN transmission over 2–10 km",
+          "IP66 enclosure for indoor and outdoor installation",
+          "Replaceable battery lasting up to 10 years",
+          "Sensor data integration through MQTT and HTTP API"
+        ],
+        "bg": [
+          "Диапазон на CO₂ от 400 до 10 000 ppm с разделителна способност 1 ppm",
+          "Точност ±0,2 °C за температурата и ±1,8% RH за влажността на въздуха",
+          "Предаване чрез LoRaWAN на разстояние от 2 до 10 km",
+          "Корпус IP66 за монтаж на закрито и на открито",
+          "Сменяема батерия с живот до 10 години",
+          "Интегриране на данни от сензора чрез MQTT и HTTP API"
+        ]
+      },
+      "measures": {
+        "en": [
+          "CO₂",
+          "Air temperature",
+          "Air humidity"
+        ],
+        "bg": [
+          "CO₂",
+          "Температура на въздуха",
+          "Влажност на въздуха"
+        ]
+      },
+      "connectivity": [
+        "LoRaWAN",
+        "Bluetooth (setup only)"
+      ],
+      "power": {
+        "en": "Replaceable Li-SOCl2 battery (ER34615)",
+        "bg": "Сменяема батерия Li-SOCl2 (ER34615)"
+      }
+    },
+    {
+      "slug": "dfrobot-gravity-analog-ph-sensor-v2",
+      "name": "DFRobot Gravity Analog pH Sensor Kit V2 (SEN0161-V2)",
+      "url": "https://www.dfrobot.com/product-1782.html",
+      "category": "environmental-monitoring",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Build your own water pH meter for environmental science and education",
+        "bg": "Създайте собствен pH метър за вода за екологични изследвания и обучение"
+      },
+      "description": {
+        "en": "The DFRobot Gravity Analog pH Sensor Kit V2 includes a laboratory-grade pH probe, a signal conversion board and calibration solutions. It connects to Arduino and other microcontrollers for water testing, aquaponics and educational projects.",
+        "bg": "Комплектът DFRobot Gravity Analog pH Sensor Kit V2 включва лабораторна pH сонда, платка за преобразуване на сигнала и разтвори за калибриране. Свързва се към Arduino и други микроконтролери за изследване на вода, аквапоника и образователни проекти."
+      },
+      "tags": {
+        "en": [
+          "Water quality",
+          "pH",
+          "Education",
+          "Arduino",
+          "Aquaponics"
+        ],
+        "bg": [
+          "Качество на водата",
+          "pH",
+          "Образование",
+          "Arduino",
+          "Аквапоника"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "DFRobot Gravity Analog pH Sensor Kit V2 (SEN0161-V2) measures the acidity or alkalinity of liquids over a range of pH 0–14, with a stated accuracy of ±0.1 pH at 25 °C. Students, hobbyists and environmental groups can use it with a microcontroller to build a custom pH meter, compare water samples or create a multi-parameter water quality tester.",
+          "The kit contains a laboratory pH probe with a 100 cm cable, a signal conversion board, a Gravity analog cable and buffer solutions for pH 4.0 and pH 7.0. The board accepts 3.3–5.5 V and produces a hardware-filtered analog output. Its BNC and Gravity connectors allow connection without soldering, and the DFRobot Arduino library supports two-point calibration with automatic recognition of the two buffer solutions.",
+          "DFRobot recommends the kit for applications such as aquaponics, aquaculture and environmental water testing. The probe is intended for short-term laboratory measurements: readings may drift during extended measurements, for which DFRobot offers its industrial pH kits. A separate controller is needed to read and record the values."
+        ],
+        "bg": [
+          "DFRobot Gravity Analog pH Sensor Kit V2 (SEN0161-V2) измерва киселинността или алкалността на течности в диапазона от pH 0 до 14, с обявена точност ±0,1 pH при 25 °C. Ученици, любители и екологични организации могат да го използват с микроконтролер, за да създадат собствен pH метър, да сравняват водни проби или да изградят многопараметричен тестер за качество на водата.",
+          "Комплектът съдържа лабораторна pH сонда с кабел 100 cm, платка за преобразуване на сигнала, аналогов кабел Gravity и буферни разтвори с pH 4,0 и pH 7,0. Платката се захранва с 3,3–5,5 V и подава апаратно филтриран аналогов сигнал. Съединителите BNC и Gravity позволяват свързване без запояване, а библиотеката на DFRobot за Arduino поддържа калибриране в две точки с автоматично разпознаване на двата буферни разтвора.",
+          "DFRobot препоръчва комплекта за приложения като аквапоника, аквакултури и екологични изследвания на вода. Сондата е предназначена за краткотрайни лабораторни измервания: при продължителни измервания показанията може да се отклоняват, затова в такива случаи DFRobot предлага своите промишлени pH комплекти. За отчитане и записване на стойностите е необходим отделен контролер."
+        ]
+      },
+      "features": {
+        "en": [
+          "Measurement range of pH 0–14",
+          "Accuracy of ±0.1 pH at 25 °C",
+          "Includes pH 4.0 and pH 7.0 buffer solutions for two-point calibration",
+          "Wide 3.3–5.5 V supply for 3.3 V and 5 V controller boards",
+          "Solder-free BNC and Gravity connections",
+          "Arduino library for building custom water testing projects"
+        ],
+        "bg": [
+          "Диапазон на измерване от pH 0 до 14",
+          "Точност ±0,1 pH при 25 °C",
+          "Включени буферни разтвори с pH 4,0 и pH 7,0 за калибриране в две точки",
+          "Захранване в широк диапазон 3,3–5,5 V за контролери с 3,3 V и 5 V",
+          "Свързване чрез BNC и Gravity без запояване",
+          "Библиотека за Arduino за създаване на собствени проекти за изследване на вода"
+        ]
+      },
+      "measures": {
+        "en": [
+          "pH"
+        ],
+        "bg": [
+          "pH"
+        ]
+      },
+      "connectivity": [],
+      "power": {
+        "en": "3.3–5.5 V DC from a connected controller",
+        "bg": "Постоянно напрежение 3,3–5,5 V от свързания контролер"
+      }
     }
   ]
 }
