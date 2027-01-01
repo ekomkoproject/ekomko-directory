@@ -1,10 +1,20 @@
 import db from "@/data/tools.json";
 import type { Category, Tool, ToolsDatabase } from "./types";
-import { isHardwareTool, sortFeaturedFirst, validateToolFields } from "./tool-links";
+import { isHardwareTool, isServiceTool, sortFeaturedFirst, validateToolFields } from "./tool-links";
 
 validateToolFields(db);
 
-const database = db as ToolsDatabase;
+const source = db as ToolsDatabase;
+
+/** Public data only: internal partner-program notes must not be sent to the browser. */
+const database: ToolsDatabase = {
+  ...source,
+  tools: source.tools.map((tool) => {
+    const publicTool = { ...tool };
+    delete publicTool.affiliateProgram;
+    return publicTool;
+  }),
+};
 
 export function getCategories(): Category[] {
   return database.categories;
@@ -21,6 +31,11 @@ export function getTools(): Tool[] {
 /** Hardware listings (smart sensors and IoT devices), in the same order as getTools(). */
 export function getHardwareTools(): Tool[] {
   return getTools().filter(isHardwareTool);
+}
+
+/** Service listings (eco stays and green travel), in the same order as getTools(). */
+export function getServiceTools(): Tool[] {
+  return getTools().filter(isServiceTool);
 }
 
 /** Categories that contain at least one of the given tools. */
@@ -42,7 +57,7 @@ export function getRelatedTools(tool: Tool, limit = 3): Tool[] {
   const score = (other: Tool) =>
     (other.category === tool.category ? 2 : 0) + (other.audience === tool.audience ? 1 : 0);
   const related = database.tools
-    .filter((other) => other.slug !== tool.slug)
+    .filter((other) => other.slug !== tool.slug && isServiceTool(other) === isServiceTool(tool))
     .map((other, index) => ({ other, index, score: score(other) }))
     .sort((a, b) => b.score - a.score || a.other.name.localeCompare(b.other.name))
     .slice(0, limit)

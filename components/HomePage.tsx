@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/types";
 import { getDictionary, localePath } from "@/lib/i18n";
-import { getCategories, getHardwareTools, getTools } from "@/lib/tools";
-import { hardwarePath } from "@/lib/seo";
+import { getCategories, getHardwareTools, getServiceTools, getTools } from "@/lib/tools";
+import { hardwarePath, travelPath } from "@/lib/seo";
 import Directory from "./Directory";
 import Footer from "./Footer";
 import Header from "./Header";
@@ -14,6 +14,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
   const home = localePath(locale);
   const aiCount = tools.filter((tool) => tool.aiPowered).length;
   const hardwareCount = getHardwareTools().length;
+  const travelCount = getServiceTools().length;
 
   const stats = [
     { value: tools.length, label: t.statTools },
@@ -78,6 +79,29 @@ export default function HomePage({ locale }: { locale: Locale }) {
                   className="inline-flex shrink-0 items-center rounded-lg bg-forest-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-800"
                 >
                   {t.hardwareTeaserCta}
+                </Link>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {travelCount > 0 && (
+          <section id="travel" className="scroll-mt-20 border-t border-line">
+            <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+              <div className="flex flex-col gap-6 rounded-2xl border border-line bg-white p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+                <div className="max-w-3xl">
+                  <p className="text-sm font-semibold uppercase tracking-wider text-forest-700">{t.travelEyebrow}</p>
+                  <h2 className="mt-2 text-2xl font-semibold tracking-tight text-forest-900 sm:text-3xl">{t.travelTitle}</h2>
+                  <p className="mt-3 leading-relaxed text-gray-600">{t.travelTeaserText}</p>
+                  <p className="mt-2 text-sm text-gray-600">
+                    {travelCount} {travelCount === 1 ? t.travelTeaserCountOne : t.travelTeaserCountMany}
+                  </p>
+                </div>
+                <Link
+                  href={travelPath(locale)}
+                  className="inline-flex shrink-0 items-center rounded-lg bg-forest-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-800"
+                >
+                  {t.travelTeaserCta}
                 </Link>
               </div>
             </div>

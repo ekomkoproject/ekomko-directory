@@ -18,6 +18,10 @@ export function hardwarePath(locale: Locale): string {
   return locale === "bg" ? "/bg/hardware" : "/hardware";
 }
 
+export function travelPath(locale: Locale): string {
+  return locale === "bg" ? "/bg/travel" : "/travel";
+}
+
 export function submitPath(locale: Locale): string {
   return locale === "bg" ? "/bg/submit" : "/submit";
 }
@@ -91,6 +95,38 @@ export function hardwareMetadata(locale: Locale): Metadata {
       card: "summary",
       title: t.hardwareMetaTitle,
       description: t.hardwareMetaDescription,
+    },
+  };
+}
+
+/** Metadata for the "Eco Stays & Green Travel" section pages. */
+export function travelMetadata(locale: Locale): Metadata {
+  const t = getDictionary(locale);
+  const canonical = absoluteUrl(travelPath(locale));
+  const languages = {
+    en: absoluteUrl(travelPath("en")),
+    bg: absoluteUrl(travelPath("bg")),
+    "x-default": absoluteUrl(travelPath("en")),
+  };
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: t.travelMetaTitle,
+    description: t.travelMetaDescription,
+    alternates: { canonical: travelPath(locale), languages },
+    openGraph: {
+      title: t.travelMetaTitle,
+      description: t.travelMetaDescription,
+      url: canonical,
+      siteName: "Ekomko",
+      locale: locale === "bg" ? "bg_BG" : "en_US",
+      alternateLocale: locale === "bg" ? ["en_US"] : ["bg_BG"],
+      type: "website",
+    },
+    twitter: {
+      card: "summary",
+      title: t.travelMetaTitle,
+      description: t.travelMetaDescription,
     },
   };
 }

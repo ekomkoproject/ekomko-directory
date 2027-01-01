@@ -57,6 +57,34 @@
         "en": "EV Charging",
         "bg": "Зареждане на електромобили"
       }
+    },
+    {
+      "id": "eco-stays",
+      "name": {
+        "en": "Eco Stays",
+        "bg": "Еко настаняване"
+      }
+    },
+    {
+      "id": "green-transport-rentals",
+      "name": {
+        "en": "Green Transport & Rentals",
+        "bg": "Зелен транспорт и наеми"
+      }
+    },
+    {
+      "id": "responsible-travel",
+      "name": {
+        "en": "Responsible Travel",
+        "bg": "Отговорни пътувания"
+      }
+    },
+    {
+      "id": "host-tools",
+      "name": {
+        "en": "Tools for Hosts & Hoteliers",
+        "bg": "Инструменти за домакини и хотелиери"
+      }
     }
   ],
   "tools": [
@@ -3656,6 +3684,783 @@
       "power": {
         "en": "5V micro USB adapter, 110–240V",
         "bg": "Адаптер micro USB 5V, 110–240V"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "booking-com",
+      "name": "Booking.com",
+      "url": "https://www.booking.com/",
+      "category": "eco-stays",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Find accommodation with independent sustainability certification",
+        "bg": "Намерете места за настаняване с независима сертификация за устойчивост"
+      },
+      "description": {
+        "en": "Compare hotels, guest houses and apartments in Bulgaria and worldwide, and look for properties whose sustainability is verified by independent certification.",
+        "bg": "Сравнявайте хотели, къщи за гости и апартаменти в България и по света и търсете обекти, чиято устойчивост е потвърдена с независима сертификация."
+      },
+      "tags": {
+        "en": [
+          "Sustainable accommodation",
+          "Certifications",
+          "Hotels"
+        ],
+        "bg": [
+          "Устойчиво настаняване",
+          "Сертификации",
+          "Хотели"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Booking.com brings together a wide choice of hotels, guest houses, apartments, farm stays and other accommodation. Use it to find places to stay that hold recognised independent sustainability certifications, such as Green Key, EU Ecolabel or Green Tourism.",
+          "Booking.com is a general booking platform, and not every property listed there is certified, so check the information for the individual property. Its sustainability programme previously used Travel Sustainable badges and now focuses on certifications issued by independent organisations.",
+          "For a trip with a lighter footprint, choose accommodation close to a railway station or public transport and combine your stay with visits to local restaurants and shops."
+        ],
+        "bg": [
+          "Booking.com събира голям избор от хотели, къщи за гости, апартаменти, селски стопанства и други места за настаняване. Използвайте платформата, за да намерите обекти с признати независими сертификати за устойчивост, например Green Key, екомаркировката на ЕС или Green Tourism.",
+          "Booking.com е обща платформа за резервации и не всеки обект в нея е сертифициран, затова проверявайте информацията за конкретния обект. Предишните обозначения Travel Sustainable са заменени с фокус върху сертификатите, издадени от независими организации.",
+          "За пътуване с по-малко въздействие върху околната среда изберете настаняване близо до железопътна гара или обществен транспорт и посещавайте местни ресторанти и магазини."
+        ]
+      },
+      "features": {
+        "en": [
+          "Large selection of accommodation in Bulgaria and around the world",
+          "Information on recognised third-party sustainability certifications",
+          "Hotels, guest houses, apartments, farm stays and campsites",
+          "Guest reviews to help you compare properties",
+          "Accommodation pages that help you check location and nearby transport"
+        ],
+        "bg": [
+          "Голям избор от места за настаняване в България и по света",
+          "Информация за признати независими сертификати за устойчивост",
+          "Хотели, къщи за гости, апартаменти, селски стопанства и къмпинги",
+          "Отзиви на гости, които улесняват сравнението",
+          "Страници на обектите с информация за местоположението"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "Some individual properties hold independent sustainability certifications. Booking.com as a whole is not an eco-certified platform.",
+          "bg": "Отделни обекти имат независима сертификация за устойчивост. Booking.com като цяло не е платформа само за еко сертифицирани места."
+        }
+      },
+      "affiliateProgram": {
+        "network": "CJ",
+        "signupUrl": "https://affiliates.booking.com/",
+        "commission": "Around 4% of stay value via CJ; cookie: one session",
+        "notes": "Choose the Central and Eastern Europe programme, which includes Bulgaria. No PPC, direct links, cashback or social media affiliate links. Alternative: Travelpayouts https://www.travelpayouts.com/en/offers/bookingcom-affiliate-program/"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "eurocamp",
+      "name": "Eurocamp",
+      "url": "https://www.eurocamp.co.uk/",
+      "category": "eco-stays",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Self-catering camping holidays in Europe for the whole family",
+        "bg": "Къмпинг почивки в Европа със самостоятелно хранене за цялото семейство"
+      },
+      "description": {
+        "en": "Book a ready-to-use holiday home at a European campsite and enjoy a relaxed outdoor holiday with space to cook, rest and explore the surroundings.",
+        "bg": "Резервирайте готова за настаняване мобилна къща в европейски къмпинг и се насладете на спокойна почивка сред природата, с възможност да готвите сами и да разглеждате околностите."
+      },
+      "tags": {
+        "en": [
+          "Camping",
+          "Family holidays",
+          "Self-catering"
+        ],
+        "bg": [
+          "Къмпинг",
+          "Семейни почивки",
+          "Самостоятелно хранене"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Eurocamp offers outdoor holidays at hundreds of holiday parks across Europe. Its furnished accommodation lets families and groups enjoy camping without bringing a tent or setting up camp themselves.",
+          "Self-catering accommodation makes it easier to shop at local markets, cook your own meals and reduce packaging. Choose a campsite accessible by train or coach and spend your days walking, cycling or swimming.",
+          "Eurocamp.co.uk is aimed at travellers in the United Kingdom. Not every park has an environmental certification, so check the practices of the campsite you choose."
+        ],
+        "bg": [
+          "Eurocamp предлага почивки сред природата в стотици къмпинги и ваканционни селища в Европа. Обзаведените места за настаняване позволяват на семейства и групи да усетят удоволствието от къмпингуването, без да носят палатка.",
+          "Самостоятелното хранене улеснява пазаруването от местни пазари и приготвянето на собствена храна, както и намаляването на опаковките. Изберете къмпинг, достъпен с влак или автобус, и прекарвайте дните си в разходки, колоездене или плуване.",
+          "Сайтът Eurocamp.co.uk е насочен към пътуващи от Великобритания. Не всеки къмпинг има екологична сертификация, затова проверете практиките на избраното от вас място."
+        ]
+      },
+      "features": {
+        "en": [
+          "Outdoor holidays at over 400 European holiday parks",
+          "Furnished accommodation with no need to set up camp",
+          "Self-catering stays for families and groups",
+          "Prices based on the accommodation rather than per person",
+          "Campsites near coasts, countryside and local attractions"
+        ],
+        "bg": [
+          "Почивки сред природата в над 400 ваканционни селища в Европа",
+          "Обзаведени места за настаняване без нужда от разпъване на лагер",
+          "Почивки със самостоятелно хранене за семейства и групи",
+          "Цена за мястото за настаняване, а не на човек",
+          "Къмпинги близо до крайбрежие, природа и местни забележителности"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe"
+        ],
+        "sustainability": {
+          "en": "Self-catering camping holidays give travellers the option of buying local food and staying longer in one place.",
+          "bg": "Къмпинг почивките със самостоятелно хранене дават възможност да купувате местна храна и да останете по-дълго на едно място."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Awin",
+        "signupUrl": "https://ui.awin.com/merchant-profile/128387",
+        "commission": "4%; Awin shows 30 days, description says 28 days",
+        "notes": "Eurocamp UK programme, aimed at the UK market."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "camping-info",
+      "name": "camping.info",
+      "url": "https://www.camping.info/",
+      "category": "eco-stays",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Discover and compare thousands of campsites across Europe",
+        "bg": "Открийте и сравнете хиляди къмпинги в Европа"
+      },
+      "description": {
+        "en": "Find tent and camper pitches or rental accommodation at campsites across Europe, from quiet spots in nature to family-friendly camping resorts.",
+        "bg": "Намерете места за палатки и кемпери или настаняване под наем в къмпинги из Европа – от спокойни места сред природата до къмпинги за семейства."
+      },
+      "tags": {
+        "en": [
+          "Camping",
+          "Nature",
+          "Outdoors"
+        ],
+        "bg": [
+          "Къмпинг",
+          "Природа",
+          "Отдих на открито"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "camping.info is a guide to more than 20,000 campsites across Europe. Compare locations and facilities to find a pitch for your tent or camper van, or rental accommodation if you prefer to travel light.",
+          "It is a practical starting point for slow holidays in the countryside, on the coast or in the mountains. Many campsites can be booked online, while for others you can contact the campsite directly.",
+          "If sustainability matters to your choice, look for campsites with independent environmental labels and check how easily you can reach them by train or public transport."
+        ],
+        "bg": [
+          "camping.info е справочник за над 20 000 къмпинга в Европа. Сравнявайте местоположения и удобства, за да намерите място за палатка или кемпер, или настаняване под наем, ако предпочитате да пътувате с малко багаж.",
+          "Сайтът е удобна отправна точка за спокойни почивки сред природата, на крайбрежието или в планината. Много къмпинги могат да се резервират онлайн, а с други можете да се свържете директно.",
+          "Ако устойчивостта е важна за избора ви, търсете къмпинги с независими екологични сертификати и проверете колко лесно се стига до тях с влак или обществен транспорт."
+        ]
+      },
+      "features": {
+        "en": [
+          "More than 20,000 campsites across Europe",
+          "Pitches for tents and camper vans",
+          "Rental accommodation for travellers without camping equipment",
+          "Campsite information and ratings to help you compare",
+          "Online booking at participating campsites"
+        ],
+        "bg": [
+          "Над 20 000 къмпинга в Европа",
+          "Места за палатки и кемпери",
+          "Настаняване под наем за пътуващи без къмпинг оборудване",
+          "Информация и оценки на къмпингите, които улесняват сравнението",
+          "Онлайн резервации в участващите къмпинги"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe"
+        ],
+        "sustainability": {
+          "en": "Camping helps travellers spend time in nature and use simpler accommodation; environmental practices differ between campsites.",
+          "bg": "Къмпингуването позволява престой сред природата и използване на по-семпло настаняване; екологичните практики се различават между отделните къмпинги."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Awin",
+        "signupUrl": "https://ui.awin.com/merchant-profile/44063",
+        "commission": "5% per completed online booking via certain partners; 30% on shop purchases; 30-day cookie",
+        "notes": "camping.info DE/AT programme, aimed at Germany and Austria."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "homeexchange",
+      "name": "HomeExchange",
+      "url": "https://www.homeexchange.com/",
+      "category": "eco-stays",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Travel by sharing and exchanging existing homes",
+        "bg": "Пътувайте чрез споделяне и обмен на домове"
+      },
+      "description": {
+        "en": "Swap homes with other travellers and experience destinations like a local, with a full home and kitchen instead of a conventional hotel room.",
+        "bg": "Разменяйте домовете си с други пътешественици и опознайте дестинациите като местните жители, с цял дом и кухня вместо стандартна хотелска стая."
+      },
+      "tags": {
+        "en": [
+          "Home exchange",
+          "Sharing economy",
+          "Local living"
+        ],
+        "bg": [
+          "Обмен на домове",
+          "Споделена икономика",
+          "Местен живот"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "HomeExchange connects people who want to share their homes for holidays. With an annual membership, you can arrange a home swap or stay in another member's home and experience everyday life in a new place.",
+          "Using homes that people already live in makes better use of existing spaces. Having a kitchen and a residential neighbourhood encourages you to cook, reuse household items and discover local markets.",
+          "The community spans more than 150 countries, making it suitable for weekend trips within Europe as well as longer stays further afield. An annual membership is required."
+        ],
+        "bg": [
+          "HomeExchange свързва хора, които искат да споделят домовете си за почивка. С годишно членство можете да уговорите размяна на домове или да отседнете в дома на друг член и да усетите ежедневието на ново място.",
+          "Използването на жилища, в които хората вече живеят, е по-пълноценно оползотворяване на съществуващите пространства. Кухнята и жилищният квартал ви насърчават да готвите сами, да използвате повторно домакински вещи и да откривате местни пазари.",
+          "Общността обхваща над 150 държави, което е подходящо както за уикенди в Европа, така и за по-дълъг престой в по-далечни места. Необходимо е годишно членство."
+        ]
+      },
+      "features": {
+        "en": [
+          "Home exchanges in more than 150 countries",
+          "Annual membership instead of paying a nightly hotel rate",
+          "Reciprocal exchanges and other ways to share homes",
+          "Kitchens and living space for longer, slower stays",
+          "Direct contact with hosts and local tips"
+        ],
+        "bg": [
+          "Обмен на домове в над 150 държави",
+          "Годишно членство вместо заплащане на нощувка в хотел",
+          "Взаимни размени и други начини за споделяне на домове",
+          "Кухня и жилищно пространство за по-дълъг и спокоен престой",
+          "Директен контакт с домакините и съвети за мястото"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "Home sharing reuses existing homes and encourages travellers to live more like local residents.",
+          "bg": "Споделянето на домове използва съществуващи жилища и насърчава пътуващите да живеят по-близо до начина на живот на местните хора."
+        }
+      },
+      "affiliateProgram": {
+        "network": "FlexOffers",
+        "signupUrl": "https://www.flexoffers.com/affiliate-programs/home-exchange-affiliate-program/",
+        "commission": "$20 per 12-month membership and $80 for Gold; 70-day cookie",
+        "notes": "Directory data may be outdated; confirm terms before applying."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "roadsurfer",
+      "name": "Roadsurfer",
+      "url": "https://roadsurfer.com/",
+      "category": "green-transport-rentals",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Rent a fully equipped camper van for your own road trip",
+        "bg": "Наемете напълно оборудван кемпер за собствено пътешествие"
+      },
+      "description": {
+        "en": "Enjoy a flexible camper trip through Europe or North America without buying and maintaining a vehicle you would use only a few weeks a year.",
+        "bg": "Насладете се на свободно пътуване с кемпер из Европа или Северна Америка, без да купувате и поддържате превозно средство, което бихте използвали само няколко седмици в годината."
+      },
+      "tags": {
+        "en": [
+          "Camper vans",
+          "Rental",
+          "Slow travel"
+        ],
+        "bg": [
+          "Кемпери",
+          "Под наем",
+          "Бавни пътувания"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Roadsurfer rents equipped camper vans and motorhomes in Europe and North America. Your vehicle combines transport and accommodation, so you can plan a route around landscapes, small towns and campsites.",
+          "Renting lets you take a trip without owning a second vehicle. To keep the environmental impact lower, plan shorter driving days, stay longer at each stop, cook on board and use designated campsites.",
+          "Most camper travel still relies on fuel, so a camper van is not a zero-emission option. It is best suited to a relaxed trip at a moderate pace."
+        ],
+        "bg": [
+          "Roadsurfer отдава под наем оборудвани кемпери и каравани в Европа и Северна Америка. Превозното средство съчетава транспорт и настаняване, така че можете да планирате маршрута си около природни пейзажи, малки градове и къмпинги.",
+          "Наемът ви позволява да пътувате, без да притежавате втори автомобил. За да намалите въздействието върху околната среда, планирайте по-кратки дневни преходи, оставайте по-дълго на всяко място, гответе в кемпера и използвайте определените за целта къмпинги.",
+          "Пътуването с кемпер обикновено е свързано с разход на гориво, затова кемперът не е транспорт без емисии. Той е най-подходящ за спокойно пътуване с умерено темпо."
+        ]
+      },
+      "features": {
+        "en": [
+          "Camper vans and motorhomes in Europe and North America",
+          "Transport and accommodation combined in one vehicle",
+          "Equipment for sleeping and cooking on the road",
+          "Rental instead of purchasing and storing a camper",
+          "Flexible routes between campsites and natural areas"
+        ],
+        "bg": [
+          "Кемпери и каравани в Европа и Северна Америка",
+          "Транспорт и настаняване в едно превозно средство",
+          "Оборудване за спане и готвене по време на път",
+          "Наем вместо покупка и съхранение на кемпер",
+          "Гъвкави маршрути между къмпинги и природни местности"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "north-america"
+        ],
+        "sustainability": {
+          "en": "Renting a shared vehicle avoids the need to own and maintain another one, although camper travel still produces driving emissions.",
+          "bg": "Наемането на споделено превозно средство премахва нуждата от притежаване и поддръжка на още един автомобил, въпреки че пътуването с кемпер все пак води до емисии."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Awin",
+        "signupUrl": "https://ui.awin.com/merchant-profile/76432",
+        "commission": "5% according to a third-party directory on 01.01.2027; 30-day cookie",
+        "notes": "Roadsurfer DE/AT programme, aimed at Germany and Austria."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "byway",
+      "name": "Byway",
+      "url": "https://www.byway.travel/",
+      "category": "green-transport-rentals",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Plan a complete flight-free holiday by train and ferry",
+        "bg": "Планирайте цяла почивка без самолет – с влак и ферибот"
+      },
+      "description": {
+        "en": "Enjoy personalised slow-travel trips across the UK and Europe, with transport, accommodation and a journey guide arranged for you.",
+        "bg": "Насладете се на индивидуално съставени бавни пътувания в Великобритания и Европа, с организиран транспорт, настаняване и пътеводител."
+      },
+      "tags": {
+        "en": [
+          "Flight-free travel",
+          "Train",
+          "Ferries"
+        ],
+        "bg": [
+          "Пътуване без самолет",
+          "Влак",
+          "Фериботи"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Byway specialises in slow travel by land and sea. It helps you plan personalised trips across the UK and Europe using trains and ferries, bringing transport and accommodation together in one itinerary.",
+          "You can browse ready-made trips or create your own journey with support from overland travel experts. A journey guide and support during the trip make connections easier to manage, especially when you are travelling through several countries.",
+          "Choosing rail and sea instead of flying is one of the most effective ways to reduce the emissions of a holiday, and the journey itself becomes part of the experience."
+        ],
+        "bg": [
+          "Byway е специализирана в бавните пътувания по суша и по вода. Помага ви да планирате индивидуални пътувания в Великобритания и Европа с влакове и фериботи, като съчетава транспорта и настаняването в един маршрут.",
+          "Можете да разгледате готови пътувания или да създадете собствен маршрут с помощта на експерти по наземно пътуване. Пътеводителят и подкрепата по време на пътуването улесняват прекачванията, особено когато преминавате през няколко държави.",
+          "Изборът на железопътен и морски транспорт вместо самолет е един от най-ефективните начини да намалите емисиите от почивката си, а самото пътуване става част от преживяването."
+        ]
+      },
+      "features": {
+        "en": [
+          "Flight-free trips by train and ferry",
+          "Ready-made and personalised itineraries",
+          "Transport and accommodation in one trip",
+          "Journey guide and support during the trip",
+          "Destinations across the UK and Europe"
+        ],
+        "bg": [
+          "Пътувания без самолет с влак и ферибот",
+          "Готови и индивидуално съставени маршрути",
+          "Транспорт и настаняване в едно пътуване",
+          "Пътеводител и подкрепа по време на пътуването",
+          "Дестинации в Великобритания и Европа"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe"
+        ],
+        "sustainability": {
+          "en": "Byway builds trips around trains and ferries so travellers can avoid flying.",
+          "bg": "Byway изгражда пътуванията си около влакове и фериботи, за да могат пътуващите да избегнат полетите."
+        }
+      },
+      "affiliateProgram": {
+        "network": "CJ",
+        "signupUrl": "https://www.byway.travel/partner-programme",
+        "commission": "3%; cookie duration not stated",
+        "notes": "Application through CJ and review."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "g-adventures",
+      "name": "G Adventures",
+      "url": "https://www.gadventures.com/",
+      "category": "responsible-travel",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Small-group adventures with local guides and communities",
+        "bg": "Приключения в малки групи с местни водачи и общности"
+      },
+      "description": {
+        "en": "Join a small-group trip in Europe or further afield and discover destinations with local leaders, authentic food and meaningful encounters.",
+        "bg": "Присъединете се към пътуване в малка група из Европа или по-далеч и открийте дестинациите с местни водачи, автентична кухня и срещи с местните хора."
+      },
+      "tags": {
+        "en": [
+          "Small groups",
+          "Adventure",
+          "Local communities"
+        ],
+        "bg": [
+          "Малки групи",
+          "Приключения",
+          "Местни общности"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "G Adventures organises small-group trips in more than 100 countries, from city and culture tours to hiking and wildlife adventures. A local leader guides the trip and helps travellers get to know places beyond the usual tourist trail.",
+          "Travelling in a small group and using local guides, transport, restaurants and accommodation helps keep more of your travel spending in the destination. It also removes much of the work of planning logistics yourself.",
+          "Browse itineraries by region, duration and travel style to find a trip that matches your interests, and consider reaching European departure points by train."
+        ],
+        "bg": [
+          "G Adventures организира пътувания в малки групи в над 100 държави – от градски и културни обиколки до пешеходни преходи и приключения сред природата. Местен водач ръководи пътуването и помага на участниците да опознаят места извън обичайните туристически маршрути.",
+          "Пътуването в малка група и използването на местни водачи, транспорт, ресторанти и места за настаняване помагат по-голяма част от разходите ви да останат в дестинацията. Това спестява и голяма част от усилията по самостоятелната организация.",
+          "Разгледайте маршрутите по регион, продължителност и стил на пътуване, за да намерите подходящо за интересите си приключение, а до началните точки в Европа можете да стигнете с влак."
+        ]
+      },
+      "features": {
+        "en": [
+          "Small-group tours in more than 100 countries",
+          "Trips guided by local leaders",
+          "Experiences connected to local communities and businesses",
+          "Organised transport, accommodation and activities",
+          "Different trip lengths and travel styles"
+        ],
+        "bg": [
+          "Пътувания в малки групи в над 100 държави",
+          "Пътувания с местни водачи",
+          "Преживявания, свързани с местни общности и бизнеси",
+          "Организиран транспорт, настаняване и дейности",
+          "Различна продължителност и стилове на пътуване"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "G Adventures focuses on responsible small-group travel that supports local people and communities.",
+          "bg": "G Adventures се фокусира върху отговорни пътувания в малки групи, които подкрепят местните хора и общности."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Impact",
+        "signupUrl": "https://www.gadventures.com/affiliate-program/",
+        "commission": "Usually 5%; 90-day cookie",
+        "notes": "Manual approval."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "intrepid-travel",
+      "name": "Intrepid Travel",
+      "url": "https://www.intrepidtravel.com/",
+      "category": "responsible-travel",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Travel the local way with a certified B Corp tour operator",
+        "bg": "Пътувайте като местните с туроператор, сертифициран като B Corp"
+      },
+      "description": {
+        "en": "Discover the world on small-group tours led by local experts, with an operator whose social and environmental performance is independently assessed.",
+        "bg": "Открийте света с обиколки в малки групи, водени от местни експерти, и с туроператор, чиито социални и екологични резултати се оценяват независимо."
+      },
+      "tags": {
+        "en": [
+          "B Corp",
+          "Small groups",
+          "Local leaders"
+        ],
+        "bg": [
+          "B Corp",
+          "Малки групи",
+          "Местни водачи"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Intrepid Travel runs small-group tours around the world, led by local leaders. The focus is on experiencing each destination in a local way: eating where residents eat, using local transport and staying in smaller accommodation.",
+          "Intrepid Travel is a certified B Corporation, a certification that assesses a company's social and environmental performance, accountability and transparency.",
+          "From short European breaks to longer journeys on other continents, you can choose an organised itinerary and spend your time getting to know the places and people you visit."
+        ],
+        "bg": [
+          "Intrepid Travel организира обиколки в малки групи по света, водени от местни водачи. Целта е да опознаете всяка дестинация като местните хора – да се храните там, където се хранят те, да използвате местен транспорт и да отсядате в по-малки места за настаняване.",
+          "Intrepid Travel е сертифицирана B Corporation – сертификация, която оценява социалните и екологичните резултати на компанията, нейната отчетност и прозрачност.",
+          "Можете да изберете организиран маршрут – от кратка почивка в Европа до по-дълго пътуване на друг континент – и да отделите времето си за опознаване на местата и хората, които посещавате."
+        ]
+      },
+      "features": {
+        "en": [
+          "Certified B Corporation",
+          "Small-group tours around the world",
+          "Local leaders with in-depth knowledge of each destination",
+          "Local food, transport and accommodation",
+          "Itineraries for different interests, ages and travel styles"
+        ],
+        "bg": [
+          "Сертифицирана B Corporation",
+          "Обиколки в малки групи по целия свят",
+          "Местни водачи с задълбочени познания за всяка дестинация",
+          "Местна кухня, транспорт и настаняване",
+          "Маршрути за различни интереси, възрасти и стилове на пътуване"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "Intrepid Travel is a certified B Corp and organises locally led small-group travel.",
+          "bg": "Intrepid Travel е сертифицирана B Corp и организира пътувания в малки групи с местни водачи."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Impact",
+        "signupUrl": "https://www.intrepidtravel.com/us/affiliate",
+        "commission": "About 5% as reported previously; not stated on the official page (confirm on signup)",
+        "notes": "Free application, manual approval. Regional programmes; choose the European programme for Bulgaria."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "lodgify",
+      "name": "Lodgify",
+      "url": "https://www.lodgify.com/",
+      "category": "host-tools",
+      "audience": "b2b",
+      "tagline": {
+        "en": "Manage holiday rentals and grow direct bookings",
+        "bg": "Управлявайте имоти за почивка и увеличете директните резервации"
+      },
+      "description": {
+        "en": "Bring reservations, calendars and direct bookings together on one platform, giving guest houses and holiday rental hosts more time for their guests.",
+        "bg": "Съберете резервациите, календарите и директните резервации в една платформа, за да имат домакините на къщи за гости и имоти за почивка повече време за своите гости."
+      },
+      "tags": {
+        "en": [
+          "Holiday rentals",
+          "Direct bookings",
+          "Property management"
+        ],
+        "bg": [
+          "Имоти за почивка",
+          "Директни резервации",
+          "Управление на имоти"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Lodgify is software for short-term rental hosts. It helps manage reservations, synchronise calendars across booking channels and create a website where guests can book directly.",
+          "Digital guest information and automated messages reduce repetitive administration and paper handouts. Hosts running eco-friendly guest houses can use their own website and guest messages to explain energy and water saving practices, waste sorting and public transport options.",
+          "Lodgify is a general property management tool rather than dedicated environmental software. It suits independent hosts who want a simpler way to run one or several rental properties."
+        ],
+        "bg": [
+          "Lodgify е софтуер за домакини, които отдават имоти за краткосрочни наеми. Той помага за управлението на резервациите, синхронизирането на календари между различни канали за резервации и създаването на уебсайт, на който гостите могат да резервират директно.",
+          "Дигиталната информация за гостите и автоматизираните съобщения намаляват повтарящата се административна работа и раздаването на материали на хартия. Домакините на екологични къщи за гости могат да използват собствения си уебсайт и съобщенията до гостите, за да разяснят практиките за пестене на енергия и вода, разделното събиране на отпадъци и възможностите за обществен транспорт.",
+          "Lodgify е общ инструмент за управление на имоти, а не специализиран екологичен софтуер. Подходящ е за независими домакини, които искат по-лесно да управляват един или няколко имота под наем."
+        ]
+      },
+      "features": {
+        "en": [
+          "Central management of reservations",
+          "Calendar synchronisation between booking channels",
+          "Own website for direct guest bookings",
+          "Digital communication with guests",
+          "Suitable for independent hosts and small rental businesses"
+        ],
+        "bg": [
+          "Централизирано управление на резервациите",
+          "Синхронизиране на календари между каналите за резервации",
+          "Собствен уебсайт за директни резервации от гости",
+          "Дигитална комуникация с гостите",
+          "Подходящ за независими домакини и малки бизнеси за отдаване под наем"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "Digital guest communication can reduce paper use and help hosts share information about responsible stays.",
+          "bg": "Дигиталната комуникация с гостите може да намали използването на хартия и да помогне на домакините да споделят информация за отговорен престой."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Lodgify direct",
+        "signupUrl": "https://www.lodgify.com/affiliates/",
+        "commission": "20–30% of subscription for up to 12 months; cookie duration not stated",
+        "notes": "Requires a valid website, blog or social profile; not open to current Lodgify customers; approval required."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "smoobu",
+      "name": "Smoobu",
+      "url": "https://www.smoobu.com/en/",
+      "category": "host-tools",
+      "audience": "b2b",
+      "tagline": {
+        "en": "Simplify holiday rental management with a European platform",
+        "bg": "Опростете управлението на имоти за почивка с европейска платформа"
+      },
+      "description": {
+        "en": "Synchronise bookings, communicate with guests and manage your holiday rentals from one place with Smoobu's channel manager and property management system.",
+        "bg": "Синхронизирайте резервациите, общувайте с гостите и управлявайте имотите си за почивка от едно място с мениджъра на канали и системата за управление на Smoobu."
+      },
+      "tags": {
+        "en": [
+          "Channel manager",
+          "Guest communication",
+          "Holiday rentals"
+        ],
+        "bg": [
+          "Мениджър на канали",
+          "Комуникация с гости",
+          "Имоти за почивка"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Smoobu is a European software platform for short-term rental businesses. It combines a channel manager, property management and guest communication, helping hosts keep availability up to date across booking portals.",
+          "Automated digital messages can replace printed instructions and repeated manual replies. Hosts can use them to tell guests how to arrive by public transport and how to sort waste or save water and energy during their stay.",
+          "Smoobu is general rental management software and does not itself measure environmental performance. It is designed for owners and managers of holiday apartments, houses and other short-term rentals."
+        ],
+        "bg": [
+          "Smoobu е европейска софтуерна платформа за бизнеси за краткосрочни наеми. Тя съчетава мениджър на канали, управление на имоти и комуникация с гостите, като помага на домакините да поддържат актуална информация за свободните места в порталите за резервации.",
+          "Автоматизираните дигитални съобщения могат да заменят печатните инструкции и повтарящите се ръчни отговори. Домакините могат да ги използват, за да обяснят на гостите как да пристигнат с обществен транспорт и как да разделят отпадъците или да пестят вода и енергия по време на престоя.",
+          "Smoobu е общ софтуер за управление на наеми и сам по себе си не измерва екологичните показатели. Предназначен е за собственици и управители на ваканционни апартаменти, къщи и други имоти за краткосрочен наем."
+        ]
+      },
+      "features": {
+        "en": [
+          "Channel manager for multiple booking portals",
+          "Central property management system",
+          "Automated guest communication",
+          "Synchronised calendars to avoid double bookings",
+          "Software developed by a European company"
+        ],
+        "bg": [
+          "Мениджър на канали за множество портали за резервации",
+          "Централна система за управление на имоти",
+          "Автоматизирана комуникация с гостите",
+          "Синхронизирани календари за избягване на двойни резервации",
+          "Софтуер, разработен от европейска компания"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "Paperless guest communication makes it easy to send practical advice on low-impact stays.",
+          "bg": "Безхартиената комуникация с гостите улеснява изпращането на практически съвети за престой с по-малко въздействие върху околната среда."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Cello (Smoobu Ambassador)",
+        "signupUrl": "https://www.smoobu.com/en/ambassador/",
+        "commission": "10% recurring, up to €1,000 per referral; last click",
+        "notes": "No need to be a Smoobu customer; requires an audience related to rentals or SaaS."
       }
     }
   ]

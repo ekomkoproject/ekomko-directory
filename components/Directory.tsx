@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import type { Audience, Category, Locale, Pricing, Tool, ToolType } from "@/lib/types";
 import { connectivityLabel, getConnectivityOptions, toolHasConnectivity } from "@/lib/connectivity";
 import { getDictionary } from "@/lib/i18n";
+import { getRegionOptions, getSubgroupOptions, regionLabel, toolHasRegion } from "@/lib/services";
 import ToolCard from "./ToolCard";
 import { getToolType, sortFeaturedFirst } from "@/lib/tool-links";
 
@@ -15,9 +16,11 @@ interface Props {
   showTypeFilter?: boolean;
   /** Hardware-only directory: always show the connectivity filter instead of the pricing filter. */
   hardwareOnly?: boolean;
+  /** Service-only directory: always show the subgroup and region filters instead of the pricing and connectivity filters. */
+  serviceOnly?: boolean;
 }
 
-const toolTypes: ToolType[] = ["software", "hardware"];
+const toolTypes: ToolType[] = ["software", "hardware", "service"];
 
 const audiences: Audience[] = ["b2b", "consumer", "both"];
 const pricingOptions: Pricing[] = ["free", "freemium", "paid", "enterprise"];
@@ -26,7 +29,7 @@ function normalize(value: string) {
   return value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
-export default function Directory({ tools, categories, locale, showTypeFilter = true, hardwareOnly = false }: Props) {
+export default function Directory({ tools, categories, locale, showTypeFilter = true, hardwareOnly = false, serviceOnly = false }: Props) {
   const t = getDictionary(locale);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
@@ -35,11 +38,22 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
   const [aiOnly, setAiOnly] = useState(false);
   const [type, setType] = useState<"all" | ToolType>("all");
   const [connectivity, setConnectivity] = useState("all");
-  const useConnectivityFilter = hardwareOnly || type === "hardware";
+  const [region, setRegion] = useState("all");
+  const useServiceFilter = serviceOnly || type === "service";
+  const useConnectivityFilter = !useServiceFilter && (hardwareOnly || type === "hardware");
   const connectivityOptions = useMemo(() => getConnectivityOptions(tools), [tools]);
+  const regionOptions = useMemo(() => getRegionOptions(tools, locale), [tools, locale]);
+  const subgroupOptions = useMemo(() => getSubgroupOptions(tools, categories, locale), [tools, categories, locale]);
 
   function changeType(next: "all" | ToolType) {
     setType(next);
+    setRegion("all");
+    if (next === "service") {
+      setPricing("all");
+      setConnectivity("all");
+      if (category !== "all" && !subgroupOptions.some((option) => option.id === category)) setCategory("all");
+      return;
+    }
     if (hardwareOnly || next === "hardware") setPricing("all");
     else setConnectivity("all");
   }
@@ -52,7 +66,8 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
       if (category !== "all" && tool.category !== category) return false;
       // "Both" tools serve B2B and consumers, so they appear under either audience filter.
       if (audience !== "all" && tool.audience !== audience && tool.audience !== "both") return false;
-      if (!useConnectivityFilter && pricing !== "all" && tool.pricing !== pricing) return false;
+      if (!useConnectivityFilter && !useServiceFilter && pricing !== "all" && tool.pricing !== pricing) return false;
+      if (useServiceFilter && region !== "all" && !toolHasRegion(tool, region)) return false;
       if (useConnectivityFilter && connectivity !== "all" && !toolHasConnectivity(tool, connectivity)) return false;
       if (aiOnly && !tool.aiPowered) return false;
       if (type !== "all" && getToolType(tool) !== type) return false;
@@ -73,6 +88,9 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
           ...(tool.measures?.bg ?? []),
           ...(tool.connectivity ?? []),
           ...(tool.connectivity ?? []).map((value) => connectivityLabel(value, locale)),
+          tool.service?.sustainability.en ?? "",
+          tool.service?.sustainability.bg ?? "",
+          ...(tool.service?.regions ?? []).flatMap((r) => [regionLabel(r, "en"), regionLabel(r, "bg")]),
           cat?.name.en ?? "",
           cat?.name.bg ?? "",
           ...tool.tags.en,
@@ -81,9 +99,9 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
       );
       return q.split(/\s+/).every((word) => haystack.includes(word));
     }));
-  }, [tools, query, category, audience, pricing, aiOnly, type, connectivity, useConnectivityFilter, locale, categoryById]);
+  }, [tools, query, category, audience, pricing, aiOnly, type, connectivity, region, useConnectivityFilter, useServiceFilter, locale, categoryById]);
 
-  const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly || type !== "all" || connectivity !== "all";
+  const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly || type !== "all" || connectivity !== "all" || region !== "all";
 
   function reset() {
     setQuery("");
@@ -93,6 +111,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
     setAiOnly(false);
     setType("all");
     setConnectivity("all");
+    setRegion("all");
   }
 
   const selectClass =
@@ -122,7 +141,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={t.searchPlaceholder}
+            placeholder={useServiceFilter ? t.travelSearchPlaceholder : t.searchPlaceholder}
             autoComplete="off"
             className="w-full rounded-xl border border-line bg-white py-3 pl-12 pr-4 text-base text-gray-900 placeholder:text-gray-400 focus:border-forest-700"
           />
@@ -143,7 +162,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
                 <option value="all">{t.allTypes}</option>
                 {toolTypes.map((option) => (
                   <option key={option} value={option}>
-                    {option === "hardware" ? t.typeHardware : t.typeSoftware}
+                    {option === "hardware" ? t.typeHardware : option === "service" ? t.typeService : t.typeSoftware}
                   </option>
                 ))}
               </select>
@@ -151,7 +170,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
           )}
           <div>
             <label htmlFor="filter-category" className={labelClass}>
-              {t.category}
+              {useServiceFilter ? t.subgroupFilter : t.category}
             </label>
             <select
               id="filter-category"
@@ -159,12 +178,18 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
               onChange={(e) => setCategory(e.target.value)}
               className={selectClass}
             >
-              <option value="all">{t.allCategories}</option>
-              {categories.map((c) => (
-                <option key={c.id} value={c.id}>
-                  {c.name[locale]}
-                </option>
-              ))}
+              <option value="all">{useServiceFilter ? t.allSubgroups : t.allCategories}</option>
+              {useServiceFilter
+                ? subgroupOptions.map((option) => (
+                    <option key={option.id} value={option.id}>
+                      {option.label} ({option.count})
+                    </option>
+                  ))
+                : categories.map((c) => (
+                    <option key={c.id} value={c.id}>
+                      {c.name[locale]}
+                    </option>
+                  ))}
             </select>
           </div>
           <div>
@@ -185,7 +210,26 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
               ))}
             </select>
           </div>
-          {useConnectivityFilter ? (
+          {useServiceFilter ? (
+            <div>
+              <label htmlFor="filter-region" className={labelClass}>
+                {t.regionFilter}
+              </label>
+              <select
+                id="filter-region"
+                value={region}
+                onChange={(e) => setRegion(e.target.value)}
+                className={selectClass}
+              >
+                <option value="all">{t.allRegions}</option>
+                {regionOptions.map((option) => (
+                  <option key={option.id} value={option.id}>
+                    {option.label} ({option.count})
+                  </option>
+                ))}
+              </select>
+            </div>
+          ) : useConnectivityFilter ? (
             <div>
               <label htmlFor="filter-connectivity" className={labelClass}>
                 {t.connectivityFilter}
@@ -237,7 +281,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
           </div>
         </div>
 
-        <div className="mt-4 flex flex-wrap gap-2" aria-label={t.category}>
+        <div className="mt-4 flex flex-wrap gap-2" aria-label={useServiceFilter ? t.subgroupFilter : t.category}>
           <button
             type="button"
             onClick={() => setCategory("all")}
@@ -248,9 +292,11 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
                 : "border-line bg-white text-gray-700 hover:border-forest-700"
             }`}
           >
-            {t.allCategories}
+            {useServiceFilter ? t.allSubgroups : t.allCategories}
           </button>
-          {categories.map((c) => (
+          {(useServiceFilter
+            ? categories.filter((c) => subgroupOptions.some((option) => option.id === c.id))
+            : categories).map((c) => (
             <button
               key={c.id}
               type="button"
@@ -271,7 +317,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
       <div className="mt-6 flex items-center justify-between gap-4">
         <p className="text-sm text-gray-600" aria-live="polite">
           <span className="font-semibold text-forest-900">{filtered.length}</span>{" "}
-          {filtered.length === 1 ? t.resultsOne : t.resultsMany}
+          {useServiceFilter ? (filtered.length === 1 ? t.travelResultsOne : t.travelResultsMany) : filtered.length === 1 ? t.resultsOne : t.resultsMany}
         </p>
         {hasFilters && (
           <button

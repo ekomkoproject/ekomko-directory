@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Locale, Tool } from "@/lib/types";
 import { connectivityLabel } from "@/lib/connectivity";
+import { regionLabel } from "@/lib/services";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { getCategoryById, getRelatedTools } from "@/lib/tools";
-import { getToolExternalLink, isFeaturedTool, isHardwareTool } from "@/lib/tool-links";
-import { absoluteUrl, hardwarePath, homePath, toolPath } from "@/lib/seo";
+import { getToolExternalLink, isFeaturedTool, isHardwareTool, isServiceTool } from "@/lib/tool-links";
+import { absoluteUrl, hardwarePath, homePath, toolPath, travelPath } from "@/lib/seo";
 import Footer from "./Footer";
 import Header from "./Header";
 import ToolCard from "./ToolCard";
@@ -36,6 +37,13 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
   const aiLabel = tool.aiPowered ? t.aiBadge : t.aiStandard;
   const isFeatured = isFeaturedTool(tool);
   const isHardware = isHardwareTool(tool);
+  const isService = isServiceTool(tool);
+  const section = isHardware
+    ? { name: t.navHardware, path: hardwarePath(locale), back: t.backToHardware }
+    : isService
+      ? { name: t.navTravel, path: travelPath(locale), back: t.backToTravel }
+      : undefined;
+  const regions = (tool.service?.regions ?? []).map((r) => regionLabel(r, locale)).join(" · ");
   const measures = tool.measures?.[locale] ?? [];
   const connectivity = tool.connectivity ?? [];
   const hasHardwareSpecs =
@@ -77,17 +85,28 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
           audienceType: t.audiences[tool.audience],
         },
       }
-    : softwareJsonLd;
+    : isService && tool.category !== "host-tools"
+      ? {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: tool.name,
+          url: absoluteUrl(toolPath(locale, tool.slug)),
+          sameAs: tool.url,
+          description: paragraphs.join(" "),
+          serviceType: category?.name[locale],
+          areaServed: (tool.service?.regions ?? []).map((r) => regionLabel(r, locale)),
+        }
+      : softwareJsonLd;
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: t.breadcrumbHome, item: absoluteUrl(homePath(locale)) },
-      ...(isHardware
-        ? [{ "@type": "ListItem", position: 2, name: t.navHardware, item: absoluteUrl(hardwarePath(locale)) }]
+      ...(section
+        ? [{ "@type": "ListItem", position: 2, name: section.name, item: absoluteUrl(section.path) }]
         : []),
-      { "@type": "ListItem", position: isHardware ? 3 : 2, name: tool.name, item: absoluteUrl(toolPath(locale, tool.slug)) },
+      { "@type": "ListItem", position: section ? 3 : 2, name: tool.name, item: absoluteUrl(toolPath(locale, tool.slug)) },
     ],
   };
 
@@ -120,11 +139,11 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 <li aria-hidden="true" className="text-gray-400">
                   /
                 </li>
-                {isHardware && (
+                {section && (
                   <>
                     <li>
-                      <Link href={hardwarePath(locale)} className="font-medium text-forest-800 hover:underline">
-                        {t.navHardware}
+                      <Link href={section.path} className="font-medium text-forest-800 hover:underline">
+                        {section.name}
                       </Link>
                     </li>
                     <li aria-hidden="true" className="text-gray-400">
@@ -161,6 +180,11 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                       {t.hardwareBadge}
                     </span>
                   )}
+                  {isService && (
+                    <span className="rounded-full border border-forest-700 bg-white px-3 py-1 text-xs font-medium text-forest-800">
+                      {t.travelBadge}
+                    </span>
+                  )}
                   {isFeatured && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-forest-800 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
                       <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden="true">
@@ -173,15 +197,15 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                     {t.audiences[tool.audience]}
                   </span>
                   <span className="rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-gray-700">
-                    {t.pricingLabels[tool.pricing]}
+                    {isService ? regions : t.pricingLabels[tool.pricing]}
                   </span>
-                  <span
+                  {!isService && <span
                     className={`rounded-full px-3 py-1 text-xs font-medium ${
                       tool.aiPowered ? "bg-forest-900 text-white" : "border border-line bg-white text-gray-700"
                     }`}
                   >
                     {aiLabel}
-                  </span>
+                  </span>}
                 </div>
               </div>
 
@@ -263,6 +287,26 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 </div>
               )}
 
+              {isService && tool.service && (
+                <div className="mt-10 rounded-2xl border border-line bg-mist p-6">
+                  <h2 className="text-xl font-semibold tracking-tight text-forest-900">{t.travelDetailsTitle}</h2>
+                  <dl className="mt-3">
+                    <div className={metaRow}>
+                      <dt className={metaLabel}>{t.subgroupFilter}</dt>
+                      <dd className={metaValue}>{category?.name[locale] ?? tool.category}</dd>
+                    </div>
+                    <div className={metaRow}>
+                      <dt className={metaLabel}>{t.regionFilter}</dt>
+                      <dd className={metaValue}>{regions}</dd>
+                    </div>
+                    <div className="flex flex-col gap-1 py-3">
+                      <dt className={metaLabel}>{t.sustainabilityLabel}</dt>
+                      <dd className="text-sm leading-relaxed text-gray-700">{tool.service.sustainability[locale]}</dd>
+                    </div>
+                  </dl>
+                </div>
+              )}
+
               {features.length > 0 && (
                 <>
                   <h2 className="mt-10 text-2xl font-semibold tracking-tight text-forest-900">{t.featuresTitle}</h2>
@@ -288,13 +332,13 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
 
               <div className="mt-10">
                 <Link
-                  href={isHardware ? hardwarePath(locale) : home}
+                  href={section ? section.path : home}
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-800 hover:text-forest-900 hover:underline"
                 >
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                     <path d="M19 12H5M11 6l-6 6 6 6" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
-                  {isHardware ? t.backToHardware : t.backToDirectory}
+                  {section ? section.back : t.backToDirectory}
                 </Link>
               </div>
             </div>
@@ -305,24 +349,33 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 <dl className="mt-3">
                   <div className={metaRow}>
                     <dt className={metaLabel}>{t.typeLabel}</dt>
-                    <dd className={metaValue}>{isHardware ? t.typeHardware : t.typeSoftware}</dd>
+                    <dd className={metaValue}>{isHardware ? t.typeHardware : isService ? t.typeService : t.typeSoftware}</dd>
                   </div>
                   <div className={metaRow}>
-                    <dt className={metaLabel}>{t.category}</dt>
+                    <dt className={metaLabel}>{isService ? t.subgroupFilter : t.category}</dt>
                     <dd className={metaValue}>{category?.name[locale] ?? tool.category}</dd>
                   </div>
                   <div className={metaRow}>
                     <dt className={metaLabel}>{t.audience}</dt>
                     <dd className={metaValue}>{t.audiences[tool.audience]}</dd>
                   </div>
-                  <div className={metaRow}>
-                    <dt className={metaLabel}>{t.pricing}</dt>
-                    <dd className={metaValue}>{t.pricingLabels[tool.pricing]}</dd>
-                  </div>
-                  <div className={metaRow}>
-                    <dt className={metaLabel}>{t.aiStatus}</dt>
-                    <dd className={metaValue}>{aiLabel}</dd>
-                  </div>
+                  {isService ? (
+                    <div className={metaRow}>
+                      <dt className={metaLabel}>{t.regionFilter}</dt>
+                      <dd className={metaValue}>{regions}</dd>
+                    </div>
+                  ) : (
+                    <>
+                      <div className={metaRow}>
+                        <dt className={metaLabel}>{t.pricing}</dt>
+                        <dd className={metaValue}>{t.pricingLabels[tool.pricing]}</dd>
+                      </div>
+                      <div className={metaRow}>
+                        <dt className={metaLabel}>{t.aiStatus}</dt>
+                        <dd className={metaValue}>{aiLabel}</dd>
+                      </div>
+                    </>
+                  )}
                   <div className={metaRow}>
                     <dt className={metaLabel}>{t.officialWebsite}</dt>
                     <dd className={metaValue}>

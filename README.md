@@ -7,6 +7,7 @@ Bilingual (English / Bulgarian) directory of digital tools, SaaS and AI applicat
 - Tool pages (English): `/tool/<slug>` (e.g. `/tool/watershed`)
 - Tool pages (Bulgarian): `/bg/tool/<slug>` (e.g. `/bg/tool/watershed`)
 - Smart Sensors & IoT section (hardware): `/hardware` (English) and `/bg/hardware` (Bulgarian), linked from the “Smart Sensors & IoT” / “Смарт сензори и IoT” item in the header and from a teaser block on the home page.
+- Eco Stays & Green Travel section (services): `/travel` (English) and `/bg/travel` (Bulgarian), linked from the “Green Travel” / “Зелен туризъм” item in the header and from a teaser block on the home page.
 - Submit pages: `/submit` (English) and `/bg/submit` (Bulgarian), linked from the “+ Submit Tool” / “+ Добави инструмент” button in the top-right header.
 - Informational and legal pages: `/about`, `/privacy`, `/terms` (English) and `/bg/about`, `/bg/privacy`, `/bg/terms` (Bulgarian), linked from the footer.
 - Language switcher (EN / BG) in the top-right header; on a tool page it switches to the same tool in the other language, and on a submit page or an informational page it switches to the same page in the other language.
@@ -82,7 +83,7 @@ Field values:
 
 - `slug`: unique, lowercase, hyphens only. It becomes the URL: `/tool/<slug>` and `/bg/tool/<slug>`. The tool page, its metadata and the sitemap entry are generated automatically.
 - `url`: official website of the tool (absolute HTTP or HTTPS URL). Outbound links on the tool page open it in a new tab with UTM parameters, unless a non-empty `affiliateUrl` is set. JSON-LD (`sameAs`) and the displayed hostname always use this official URL.
-- `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`, `environmental-monitoring`, `smart-agriculture, `solar-energy-storage`, `ev-charging`). Add a new category there with `en` and `bg` names if needed.
+- `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`, `environmental-monitoring`, `smart-agriculture, `solar-energy-storage`, `ev-charging`, `eco-stays`, `green-transport-rentals`, `responsible-travel`, `host-tools`). Add a new category there with `en` and `bg` names if needed.
 - `audience`: `b2b`, `consumer` or `both`.
 - `pricing`: `free`, `freemium`, `paid` or `enterprise`.
 - `aiPowered`: `true` or `false`.
@@ -92,6 +93,10 @@ Field values:
   - `connectivity`: list of connectivity standards, e.g. `["Wi-Fi", "Matter", "Bluetooth"]`. Start each value with the protocol name and add an optional note in parentheses, e.g. `"Matter (via SwitchBot Hub)"`, `"RF (Aranet sub-GHz)"` or `"Bluetooth (setup only)"`. The hardware section, and the main directory when the Type filter is set to Hardware, replace the pricing filter with a “Protocol / Connectivity” / “Протокол / Свързаност” filter. Its options are generated from the hardware data (`lib/connectivity.ts`) and only options used by at least one device are shown. LoRaWAN and proprietary sub-GHz RF share “LoRaWAN / RF”; other unknown protocols appear as separate options. Setup-only connections are shown on the tool page but excluded from the filter.
   - `power`: localized power source, e.g. `{ "en": "Battery (2 × AA)", "bg": "Батерии (2 × AA)" }`.
   - `priceRange`: indicative price range as a string, e.g. `"€150–250"`; include only if verified.
+- `type: "service"`: travel, accommodation and hosting services listed in “Eco Stays & Green Travel”. Use one of the four travel categories as the subgroup: `eco-stays` (Eco Stays / Еко настаняване), `green-transport-rentals` (Green Transport & Rentals / Зелен транспорт и наеми), `responsible-travel` (Responsible Travel / Отговорни пътувания) or `host-tools` (Tools for Hosts & Hoteliers / Инструменти за домакини и хотелиери).
+  - `service` (required): `{ "regions": ["europe", "worldwide"], "sustainability": { "en": "...", "bg": "..." } }`. Regions describe where the service is available. Known region ids are `bulgaria`, `balkans`, `europe`, `uk`, `dach`, `north-america` and `worldwide` (`lib/services.ts`).
+  - The travel section, and the main directory when the Type filter is set to Travel & services, hide the pricing and connectivity filters and show subgroup and region filters. Only options used by at least one service are shown.
+- `affiliateProgram` (optional): internal partner-program information with `network`, `signupUrl` and optional `commission` and `notes`. It is removed from public listing data and is never used as an outbound link. The actual affiliate link goes in `affiliateUrl`.
 - `isFeatured` (optional): `true` or `false` (default `false`). Tools with `isFeatured: true` (including paid Featured Listings) are always pinned at the top of the directory, category and search results, and related tools, keeping the existing order within the featured and non-featured groups. The main directory is alphabetical within each group. Featured tools show a “Featured” (EN) / “Препоръчан” (BG) badge and a dark-green highlight border on the card and the tool page. This field does not affect the outbound link’s `rel` attribute. It replaces the legacy `featured` field; use `isFeatured` for new and updated tools. Legacy `featured` is still read only if `isFeatured` is omitted.
 - `isSponsored` (optional): `true` or `false` (default `false`). When `true`, both outbound links on the tool page use `rel="nofollow sponsored"`. When `false` or omitted, they use `rel="noopener noreferrer"`. Set this to `true` for sponsored listings and whenever an affiliate link is added, so the link is disclosed to search engines.
 - `affiliateUrl` (optional): affiliate (partner) link, or `""` if there is none. When it is a non-empty URL, the “Visit official website” button and the official website link on the tool page open `affiliateUrl` unchanged in a new tab. When it is empty or omitted, they open `url` with `utm_source=ekomko.com&utm_medium=directory`. Existing query parameters and fragments are preserved, and a UTM parameter that is already present is not duplicated or overwritten. The `rel` attribute is determined only by `isSponsored`. The hostname shown under the button and in the details panel always stays the official website (`url`).
@@ -132,14 +137,16 @@ The form (`components/SubmitForm.tsx`) sends the submission to the [Web3Forms](h
 app/(en)/                  English root layout and home page (/)
 app/(en)/tool/[slug]/      English tool pages (/tool/<slug>)
 app/(en)/hardware/         English Smart Sensors & IoT section (/hardware)
+app/(en)/travel/           English Eco Stays & Green Travel section (/travel)
 app/(en)/submit/           English submit page (/submit)
 app/(en)/about|privacy|terms/  English About, Privacy Policy and Terms pages
 app/bg/                    Bulgarian root layout and home page (/bg)
 app/bg/tool/[slug]/        Bulgarian tool pages (/bg/tool/<slug>)
 app/bg/hardware/           Bulgarian Smart Sensors & IoT section (/bg/hardware)
+app/bg/travel/             Bulgarian Eco Stays & Green Travel section (/bg/travel)
 app/bg/submit/             Bulgarian submit page (/bg/submit)
 app/bg/about|privacy|terms/    Bulgarian About, Privacy Policy and Terms pages
-app/sitemap.ts             Dynamic sitemap.xml (home + hardware section + submit + info/legal + all tool pages, EN and BG, hreflang alternates)
+app/sitemap.ts             Dynamic sitemap.xml (home + hardware section + travel section + submit + info/legal + all tool pages, EN and BG, hreflang alternates)
 app/robots.ts              robots.txt pointing to the sitemap
 components/                Header, LanguageSwitcher, HomePage, Directory (search + filters), ToolCard, ToolDetail, SubmitForm, InfoPage, Footer
 data/tools.json            Tool database (categories + tools, bilingual texts)

@@ -8,7 +8,7 @@ export type Audience = "b2b" | "consumer" | "both";
 
 export type Pricing = "free" | "freemium" | "paid" | "enterprise";
 
-export type ToolType = "software" | "hardware";
+export type ToolType = "software" | "hardware" | "service";
 
 export interface Category {
   id: string;
@@ -19,7 +19,7 @@ export interface Tool {
   /** Unique, URL-safe identifier (lowercase, hyphens). Used in /tool/<slug> and /bg/tool/<slug>. */
   slug: string;
   name: string;
-  /** Optional listing type: "software" (default when omitted) or "hardware" (smart sensors and IoT devices). */
+  /** Optional listing type: "software" (default when omitted), "hardware" (smart sensors and IoT devices) or "service" (eco stays and green travel). */
   type?: ToolType;
   /** Official website of the tool. */
   url: string;
@@ -54,6 +54,20 @@ export interface Tool {
   power?: Localized;
   /** Hardware only: indicative price range, e.g. "€150–250". Include only if verified. */
   priceRange?: string;
+  /** Services only. The subgroup is the listing's travel category (eco-stays, green-transport-rentals, responsible-travel, host-tools). */
+  service?: {
+    /** Regions where the service is available, e.g. "europe", "worldwide", "north-america", "uk", "dach". */
+    regions: string[];
+    /** Specific reason this service is included in the sustainable travel section. */
+    sustainability: Localized;
+  };
+  /** Internal partner-program information. Removed before listings are passed to pages; never an outbound link. */
+  affiliateProgram?: {
+    network: string;
+    signupUrl: string;
+    commission?: string;
+    notes?: string;
+  };
 }
 
 export interface ToolsDatabase {

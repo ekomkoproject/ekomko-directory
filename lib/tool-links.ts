@@ -7,7 +7,11 @@ export function isFeaturedTool(tool: Tool): boolean {
 
 /** Listing type; records without "type" are software. */
 export function getToolType(tool: Tool): ToolType {
-  return tool.type === "hardware" ? "hardware" : "software";
+  return tool.type === "hardware" || tool.type === "service" ? tool.type : "software";
+}
+
+export function isServiceTool(tool: Tool): boolean {
+  return getToolType(tool) === "service";
 }
 
 export function isHardwareTool(tool: Tool): boolean {
@@ -45,8 +49,8 @@ export function validateToolFields(data: unknown): void {
     if ("affiliateUrl" in tool && typeof tool.affiliateUrl !== "string") {
       throw new Error("data/tools.json: " + label + ".affiliateUrl must be a string.");
     }
-    if ("type" in tool && tool.type !== "software" && tool.type !== "hardware") {
-      throw new Error("data/tools.json: " + label + ".type must be \"software\" or \"hardware\".");
+    if ("type" in tool && tool.type !== "software" && tool.type !== "hardware" && tool.type !== "service") {
+      throw new Error("data/tools.json: " + label + ".type must be \"software\", \"hardware\" or \"service\".");
     }
     const isStringArray = (value: unknown) => Array.isArray(value) && value.every((item) => typeof item === "string");
     if ("connectivity" in tool && !isStringArray(tool.connectivity)) {
@@ -66,6 +70,20 @@ export function validateToolFields(data: unknown): void {
     }
     if ("priceRange" in tool && typeof tool.priceRange !== "string") {
       throw new Error("data/tools.json: " + label + ".priceRange must be a string.");
+    }
+    if (tool.type === "service") {
+      const service = tool.service as Record<string, unknown> | null | undefined;
+      const sustainability = service?.sustainability as Record<string, unknown> | null | undefined;
+      if (!service || typeof service !== "object" || !isStringArray(service.regions) ||
+          !sustainability || typeof sustainability.en !== "string" || typeof sustainability.bg !== "string") {
+        throw new Error("data/tools.json: " + label + ".service must have a \"regions\" array of strings and \"en\" and \"bg\" sustainability text.");
+      }
+    }
+    if ("affiliateProgram" in tool) {
+      const program = tool.affiliateProgram as Record<string, unknown> | null;
+      if (!program || typeof program !== "object" || typeof program.network !== "string" || typeof program.signupUrl !== "string") {
+        throw new Error("data/tools.json: " + label + ".affiliateProgram must have \"network\" and \"signupUrl\" strings.");
+      }
     }
     for (const field of ["isSponsored", "isFeatured", "featured"]) {
       if (field in tool && typeof tool[field] !== "boolean") {

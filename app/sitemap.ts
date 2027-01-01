@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl, hardwarePath, homePath, infoPagePath, submitPath, toolPath, type InfoPageSlug } from "@/lib/seo";
+import { absoluteUrl, hardwarePath, travelPath, homePath, infoPagePath, submitPath, toolPath, type InfoPageSlug } from "@/lib/seo";
 import { getDatabaseMeta, getTools } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -48,6 +48,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
       alternates: { languages: hardwareLanguages },
+    });
+  }
+
+  const travelLanguages = {
+    en: absoluteUrl(travelPath("en")),
+    bg: absoluteUrl(travelPath("bg")),
+    "x-default": absoluteUrl(travelPath("en")),
+  };
+
+  for (const locale of ["en", "bg"] as const) {
+    entries.push({
+      url: absoluteUrl(travelPath(locale)),
+      lastModified: new Date(updatedAt),
+      changeFrequency: "weekly",
+      priority: 0.8,
+      alternates: { languages: travelLanguages },
     });
   }
 

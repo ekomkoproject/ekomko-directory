@@ -9,7 +9,7 @@ import { getDictionary } from "@/lib/i18n";
  * Maps the current path to its English and Bulgarian equivalents, so the switcher
  * keeps the visitor on the same page (e.g. /tool/watershed <-> /bg/tool/watershed,
  * /submit <-> /bg/submit, /about <-> /bg/about, /privacy <-> /bg/privacy,
- * /terms <-> /bg/terms, /hardware <-> /bg/hardware).
+ * /terms <-> /bg/terms, /hardware <-> /bg/hardware, /travel <-> /bg/travel).
  */
 export function localizedPaths(pathname: string | null): Record<Locale, string> {
   const path = (pathname ?? "/").replace(/\/+$/, "") || "/";
@@ -18,6 +18,9 @@ export function localizedPaths(pathname: string | null): Record<Locale, string> 
   }
   if (path === "/hardware" || path === "/bg/hardware") {
     return { en: "/hardware", bg: "/bg/hardware" };
+  }
+  if (path === "/travel" || path === "/bg/travel") {
+    return { en: "/travel", bg: "/bg/travel" };
   }
   const infoMatch = path.match(/^\/(?:bg\/)?(about|privacy|terms)$/);
   if (infoMatch) {
