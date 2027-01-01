@@ -16,6 +16,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import ToolCard from "@/components/ToolCard";
 import { getMdxComponents } from "./mdx-components";
+import CoverImage from "./CoverImage";
 
 function Toc({ post, locale }: { post: BlogPostData; locale: Locale }) {
   const t = getBlogDictionary(locale);
@@ -56,7 +57,18 @@ export default async function BlogPost({ post, locale }: { post: BlogPostData; l
     publisher: { "@type": "Organization", name: "Ekomko", url: absoluteUrl(homePath("en")) },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     url,
-    ...(post.coverImage ? { image: [absoluteUrl(post.coverImage)] } : {}),
+    ...(post.coverImage
+      ? {
+          image: [
+            {
+              "@type": "ImageObject",
+              url: absoluteUrl(post.coverImageFallback ?? post.coverImage),
+              contentUrl: absoluteUrl(post.coverImageFallback ?? post.coverImage),
+              caption: post.coverImageAlt ?? post.title,
+            },
+          ],
+        }
+      : {}),
     ...(post.category ? { articleSection: post.category } : {}),
     ...(post.tags.length > 0 ? { keywords: post.tags.join(", ") } : {}),
   };
@@ -148,19 +160,12 @@ export default async function BlogPost({ post, locale }: { post: BlogPostData; l
                 </ul>
               )}
             </div>
+            <CoverImage post={post} priority />
           </div>
         </section>
 
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_17rem]">
           <article className="min-w-0 max-w-3xl">
-            {post.coverImage && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={post.coverImage}
-                alt={post.title}
-                className="mb-8 h-auto w-full rounded-2xl border border-line"
-              />
-            )}
             <details className="mb-8 rounded-2xl border border-line bg-mist p-4 lg:hidden">
               <summary className="cursor-pointer text-sm font-semibold text-forest-900">{t.toc}</summary>
               <ol className="mt-3 space-y-1.5 text-sm">

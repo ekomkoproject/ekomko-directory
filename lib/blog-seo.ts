@@ -46,7 +46,10 @@ export function blogPostMetadata(locale: Locale, slug: string): Metadata {
   if (translated) languages[translated.locale] = absoluteUrl(blogPostPath(translated.locale, translated.slug));
   languages["x-default"] = locale === "en" ? absoluteUrl(canonical) : translated ? absoluteUrl(blogPostPath("en", translated.slug)) : absoluteUrl(canonical);
 
-  const image = post.coverImage ? [absoluteUrl(post.coverImage)] : undefined;
+  // Social previews use the JPG version when available, for broader compatibility.
+  const image = post.coverImage
+    ? [{ url: absoluteUrl(post.coverImageFallback ?? post.coverImage), alt: post.coverImageAlt ?? post.title }]
+    : undefined;
 
   return {
     metadataBase: new URL(SITE_URL),

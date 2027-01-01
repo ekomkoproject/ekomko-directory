@@ -159,13 +159,16 @@ tags:
   - smart irrigation
   - soil moisture
 category: "Smart agriculture"   # used by the category filter on the blog index
-coverImage: "/blog/example-cover.jpg"   # optional, path under public/
+coverImage: "/blog/example-cover.webp"  # optional, path under public/
+coverImageAlt: "Description of the cover image"   # alt text, in the language of the post
 translationSlug: "slug-of-the-same-post-in-the-other-language"
 relatedTools:               # slugs from data/tools.json, shown as cards under the article
   - sensecap-s2104
   - aranet-soil-moisture-sensor
 ---
 ```
+
+If a WebP cover image has a .jpg file with the same name next to it (or vice versa), the site serves the WebP version with the JPG as a fallback. Social previews (OpenGraph/Twitter) and Article JSON-LD prefer the JPG version.
 
 `readingTime` is computed automatically from the text (about 200 words per minute) and is not written in the frontmatter.
 

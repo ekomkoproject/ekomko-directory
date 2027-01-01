@@ -23,6 +23,10 @@ export interface BlogPostMeta {
   tags: string[];
   category: string;
   coverImage?: string;
+  coverImageAlt?: string;
+  /** Automatically detected companion WebP and JPG files for the cover image. */
+  coverImageWebp?: string;
+  coverImageFallback?: string;
   /** Computed from the body text. */
   readingTime: number;
   /** Slug of the same post in the other language, if a translation exists. */
@@ -137,6 +141,13 @@ function readPost(locale: Locale, file: string): BlogPost {
     }
   }
 
+  const coverImage = optionalString(data.coverImage);
+  const companion = (ext: string): string | undefined => {
+    if (!coverImage || !coverImage.startsWith("/") || !/\.(webp|jpe?g)$/i.test(coverImage)) return undefined;
+    const candidate = coverImage.replace(/\.(webp|jpe?g)$/i, ext);
+    return fs.existsSync(path.join(process.cwd(), "public", candidate)) ? candidate : undefined;
+  };
+
   return {
     locale,
     slug,
@@ -147,7 +158,10 @@ function readPost(locale: Locale, file: string): BlogPost {
     author: optionalString(data.author) ?? DEFAULT_AUTHOR,
     tags: stringList(data.tags, `${label}: "tags"`),
     category: optionalString(data.category) ?? "",
-    coverImage: optionalString(data.coverImage),
+    coverImage,
+    coverImageAlt: optionalString(data.coverImageAlt),
+    coverImageWebp: companion(".webp"),
+    coverImageFallback: companion(".jpg"),
     readingTime: Math.max(1, Math.round(countWords(content) / WORDS_PER_MINUTE)),
     translationSlug: optionalString(data.translationSlug),
     relatedTools,

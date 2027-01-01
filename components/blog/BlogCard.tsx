@@ -4,15 +4,13 @@ import { blogPostPath } from "@/lib/blog-paths";
 import type { BlogPostMeta } from "@/lib/blog";
 import { formatBlogDate } from "@/lib/blog-i18n";
 import { readingTimeLabel } from "@/lib/blog-i18n";
+import CoverImage from "./CoverImage";
 
 export default function BlogCard({ post, locale }: { post: BlogPostMeta; locale: Locale }) {
   const href = blogPostPath(locale, post.slug);
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition-all hover:border-forest-700 hover:shadow-md">
-      {post.coverImage && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={post.coverImage} alt="" loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" />
-      )}
+      <CoverImage post={post} />
       <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500">
           {post.category && (
