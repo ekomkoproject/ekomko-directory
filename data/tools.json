@@ -43,6 +43,20 @@
         "en": "Smart Agriculture",
         "bg": "Интелигентно земеделие"
       }
+    },
+    {
+      "id": "solar-energy-storage",
+      "name": {
+        "en": "Solar Energy & Storage",
+        "bg": "Соларна енергия и съхранение"
+      }
+    },
+    {
+      "id": "ev-charging",
+      "name": {
+        "en": "EV Charging",
+        "bg": "Зареждане на електромобили"
+      }
     }
   ],
   "tools": [
@@ -2865,6 +2879,783 @@
       "power": {
         "en": "3.3–5.5 V DC from a connected controller",
         "bg": "Постоянно напрежение 3,3–5,5 V от свързания контролер"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "ecoflow-delta-3-plus",
+      "name": "EcoFlow DELTA 3 Plus",
+      "url": "https://eu.ecoflow.com/products/delta-3-series-portable-power-station",
+      "category": "solar-energy-storage",
+      "audience": "both",
+      "tagline": {
+        "en": "Expandable portable power station for solar charging and home backup",
+        "bg": "Разширяема преносима електроцентрала за соларно зареждане и резервно захранване у дома"
+      },
+      "description": {
+        "en": "EcoFlow DELTA 3 Plus is a 1024Wh LiFePO4 portable power station with 1800W AC output, expandable up to 5kWh. It charges from solar, AC and other sources and can be monitored in the EcoFlow app over Wi-Fi or Bluetooth.",
+        "bg": "EcoFlow DELTA 3 Plus е преносима електроцентрала с LiFePO4 батерия 1024Wh и AC изход 1800W, която може да се разшири до 5kWh. Зарежда се от соларни панели, електрическата мрежа и други източници и се следи в приложението EcoFlow чрез Wi-Fi или Bluetooth."
+      },
+      "tags": {
+        "en": [
+          "Portable power station",
+          "Solar generator",
+          "Home backup",
+          "LiFePO4",
+          "Energy storage"
+        ],
+        "bg": [
+          "Преносима електроцентрала",
+          "Соларен генератор",
+          "Резервно захранване",
+          "LiFePO4",
+          "Съхранение на енергия"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "EcoFlow DELTA 3 Plus stores 1024Wh in third-generation LiFePO4 cells and delivers 1800W of AC output, with up to 2400W using X-Boost and a 3600W surge. Capacity can be expanded to 5kWh with compatible extra batteries, so the same unit can cover short outages or a larger home backup setup.",
+          "It supports solar charging with two 500W MPPT inputs and can be fully charged from solar in about 70 minutes under suitable conditions. With 1500W AC input it charges from 0 to 100% in 56 minutes. The station also accepts charging from an alternator charger, a smart generator, or AC and solar together. UPS switchover is under 10 ms.",
+          "The EcoFlow app supports monitoring and control, including time-of-use scheduling and storm warnings. The official manual shows both Wi-Fi and Bluetooth status indicators. The battery is rated for 4000 cycles to 80% capacity, and the unit weighs up to 12.5 kg."
+        ],
+        "bg": [
+          "EcoFlow DELTA 3 Plus съхранява 1024Wh в LiFePO4 клетки от трето поколение и осигурява AC изход 1800W, до 2400W с технологията X-Boost и 3600W при пиково натоварване. Капацитетът може да се разшири до 5kWh със съвместими допълнителни батерии, така че устройството да покрива както кратки прекъсвания, така и по-голямо резервно захранване у дома.",
+          "Станцията поддържа соларно зареждане с два MPPT входа по 500W и при подходящи условия се зарежда напълно от слънцето за около 70 минути. С AC вход 1500W се зарежда от 0 до 100% за 56 минути. Възможно е и зареждане от алтернатор, смарт генератор или едновременно от мрежата и соларни панели. Превключването към резервно захранване (UPS) става за по-малко от 10 ms.",
+          "Приложението EcoFlow позволява наблюдение и управление, включително график според тарифите и предупреждения за буря. В официалното ръководство са показани индикатори за Wi-Fi и Bluetooth. Батерията е с ресурс 4000 цикъла до 80% от капацитета, а теглото е до 12,5 kg."
+        ]
+      },
+      "features": {
+        "en": [
+          "1024Wh LiFePO4 capacity, expandable up to 5kWh",
+          "1800W AC output, up to 2400W with X-Boost and 3600W surge",
+          "Solar input up to 2 × 500W with full solar charge in about 70 minutes",
+          "AC charge from 0 to 100% in 56 minutes",
+          "UPS switchover under 10 ms",
+          "App monitoring over Wi-Fi and Bluetooth"
+        ],
+        "bg": [
+          "Капацитет 1024Wh с LiFePO4 батерия, разширяем до 5kWh",
+          "AC изход 1800W, до 2400W с X-Boost и 3600W при пиково натоварване",
+          "Соларен вход до 2 × 500W и пълно соларно зареждане за около 70 минути",
+          "AC зареждане от 0 до 100% за 56 минути",
+          "UPS превключване за по-малко от 10 ms",
+          "Наблюдение през приложението по Wi-Fi и Bluetooth"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Battery charge",
+          "Input and output power"
+        ],
+        "bg": [
+          "Заряд на батерията",
+          "Входяща и изходяща мощност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Built-in LiFePO4 battery, 1024Wh; rechargeable from AC, solar and other sources",
+        "bg": "Вградена LiFePO4 батерия 1024Wh; зареждане от мрежата, соларни панели и други източници"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "ecoflow-river-3",
+      "name": "EcoFlow RIVER 3",
+      "url": "https://eu.ecoflow.com/products/river-3-portable-power-station",
+      "category": "solar-energy-storage",
+      "audience": "both",
+      "tagline": {
+        "en": "Compact LiFePO4 power station for camping, devices and short backup",
+        "bg": "Компактна LiFePO4 електроцентрала за къмпинг, устройства и кратко резервно захранване"
+      },
+      "description": {
+        "en": "EcoFlow RIVER 3 is a compact 245Wh LiFePO4 portable power station with 300W AC output and X-Boost up to 600W. It charges from AC or solar and shows Wi-Fi and Bluetooth status for app control.",
+        "bg": "EcoFlow RIVER 3 е компактна преносима електроцентрала с LiFePO4 батерия 245Wh, AC изход 300W и X-Boost до 600W. Зарежда се от мрежата или от соларни панели, а за управление през приложението има Wi-Fi и Bluetooth."
+      },
+      "tags": {
+        "en": [
+          "Portable power station",
+          "Solar charging",
+          "Camping",
+          "UPS",
+          "LiFePO4"
+        ],
+        "bg": [
+          "Преносима електроцентрала",
+          "Соларно зареждане",
+          "Къмпинг",
+          "UPS",
+          "LiFePO4"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "EcoFlow RIVER 3 is a small portable power station with a 245Wh LiFePO4 battery, 300W AC output and X-Boost support for heating appliances up to 600W. It is intended for light loads at home, in a shed or outdoors, such as phones, lights, routers and small appliances.",
+          "It can be charged from AC, reaching 0–100% in 60 minutes, or from solar panels with up to 110W solar input. EcoFlow rates the battery for 3000 cycles to 80% capacity. The standard RIVER 3 switches to battery in under 20 ms; the RIVER 3 UPS version switches in under 10 ms.",
+          "The official RIVER 3 manual lists Wi-Fi and Bluetooth indicators on the display, so the station can be monitored and controlled from the EcoFlow app. It weighs 3.55 kg and measures 255 × 212 × 113 mm."
+        ],
+        "bg": [
+          "EcoFlow RIVER 3 е малка преносима електроцентрала с LiFePO4 батерия 245Wh, AC изход 300W и X-Boost за нагревателни уреди до 600W. Подходяща е за по-леки товари у дома, в стопанска постройка или на открито, например телефони, осветление, рутери и малки уреди.",
+          "Зарежда се от електрическата мрежа от 0 до 100% за 60 минути или от соларни панели със соларен вход до 110W. EcoFlow посочва ресурс 3000 цикъла до 80% от капацитета. Стандартната RIVER 3 превключва към батерия за по-малко от 20 ms, а версията RIVER 3 UPS – за по-малко от 10 ms.",
+          "Официалното ръководство на RIVER 3 описва индикатори за Wi-Fi и Bluetooth на дисплея, така че станцията може да се наблюдава и управлява от приложението EcoFlow. Тежи 3,55 kg и е с размери 255 × 212 × 113 mm."
+        ]
+      },
+      "features": {
+        "en": [
+          "245Wh LiFePO4 battery rated for 3000 cycles to 80% capacity",
+          "300W AC output, with X-Boost up to 600W",
+          "AC charging from 0 to 100% in 60 minutes",
+          "Solar input up to 110W",
+          "UPS function for essential devices during an outage",
+          "Wi-Fi and Bluetooth for the EcoFlow app"
+        ],
+        "bg": [
+          "LiFePO4 батерия 245Wh с ресурс 3000 цикъла до 80% от капацитета",
+          "AC изход 300W и X-Boost до 600W",
+          "AC зареждане от 0 до 100% за 60 минути",
+          "Соларен вход до 110W",
+          "UPS функция за важни устройства при прекъсване на тока",
+          "Wi-Fi и Bluetooth за приложението EcoFlow"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Battery charge",
+          "Input and output power"
+        ],
+        "bg": [
+          "Заряд на батерията",
+          "Входяща и изходяща мощност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Built-in LiFePO4 battery, 245Wh; rechargeable from AC or solar",
+        "bg": "Вградена LiFePO4 батерия 245Wh; зареждане от мрежата или от соларни панели"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "bluetti-elite-100-v2",
+      "name": "BLUETTI Elite 100 V2",
+      "url": "https://www.bluettipower.eu/products/elite-100-v2-portable-power-station",
+      "category": "solar-energy-storage",
+      "audience": "both",
+      "tagline": {
+        "en": "Lightweight 1024Wh power station with fast solar and AC charging",
+        "bg": "Лека електроцентрала 1024Wh с бързо соларно и AC зареждане"
+      },
+      "description": {
+        "en": "BLUETTI Elite 100 V2 is a portable LiFePO4 power station with 1024Wh capacity and 1800W output. It supports solar input up to 1000W, a 10 ms UPS switchover and app control over Wi-Fi and Bluetooth.",
+        "bg": "BLUETTI Elite 100 V2 е преносима LiFePO4 електроцентрала с капацитет 1024Wh и мощност 1800W. Поддържа соларен вход до 1000W, UPS превключване за 10 ms и управление през приложението по Wi-Fi и Bluetooth."
+      },
+      "tags": {
+        "en": [
+          "Portable power station",
+          "Solar generator",
+          "Home backup",
+          "LiFePO4",
+          "UPS"
+        ],
+        "bg": [
+          "Преносима електроцентрала",
+          "Соларен генератор",
+          "Резервно захранване",
+          "LiFePO4",
+          "UPS"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "BLUETTI Elite 100 V2 is a compact portable power station with a 1024Wh LiFePO4 battery and 1800W output, with 2700W lifting power. BLUETTI presents it as a lighter successor in the class of the discontinued AC180, aimed at travel, camping and emergency backup.",
+          "It reaches 80% in 45 minutes with 1200W AC TurboBoost charging, and BLUETTI states a full solar charge in 70 minutes with up to 1000W solar input and built-in MPPT. The LiFePO4 cells are rated for over 4000 cycles. A 10 ms UPS switchover keeps routers, CPAP devices and similar loads running during an outage.",
+          "The BLUETTI app can show low-battery and full-charge alerts, adjust charging speed and enable Power Memory Mode so output resumes after an outage. The EU user manual lists both Bluetooth and Wi-Fi. Under light loads the unit operates at about 30 dB."
+        ],
+        "bg": [
+          "BLUETTI Elite 100 V2 е компактна преносима електроцентрала с LiFePO4 батерия 1024Wh и мощност 1800W, с режим на повишена мощност до 2700W. BLUETTI я представя като по-лек модел в класа на спрения от производство AC180, предназначен за пътуване, къмпинг и резервно захранване.",
+          "Достига 80% за 45 минути при AC зареждане TurboBoost с 1200W, а BLUETTI посочва пълно соларно зареждане за 70 минути при соларен вход до 1000W и вграден MPPT. LiFePO4 клетките са с ресурс над 4000 цикъла. UPS превключването за 10 ms поддържа работата на рутери, CPAP апарати и подобни устройства при спиране на тока.",
+          "Приложението BLUETTI показва известия за нисък и пълен заряд, позволява промяна на скоростта на зареждане и режим Power Memory, при който изходът се възстановява след прекъсване. Европейското ръководство посочва Bluetooth и Wi-Fi. При леко натоварване устройството работи с шум около 30 dB."
+        ]
+      },
+      "features": {
+        "en": [
+          "1024Wh LiFePO4 capacity and 1800W output, with 2700W lifting power",
+          "80% charge in 45 minutes with 1200W AC input",
+          "Solar input up to 1000W with built-in MPPT",
+          "Over 4000 charge cycles",
+          "10 ms UPS switchover",
+          "BLUETTI app control over Wi-Fi and Bluetooth"
+        ],
+        "bg": [
+          "Капацитет 1024Wh с LiFePO4 батерия и мощност 1800W, с режим до 2700W",
+          "Зареждане до 80% за 45 минути при AC вход 1200W",
+          "Соларен вход до 1000W с вграден MPPT",
+          "Над 4000 цикъла на зареждане",
+          "UPS превключване за 10 ms",
+          "Управление с приложението BLUETTI по Wi-Fi и Bluetooth"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Battery charge",
+          "Input and output power"
+        ],
+        "bg": [
+          "Заряд на батерията",
+          "Входяща и изходяща мощност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Built-in LiFePO4 battery, 1024Wh; rechargeable from AC, solar or car",
+        "bg": "Вградена LiFePO4 батерия 1024Wh; зареждане от мрежата, соларни панели или автомобил"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "aqara-water-leak-sensor",
+      "name": "Aqara Water Leak Sensor",
+      "url": "https://eu.aqara.com/products/aqara-water-leak-sensor",
+      "category": "environmental-monitoring",
+      "audience": "both",
+      "tagline": {
+        "en": "Zigbee water leak sensor with phone alerts and a local alarm",
+        "bg": "Zigbee сензор за теч на вода с известия на телефона и локална аларма"
+      },
+      "description": {
+        "en": "The Aqara Water Leak Sensor detects leaks and sends an alert to the phone, and its buzzer sounds on site. It uses Zigbee, requires an Aqara hub and runs for up to two years on a CR2032 battery.",
+        "bg": "Сензорът Aqara Water Leak Sensor открива течове и изпраща известие на телефона, а вграденият зумер подава звуков сигнал на място. Работи чрез Zigbee, изисква хъб Aqara и издържа до две години с батерия CR2032."
+      },
+      "tags": {
+        "en": [
+          "Water leak",
+          "Zigbee",
+          "Flood detection",
+          "Smart home",
+          "Water damage"
+        ],
+        "bg": [
+          "Теч на вода",
+          "Zigbee",
+          "Откриване на наводнение",
+          "Умен дом",
+          "Щети от вода"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The Aqara Water Leak Sensor is a small Zigbee detector for places where water can escape, such as under sinks, beside appliances, in bathrooms, basements and laundry rooms. When it detects a leak or immersion, it sends a notification and sounds a built-in buzzer.",
+          "It connects over Zigbee and requires an Aqara hub. With the hub it can work with the Aqara Home app, Apple Home, Google Assistant, Amazon Alexa and IFTTT, and it can trigger automations such as shutting off water with the Aqara Valve Controller T1.",
+          "A CR2032 battery is included and lasts up to two years, with a low-battery alert. The EU product page describes an IP67 dustproof and waterproof rating, while another section of the same page mentions IPX5, so the exact rating should be confirmed before relying on it."
+        ],
+        "bg": [
+          "Aqara Water Leak Sensor е малък Zigbee детектор за места, където може да изтече вода, например под мивки, до уреди, в бани, мазета и перални помещения. При теч или потапяне изпраща известие и задейства вграден зумер.",
+          "Свързва се чрез Zigbee и изисква хъб Aqara. С хъба може да работи с приложението Aqara Home, Apple Home, Google Assistant, Amazon Alexa и IFTTT и да задейства автоматизации, например спиране на водата с Aqara Valve Controller T1.",
+          "В комплекта има батерия CR2032 с живот до две години и предупреждение при изтощена батерия. Страницата на продукта в европейския магазин посочва защита IP67 от прах и вода, но в друг раздел на същата страница е посочено IPX5, затова точната степен на защита трябва да се потвърди."
+        ]
+      },
+      "features": {
+        "en": [
+          "Detects water leaks and immersion",
+          "Phone notification plus a built-in audible alarm",
+          "Zigbee connection through an Aqara hub",
+          "Up to two years on an included CR2032 battery",
+          "Works with Aqara Home, Apple Home, Alexa and Google Assistant via the hub",
+          "Can trigger automatic water shutoff with Aqara Valve Controller T1"
+        ],
+        "bg": [
+          "Открива течове и потапяне във вода",
+          "Известие на телефона и вградена звукова аларма",
+          "Zigbee връзка чрез хъб Aqara",
+          "До две години работа с включена батерия CR2032",
+          "Работи с Aqara Home, Apple Home, Alexa и Google Assistant чрез хъба",
+          "Може да задейства автоматично спиране на водата с Aqara Valve Controller T1"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Water leak"
+        ],
+        "bg": [
+          "Теч на вода"
+        ]
+      },
+      "connectivity": [
+        "Zigbee"
+      ],
+      "power": {
+        "en": "Battery (1 × CR2032, included)",
+        "bg": "Батерия (1 × CR2032, включена)"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "aqara-smart-plug-eu",
+      "name": "Aqara Smart Plug (EU)",
+      "url": "https://www.aqara.com/en/product/smart-plug-eu",
+      "category": "energy-management",
+      "audience": "both",
+      "tagline": {
+        "en": "Zigbee EU smart plug that measures the power of connected appliances",
+        "bg": "Zigbee смарт контакт за ЕС, който измерва мощността на свързаните уреди"
+      },
+      "description": {
+        "en": "The Aqara Smart Plug (EU) switches appliances remotely and monitors their working power and electricity statistics. It uses Zigbee 3.0, requires an Aqara hub and is rated up to 2300W.",
+        "bg": "Aqara Smart Plug (EU) включва и изключва уреди дистанционно и следи работната им мощност и статистиката за потреблението. Използва Zigbee 3.0, изисква хъб Aqara и е предназначен за товари до 2300W."
+      },
+      "tags": {
+        "en": [
+          "Smart plug",
+          "Energy monitoring",
+          "Zigbee",
+          "Electricity statistics",
+          "Smart home"
+        ],
+        "bg": [
+          "Смарт контакт",
+          "Мониторинг на енергия",
+          "Zigbee",
+          "Статистика за електроенергия",
+          "Умен дом"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The Aqara Smart Plug (EU), model SP-EUC01, adds remote switching and power monitoring to appliances plugged into a European socket. Aqara states that it can monitor actual working power and provide electricity statistics.",
+          "It uses Zigbee 3.0 and requires an Aqara hub. Automations between the plug and sensors can continue locally while the hub is working, even if the home network is unstable.",
+          "The plug is rated 250 V AC, 10 A and up to 2300W, uses V-0 flame-retardant material and has a protective shutter. It is set up in the Aqara Home app by scanning the QR code and pairing it with the hub."
+        ],
+        "bg": [
+          "Aqara Smart Plug (EU), модел SP-EUC01, добавя дистанционно включване и измерване на мощността към уреди, свързани към европейски контакт. Aqara посочва, че контактът може да следи действителната работна мощност и да предоставя статистика за електроенергията.",
+          "Използва Zigbee 3.0 и изисква хъб Aqara. Автоматизациите между контакта и сензорите могат да продължат локално, докато хъбът работи, дори когато домашната мрежа е нестабилна.",
+          "Контактът е за 250 V AC, 10 A и до 2300W, изработен е от материал с клас на горимост V-0 и има защитна щора. Настройва се в приложението Aqara Home чрез сканиране на QR кода и сдвояване с хъба."
+        ]
+      },
+      "features": {
+        "en": [
+          "Remote on/off control of connected appliances",
+          "Monitoring of working power and electricity statistics",
+          "Zigbee 3.0, with an Aqara hub required",
+          "Rated up to 2300W, 10 A",
+          "V-0 flame-retardant housing and protective shutter",
+          "Local automations through the Aqara hub"
+        ],
+        "bg": [
+          "Дистанционно включване и изключване на свързани уреди",
+          "Следене на работната мощност и статистика за електроенергията",
+          "Zigbee 3.0, необходим е хъб Aqara",
+          "За товари до 2300W, 10 A",
+          "Корпус с клас на горимост V-0 и защитна щора",
+          "Локални автоматизации чрез хъба Aqara"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Power",
+          "Electricity consumption"
+        ],
+        "bg": [
+          "Мощност",
+          "Потребление на електроенергия"
+        ]
+      },
+      "connectivity": [
+        "Zigbee"
+      ],
+      "power": {
+        "en": "Mains powered, 250 V AC",
+        "bg": "Захранване от електрическата мрежа, 250 V AC"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "sonoff-s60",
+      "name": "SONOFF S60 Wi-Fi Smart Plug",
+      "url": "https://sonoff.tech/en-us/products/sonoff-iplug-wi-fi-smart-plug-s60-series",
+      "category": "energy-management",
+      "audience": "both",
+      "tagline": {
+        "en": "Wi-Fi smart plug with energy monitoring, schedules and overload protection",
+        "bg": "Wi-Fi смарт контакт с измерване на енергия, графици и защита от претоварване"
+      },
+      "description": {
+        "en": "The SONOFF S60 is a Wi-Fi smart plug that records daily, monthly and yearly energy use and supports timers, schedules and voice control. The European Type E/F version is rated 16A and 4000W.",
+        "bg": "SONOFF S60 е Wi-Fi смарт контакт, който записва дневното, месечното и годишното потребление на енергия и поддържа таймери, графици и гласово управление. Европейската версия Type E/F е за 16A и 4000W."
+      },
+      "tags": {
+        "en": [
+          "Smart plug",
+          "Energy monitoring",
+          "Wi-Fi",
+          "Schedules",
+          "Overload protection"
+        ],
+        "bg": [
+          "Смарт контакт",
+          "Мониторинг на енергия",
+          "Wi-Fi",
+          "Графици",
+          "Защита от претоварване"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The SONOFF S60 Wi-Fi Smart Plug lets users switch appliances remotely and review daily, monthly and yearly cumulative power consumption in the eWeLink app. It supports timers, countdown, cyclic timing and smart scenes, including use with the SONOFF SNZB-06P presence sensor.",
+          "It connects over 2.4 GHz Wi-Fi (IEEE 802.11 b/g/n) and supports eWeLink LAN control without a server connection. Voice control is available with Alexa and Google Assistant. SONOFF also says Wi-Fi devices can be connected to Matter through the Matter Bridge in eWeLink CUBE.",
+          "The Type E/F model S60TPF is rated 250V, 16A and 4000W. Protection features include overload, short-circuit, lightning and surge protection, plus child protection on the socket holes. The official store listed the plug as sold out when checked, so availability should be confirmed."
+        ],
+        "bg": [
+          "SONOFF S60 Wi-Fi Smart Plug позволява дистанционно включване на уреди и преглед на дневното, месечното и годишното потребление в приложението eWeLink. Поддържа таймери, обратно броене, циклично време и смарт сцени, включително със сензора за присъствие SONOFF SNZB-06P.",
+          "Свързва се чрез Wi-Fi 2,4 GHz (IEEE 802.11 b/g/n) и поддържа локално управление eWeLink LAN без връзка със сървър. Гласовото управление е възможно с Alexa и Google Assistant. SONOFF посочва също, че Wi-Fi устройствата могат да се свържат към Matter чрез Matter Bridge в eWeLink CUBE.",
+          "Моделът Type E/F S60TPF е за 250V, 16A и 4000W. Защитите включват претоварване, късо съединение, мълния и пренапрежение, както и защита за деца на отворите. При проверката официалният магазин показваше контакта като изчерпан, затова наличността трябва да се потвърди."
+        ]
+      },
+      "features": {
+        "en": [
+          "Daily, monthly and yearly energy consumption statistics",
+          "Timers, countdown and cyclic schedules",
+          "2.4 GHz Wi-Fi and eWeLink LAN control",
+          "Voice control with Alexa and Google Assistant",
+          "Overload protection at 16A on the Type E/F version",
+          "Matter support through the eWeLink CUBE Matter Bridge"
+        ],
+        "bg": [
+          "Статистика за потреблението на енергия по дни, месеци и години",
+          "Таймери, обратно броене и циклични графици",
+          "Wi-Fi 2,4 GHz и локално управление eWeLink LAN",
+          "Гласово управление с Alexa и Google Assistant",
+          "Защита от претоварване при 16A за версията Type E/F",
+          "Поддръжка на Matter чрез Matter Bridge в eWeLink CUBE"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Power consumption"
+        ],
+        "bg": [
+          "Потребление на електроенергия"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi",
+        "Matter (via eWeLink CUBE)"
+      ],
+      "power": {
+        "en": "Mains powered, 250V AC",
+        "bg": "Захранване от електрическата мрежа, 250V AC"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "sonoff-pow-elite",
+      "name": "SONOFF POW Elite Smart Power Meter Switch",
+      "url": "https://sonoff.tech/en-us/products/sonoff-pow-elite-smart-power-meter-switch",
+      "category": "energy-management",
+      "audience": "both",
+      "tagline": {
+        "en": "Wi-Fi power meter switch with an LCD for power, voltage and current",
+        "bg": "Wi-Fi превключвател с електромер и LCD дисплей за мощност, напрежение и ток"
+      },
+      "description": {
+        "en": "SONOFF POW Elite is a Wi-Fi smart power meter switch with an LCD showing power, voltage, current and cumulative energy. It stores six months of hourly history and supports overload protection, schedules and remote control.",
+        "bg": "SONOFF POW Elite е Wi-Fi смарт превключвател с електромер и LCD дисплей за мощност, напрежение, ток и натрупана енергия. Пази шестмесечна почасова история и поддържа защита от претоварване, графици и дистанционно управление."
+      },
+      "tags": {
+        "en": [
+          "Power meter",
+          "Energy monitoring",
+          "Wi-Fi",
+          "Overload protection",
+          "Smart switch"
+        ],
+        "bg": [
+          "Електромер",
+          "Мониторинг на енергия",
+          "Wi-Fi",
+          "Защита от претоварване",
+          "Смарт превключвател"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "SONOFF POW Elite is a smart power meter switch for monitoring and controlling a connected load. The LCD shows real-time power, voltage, current and cumulative energy consumption, and the device stores six months of hourly consumption history that can be exported from the app.",
+          "It uses 2.4 GHz Wi-Fi (IEEE 802.11 b/g/n). Users can switch the load remotely, set schedules and use customizable overload protection. SONOFF also lists voice assistant support.",
+          "Two versions are listed: POWR316D for up to 16A and POWR320D for up to 20A, both for 100–240V. The housing is PC V0 and the dimensions are 98 × 54 × 31 mm."
+        ],
+        "bg": [
+          "SONOFF POW Elite е смарт превключвател с електромер за наблюдение и управление на свързан товар. LCD дисплеят показва мощност, напрежение, ток и натрупано потребление в реално време, а устройството пази шестмесечна почасова история, която може да се експортира от приложението.",
+          "Използва Wi-Fi 2,4 GHz (IEEE 802.11 b/g/n). Товарът може да се включва дистанционно, да се задават графици и да се настрои защита от претоварване. SONOFF посочва и поддръжка на гласови асистенти.",
+          "Предлагат се две версии: POWR316D до 16A и POWR320D до 20A, и двете за 100–240V. Корпусът е от PC V0, а размерите са 98 × 54 × 31 mm."
+        ]
+      },
+      "features": {
+        "en": [
+          "LCD display of power, voltage, current and cumulative energy",
+          "Six months of hourly consumption history, exportable from the app",
+          "2.4 GHz Wi-Fi remote control and scheduling",
+          "Customizable overload protection",
+          "16A or 20A versions",
+          "Voice assistant support"
+        ],
+        "bg": [
+          "LCD дисплей за мощност, напрежение, ток и натрупана енергия",
+          "Шестмесечна почасова история на потреблението с експорт от приложението",
+          "Дистанционно управление и графици чрез Wi-Fi 2,4 GHz",
+          "Настройваема защита от претоварване",
+          "Версии за 16A или 20A",
+          "Поддръжка на гласови асистенти"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Power",
+          "Voltage",
+          "Current",
+          "Energy consumption"
+        ],
+        "bg": [
+          "Мощност",
+          "Напрежение",
+          "Ток",
+          "Потребление на енергия"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi"
+      ],
+      "power": {
+        "en": "Mains powered, 100–240V AC",
+        "bg": "Захранване от електрическата мрежа, 100–240V AC"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "sensibo-sky",
+      "name": "Sensibo Sky",
+      "url": "https://sensibo.com/products/sensibo-sky",
+      "category": "energy-management",
+      "audience": "both",
+      "tagline": {
+        "en": "Wi-Fi controller that turns a remote-controlled air conditioner into a smart device",
+        "bg": "Wi-Fi контролер, който превръща климатик с дистанционно управление в смарт устройство"
+      },
+      "description": {
+        "en": "Sensibo Sky is a Wi-Fi controller for air conditioners and heat pumps that use a remote control. It adds app control, schedules, geofencing and climate automation, and measures temperature and humidity.",
+        "bg": "Sensibo Sky е Wi-Fi контролер за климатици и термопомпи с дистанционно управление. Добавя управление от приложение, графици, геозони и климатична автоматизация и измерва температура и влажност."
+      },
+      "tags": {
+        "en": [
+          "Smart AC control",
+          "Wi-Fi",
+          "Heat pump",
+          "Energy saving",
+          "Schedules"
+        ],
+        "bg": [
+          "Смарт управление на климатик",
+          "Wi-Fi",
+          "Термопомпа",
+          "Пестене на енергия",
+          "Графици"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Sensibo Sky connects to air conditioners and heat pumps that already have a remote control, including mini-split, window, portable and central systems with a wireless remote. One unit is needed for each air conditioner or heat pump.",
+          "It uses 2.4 GHz Wi-Fi (802.11 b/g/n) and works with iOS, Android and HTML5 apps. Users can control modes, fan levels and swing from anywhere, set 7-day schedules and timers, and use Climate React and geofencing.",
+          "The device includes a temperature and humidity sensor and an infrared receiver. It integrates with Google Home, Amazon Alexa, Apple Siri, SmartThings, IFTTT and an open API. Power is supplied by a 5V micro USB adapter."
+        ],
+        "bg": [
+          "Sensibo Sky се свързва с климатици и термопомпи, които вече имат дистанционно управление, включително сплит, прозоречни, преносими и централни системи с безжично дистанционно. За всеки климатик или термопомпа е необходимо отделно устройство.",
+          "Използва Wi-Fi 2,4 GHz (802.11 b/g/n) и работи с приложения за iOS, Android и HTML5. Потребителят може да управлява режимите, степента на вентилатора и посоката на въздушния поток от разстояние, да задава седмични графици и таймери и да използва Climate React и геозони.",
+          "Устройството има сензор за температура и влажност и инфрачервен приемник. Интегрира се с Google Home, Amazon Alexa, Apple Siri, SmartThings, IFTTT и отворен API. Захранва се с адаптер micro USB 5V."
+        ]
+      },
+      "features": {
+        "en": [
+          "Adds smart control to remote-controlled air conditioners and heat pumps",
+          "2.4 GHz Wi-Fi with iOS, Android and HTML5 apps",
+          "7-day schedules, timers, Climate React and geofencing",
+          "Built-in temperature and humidity sensor",
+          "Google Home, Alexa, Siri, SmartThings and IFTTT integrations",
+          "Open API"
+        ],
+        "bg": [
+          "Добавя смарт управление към климатици и термопомпи с дистанционно управление",
+          "Wi-Fi 2,4 GHz и приложения за iOS, Android и HTML5",
+          "Седмични графици, таймери, Climate React и геозони",
+          "Вграден сензор за температура и влажност",
+          "Интеграции с Google Home, Alexa, Siri, SmartThings и IFTTT",
+          "Отворен API"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Temperature",
+          "Humidity"
+        ],
+        "bg": [
+          "Температура",
+          "Влажност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi"
+      ],
+      "power": {
+        "en": "5V micro USB adapter, 110–240V",
+        "bg": "Адаптер micro USB 5V, 110–240V"
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "slug": "sensibo-elements",
+      "name": "Sensibo Elements",
+      "url": "https://sensibo.com/products/sensibo-elements",
+      "category": "environmental-monitoring",
+      "audience": "both",
+      "tagline": {
+        "en": "Indoor air quality monitor for particles, gases, temperature and humidity",
+        "bg": "Монитор за качеството на въздуха в помещения за частици, газове, температура и влажност"
+      },
+      "description": {
+        "en": "Sensibo Elements is an indoor air quality monitor that tracks PM2.5, TVOC, ethanol, estimated CO₂, temperature and humidity. It connects to Wi-Fi and shows real-time readings in the Sensibo app.",
+        "bg": "Sensibo Elements е монитор за качеството на въздуха в помещения, който следи PM2.5, TVOC, етанол, изчислен CO₂, температура и влажност. Свързва се чрез Wi-Fi и показва показанията в реално време в приложението Sensibo."
+      },
+      "tags": {
+        "en": [
+          "Air quality",
+          "PM2.5",
+          "TVOC",
+          "Indoor environment",
+          "Wi-Fi"
+        ],
+        "bg": [
+          "Качество на въздуха",
+          "PM2.5",
+          "TVOC",
+          "Вътрешна среда",
+          "Wi-Fi"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Sensibo Elements continuously monitors indoor air quality. It measures PM2.5, TVOC and ethanol, estimates CO₂ equivalent from indoor air conditions and TVOC, and also measures temperature and humidity.",
+          "Setup is done by scanning the QR code and connecting the monitor to Wi-Fi. The app shows real-time readings and tips for improving air quality. Sensibo lists integrations with Google Home, Amazon Alexa, Apple Siri, SmartThings, IFTTT and an API.",
+          "The monitor is powered by a 5V micro USB adapter and can stand on a desktop stand. It is intended for homes and other indoor spaces where ventilation and pollutant levels need to be watched."
+        ],
+        "bg": [
+          "Sensibo Elements следи непрекъснато качеството на въздуха в помещения. Измерва PM2.5, TVOC и етанол, изчислява еквивалент на CO₂ според условията в помещението и нивата на TVOC и измерва също температура и влажност.",
+          "Настройката става чрез сканиране на QR кода и свързване на монитора към Wi-Fi. Приложението показва показанията в реално време и съвети за подобряване на качеството на въздуха. Sensibo посочва интеграции с Google Home, Amazon Alexa, Apple Siri, SmartThings, IFTTT и API.",
+          "Мониторът се захранва с адаптер micro USB 5V и може да се постави на настолна стойка. Предназначен е за домове и други закрити пространства, където трябва да се следят вентилацията и замърсителите."
+        ]
+      },
+      "features": {
+        "en": [
+          "PM2.5, TVOC and ethanol measurement",
+          "CO₂ equivalent estimated from indoor conditions and TVOC",
+          "Temperature and humidity monitoring",
+          "Wi-Fi connection and real-time readings in the app",
+          "Voice assistant and smart home integrations",
+          "Desktop stand and power adapter included"
+        ],
+        "bg": [
+          "Измерване на PM2.5, TVOC и етанол",
+          "Еквивалент на CO₂, изчислен според условията в помещението и TVOC",
+          "Следене на температура и влажност",
+          "Wi-Fi връзка и показания в реално време в приложението",
+          "Интеграции с гласови асистенти и системи за умен дом",
+          "Включени настолна стойка и захранващ адаптер"
+        ]
+      },
+      "measures": {
+        "en": [
+          "PM2.5",
+          "TVOC",
+          "Ethanol",
+          "CO₂ equivalent",
+          "Temperature",
+          "Humidity"
+        ],
+        "bg": [
+          "PM2.5",
+          "TVOC",
+          "Етанол",
+          "Еквивалент на CO₂",
+          "Температура",
+          "Влажност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi"
+      ],
+      "power": {
+        "en": "5V micro USB adapter, 110–240V",
+        "bg": "Адаптер micro USB 5V, 110–240V"
       }
     }
   ]

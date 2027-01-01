@@ -82,7 +82,7 @@ Field values:
 
 - `slug`: unique, lowercase, hyphens only. It becomes the URL: `/tool/<slug>` and `/bg/tool/<slug>`. The tool page, its metadata and the sitemap entry are generated automatically.
 - `url`: official website of the tool (absolute HTTP or HTTPS URL). Outbound links on the tool page open it in a new tab with UTM parameters, unless a non-empty `affiliateUrl` is set. JSON-LD (`sameAs`) and the displayed hostname always use this official URL.
-- `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`, `environmental-monitoring`, `smart-agriculture`). Add a new category there with `en` and `bg` names if needed.
+- `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`, `environmental-monitoring`, `smart-agriculture, `solar-energy-storage`, `ev-charging`). Add a new category there with `en` and `bg` names if needed.
 - `audience`: `b2b`, `consumer` or `both`.
 - `pricing`: `free`, `freemium`, `paid` or `enterprise`.
 - `aiPowered`: `true` or `false`.
