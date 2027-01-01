@@ -7,6 +7,10 @@
     "en": "/blog",
     "bg": "/bg/blog"
   },
+  "/blog/energy-monitoring-devices": {
+    "en": "/blog/energy-monitoring-devices",
+    "bg": "/bg/blog/energy-monitoring-devices"
+  },
   "/blog/modern-stem-classrooms": {
     "en": "/blog/modern-stem-classrooms",
     "bg": "/bg/blog/modern-stem-classrooms"
@@ -14,6 +18,10 @@
   "/blog/smart-irrigation-soil-moisture-sensors": {
     "en": "/blog/smart-irrigation-soil-moisture-sensors",
     "bg": "/bg/blog/smart-irrigation-soil-moisture-sensors"
+  },
+  "/bg/blog/energy-monitoring-devices": {
+    "en": "/blog/energy-monitoring-devices",
+    "bg": "/bg/blog/energy-monitoring-devices"
   },
   "/bg/blog/modern-stem-classrooms": {
     "en": "/blog/modern-stem-classrooms",

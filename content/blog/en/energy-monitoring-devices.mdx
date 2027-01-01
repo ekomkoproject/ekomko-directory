@@ -1,0 +1,147 @@
+---
+title: "Energy monitoring devices: how to choose the right one for your home or business"
+description: "Compare smart plugs, clamp monitors, DIN-rail meters and other energy monitoring devices, and see which setup suits a flat, a house with solar panels, a shop or a workshop."
+date: 2027-01-01
+sequence: 3
+author: "ekomko team"
+tags:
+  - energy monitoring
+  - smart plugs
+  - solar energy
+  - energy efficiency
+category: "Energy"
+coverImage: "/blog/energy-monitoring-devices/cover.webp"
+coverImageAlt: "Hand holding a phone showing energy consumption charts next to an electrical panel with a DIN-rail meter and a smart plug"
+translationSlug: "energy-monitoring-devices"
+relatedTools:
+  - shelly-pro-3em
+  - sonoff-pow-elite
+  - aqara-smart-plug-eu
+  - sonoff-s60
+  - tapo-p110m
+  - ecoflow-delta-3-plus
+---
+
+A monthly electricity bill tells you how much energy you used, but not which appliances used it or when. Energy monitoring devices fill that gap: some measure a single appliance through a socket, while others measure an entire building from the electrical panel.
+
+## Why monitor electricity use
+
+- **Finding large consumers.** Detailed measurements show which appliances or circuits use the most energy. Compare energy over a whole day or week, because a modest load running for many hours can use more than a powerful appliance used briefly.
+- **Detecting standby load.** Televisions, computers, routers and chargers may keep drawing power when they appear to be off. Looking at consumption at night or measuring individual devices helps you decide which ones to switch off completely.
+- **Verifying solar self-consumption.** If you have photovoltaic (PV) panels, monitoring shows how much of the electricity you generate is used on site and how much is exported to the grid. This helps you move flexible loads, such as a water heater or an electric vehicle charger, to hours of solar production.
+
+## Types of energy monitoring devices
+
+### Smart plugs with metering
+
+A smart plug goes between the wall socket and a single appliance. It is easy to install and move, and it can also switch the appliance on and off on a schedule. Its limitation is that it measures only one device or one group of devices connected through a power strip. It cannot measure hard-wired equipment such as a boiler.
+
+Examples are the [Aqara Smart Plug (EU)](/tool/aqara-smart-plug-eu), which uses Zigbee and needs an Aqara hub, and the Wi-Fi [SONOFF S60](/tool/sonoff-s60) and [Tapo P110M](/tool/tapo-p110m).
+
+### Wired power meter switches
+
+Devices such as the [SONOFF POW Elite](/tool/sonoff-pow-elite) are wired into the supply of an appliance or circuit and both measure and switch it. They can monitor equipment that does not use a standard plug, but they require electrical installation work.
+
+### Whole-home CT-clamp monitors
+
+A current transformer (CT) clamp closes around an existing conductor and measures the current without cutting the wire. Placed on the main supply, these monitors show the total consumption of the building in real time. Some models support several clamps for additional circuits. Installation is usually quicker than inserting a meter into the circuit, but the clamps still go inside the distribution panel. A basic monitor also shows only the total, not which appliance caused it.
+
+### DIN-rail meters
+
+DIN-rail meters are mounted on the standard rail inside the distribution panel. Single-phase models suit properties with a single-phase supply. Three-phase models measure each phase separately. Some use CT clamps, while others connect directly into the circuit, which requires interrupting it during installation.
+
+<ToolCard slug="shelly-pro-3em" />
+
+### Sub-metering per circuit
+
+Sub-metering means installing additional meters on individual circuits or groups of circuits: heating, lighting, kitchen equipment, a workshop or a separate tenant. It shows clearly where energy goes, but requires extra devices, space in the panel and time for configuration.
+
+### Solar and battery systems with built-in monitoring
+
+Many solar inverters and battery systems include an app that shows production, battery charge and charging or discharging power. This saves buying separate equipment. However, the app may cover only one manufacturer's devices and may need an additional meter at the grid connection to show imports and exports. Portable power stations such as the [EcoFlow DELTA 3 Plus](/tool/ecoflow-delta-3-plus) and the [BLUETTI Elite 100 V2](/tool/bluetti-elite-100-v2) can be monitored through their apps over Wi-Fi or Bluetooth, but they measure only the energy passing through the station itself.
+
+### Industrial power analyzers
+
+Industrial power analyzers are used in factories and larger commercial buildings. Besides energy, they can measure power quality indicators such as harmonics, voltage dips and imbalance between phases. They are often used for temporary audits and are usually more than a home or small business needs.
+
+| Device | Main advantage | Main limitation | Typical use |
+| --- | --- | --- | --- |
+| Smart plug | No wiring, portable | One appliance at a time | Testing appliances, controlling standby loads |
+| CT-clamp monitor | Measures the whole supply without cutting wires | Installed in the panel; total only unless more clamps are added | Whole-home overview |
+| DIN-rail meter | Neat, permanent installation; single- or three-phase | Requires work in the panel and free space on the rail | Homes, offices and shops |
+| Circuit sub-meters | Shows which area uses energy | More devices and configuration | Businesses, tenants, workshops |
+| Solar or battery app | Integrated with the system | May be limited to one manufacturer | PV and storage |
+| Industrial power analyzer | Detailed power quality analysis | Complex and costly | Industry, energy audits |
+
+## How to choose
+
+### Single-phase or three-phase supply
+
+Check your meter or ask an electrician whether your property has a single-phase or a three-phase supply. Bulgarian homes may have either type. For a three-phase supply, choose a meter that measures all three phases and supports the required voltage and current.
+
+### Accuracy
+
+Meters specify an accuracy class or a percentage error. For tracking your own habits, a typical household monitor is usually sufficient. If the readings will be used to divide costs between tenants or businesses, check whether the meter meets the legal metrology requirements for billing in your country. A monitoring device does not replace the utility's billing meter.
+
+### Bidirectional measurement for solar panels
+
+If you have PV or plan to install it, choose a meter that records imported and exported energy separately. A meter that shows only a combined value makes self-consumption hard to calculate. The [Shelly Pro 3EM](/tool/shelly-pro-3em), for example, supports four-quadrant measurement and is described as ready for photovoltaics.
+
+### Connectivity and integration
+
+- **Wi-Fi** connects directly to your router without an extra hub, but depends on good coverage near the panel.
+- **Zigbee** needs a hub and forms a mesh with other devices.
+- **Matter** is intended to let devices from different brands work together. Check that energy data is passed through, not only on/off control.
+- **Modbus**, often over RS-485 wiring, is common in industrial meters and building management systems. It usually needs a controller or gateway to read the data.
+
+### Local control, cloud and data export
+
+Cloud apps are convenient for remote access, but they depend on the internet and on the manufacturer continuing the service. Local interfaces, MQTT or a local API keep working on your own network. If you use Home Assistant, confirm that your exact model and the firmware you will run are supported. The [Home Assistant energy dashboard](https://www.home-assistant.io/docs/energy/) can combine grid consumption, solar production, batteries and individual devices from different brands.
+
+Also check how long data is stored and whether you can export it, for example as CSV, or retrieve it through an API.
+
+### EU compliance
+
+Buy devices intended for the European market. According to the EU's [Your Europe portal](https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/), with the CE marking the manufacturer indicates that a product meets the requirements of the applicable EU product rules. Look for the CE marking and the EU declaration of conformity, and check that the device is rated for your voltage and the maximum current of the circuit.
+
+## Installation safety
+
+<Callout type="warning" title="Leave panel work to a professional">
+Any device installed inside the distribution panel, including CT clamps and DIN-rail meters, must be installed by a qualified electrician. Do not open the panel or remove its covers yourself. The electrician is responsible for disconnecting and verifying the supply before starting work.
+</Callout>
+
+Smart plugs are designed for ordinary users: plug them into a suitable socket and do not exceed their rated load. If you are unsure about any wiring, ask an electrician.
+
+## Typical setups
+
+- **Flat.** Start with one or two smart plugs to measure the refrigerator, entertainment equipment or another suspected consumer. If you want an overview, add a DIN-rail meter or CT monitor matching the flat's supply. If heating is a major consumer, smart thermostats such as [tado°](/tool/tado) can help control it, although they do not measure electricity themselves.
+- **House with PV.** Install a bidirectional meter at the grid connection, with one measurement per phase. Combine its data with the inverter's production data, and add smart plugs or sub-meters for large flexible loads such as a water heater, heat pump or EV charger.
+- **Small office or shop.** Use a DIN-rail meter for the whole premises and sub-meters for refrigeration, heating and cooling, lighting or kitchen equipment. Smart plugs help check individual office devices and switch them off after hours.
+- **Farm or workshop.** A three-phase meter at the main panel shows overall demand and the balance between phases. Add sub-meters for pumps, compressors, motors or separate buildings. Where internet coverage is poor, choose devices with local storage or wired Modbus. For unusual tripping or suspected power quality problems, hire a specialist with an industrial power analyzer.
+
+## Frequently asked questions
+
+### Can I use several different monitoring devices together?
+
+Yes. A common approach is one meter for the whole building and a few smart plugs for individual appliances. A platform such as Home Assistant can bring compatible devices into one dashboard.
+
+### Does a smart plug use electricity itself?
+
+Electronic monitoring devices consume some electricity themselves. Check the manufacturer's documentation if you plan to install many of them.
+
+### Do I need an electrician for a CT-clamp monitor?
+
+Yes, if the clamps or the monitor are installed in the distribution panel. Even though the clamp does not require cutting the wire, working inside the panel exposes you to live parts.
+
+### Will my own meter match my electricity bill exactly?
+
+Not necessarily. Small differences can result from measurement accuracy, different reading periods and, where relevant, differences between imported and exported energy. The utility meter remains the basis for billing.
+
+### What is the difference between power and energy?
+
+Power, measured in watts (W) or kilowatts (kW), shows how much electricity a device is using at a given moment. Energy, measured in kilowatt-hours (kWh), is the power accumulated over time and is what you normally pay for.
+
+## Sources
+
+- Home Assistant, [Home energy management](https://www.home-assistant.io/docs/energy/)
+- European Union, Your Europe, [CE marking](https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/)

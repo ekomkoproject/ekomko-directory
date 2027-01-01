@@ -153,6 +153,7 @@ Frontmatter template:
 title: "Post title"
 description: "Short summary shown on the blog cards, in search results and in social previews."
 date: 2027-01-01            # publication date, YYYY-MM-DD
+sequence: 3                 # optional; for posts on the same date, higher values appear first (default 0)
 updated: 2027-02-15         # optional, date of the last revision
 author: "ekomko team"       # optional, defaults to "ekomko team"
 tags:

@@ -19,6 +19,8 @@ export interface BlogPostMeta {
   date: string;
   /** ISO date YYYY-MM-DD, only when the post was revised after publication. */
   updated?: string;
+  /** Optional tie-breaker for posts with the same date: higher values come first. */
+  sequence: number;
   author: string;
   tags: string[];
   category: string;
@@ -155,6 +157,7 @@ function readPost(locale: Locale, file: string): BlogPost {
     description,
     date: toIsoDate(data.date, `${label}: "date"`),
     updated: data.updated === undefined || data.updated === null ? undefined : toIsoDate(data.updated, `${label}: "updated"`),
+    sequence: typeof data.sequence === "number" && Number.isFinite(data.sequence) ? data.sequence : 0,
     author: optionalString(data.author) ?? DEFAULT_AUTHOR,
     tags: stringList(data.tags, `${label}: "tags"`),
     category: optionalString(data.category) ?? "",
@@ -182,7 +185,7 @@ export function getBlogPosts(locale: Locale): BlogPost[] {
         .readdirSync(dir)
         .filter((file) => file.endsWith(".mdx"))
         .map((file) => readPost(locale, file))
-        .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title))
+        .sort((a, b) => b.date.localeCompare(a.date) || b.sequence - a.sequence || a.title.localeCompare(b.title))
     : [];
   cache.set(locale, posts);
   return posts;
