@@ -6,6 +6,7 @@ import { hardwarePath, travelPath } from "@/lib/seo";
 import Directory from "./Directory";
 import Footer from "./Footer";
 import Header from "./Header";
+import LatestPosts from "./blog/LatestPosts";
 
 export default function HomePage({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
@@ -107,6 +108,8 @@ export default function HomePage({ locale }: { locale: Locale }) {
             </div>
           </section>
         )}
+
+        <LatestPosts locale={locale} />
 
         <section id="categories" className="scroll-mt-20 border-t border-line bg-mist">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">

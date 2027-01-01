@@ -4,6 +4,8 @@ import { getDictionary } from "./i18n";
 import { getInfoPageContent } from "./infoPages";
 import { getCategoryById, getToolBySlug } from "./tools";
 
+export { blogPath, blogPostPath, blogRssPath } from "./blog-paths";
+
 export const SITE_URL = "https://ekomko.com";
 
 export function homePath(locale: Locale): string {

@@ -8,6 +8,7 @@ Bilingual (English / Bulgarian) directory of digital tools, SaaS and AI applicat
 - Tool pages (Bulgarian): `/bg/tool/<slug>` (e.g. `/bg/tool/watershed`)
 - Smart Sensors & IoT section (hardware): `/hardware` (English) and `/bg/hardware` (Bulgarian), linked from the “Smart Sensors & IoT” / “Смарт сензори и IoT” item in the header and from a teaser block on the home page.
 - Eco Stays & Green Travel section (services): `/travel` (English) and `/bg/travel` (Bulgarian), linked from the “Green Travel” / “Зелен туризъм” item in the header and from a teaser block on the home page.
+- Blog: `/blog` and `/blog/<slug>` (English) and `/bg/blog` and `/bg/blog/<slug>` (Bulgarian), MDX posts in `content/blog/en` and `content/blog/bg`, RSS feeds at `/blog/rss.xml` and `/bg/blog/rss.xml`, linked from the “Blog” / “Блог” item in the header and from a latest-posts strip on the home page.
 - Submit pages: `/submit` (English) and `/bg/submit` (Bulgarian), linked from the “+ Submit Tool” / “+ Добави инструмент” button in the top-right header.
 - Informational and legal pages: `/about`, `/privacy`, `/terms` (English) and `/bg/about`, `/bg/privacy`, `/bg/terms` (Bulgarian), linked from the footer.
 - Language switcher (EN / BG) in the top-right header; on a tool page it switches to the same tool in the other language, and on a submit page or an informational page it switches to the same page in the other language.
@@ -131,6 +132,56 @@ The submit pages present two plans — **Standard Listing** (Free: standard revi
 
 The form (`components/SubmitForm.tsx`) sends the submission to the [Web3Forms](https://web3forms.com) API (`POST https://api.web3forms.com/submit`, JSON) with the fields `access_key`, `subject`, `from_name`, `botcheck` (honeypot), `software_name`, `website_url`, `short_description`, `category`, `audience`, `pricing_model`, `plan`, `contact_email` and `locale`. After a successful submission it shows a localized confirmation; for the Featured plan it states that a payment link will be sent to the provided email within 24 hours. Approved Featured tools are added to `data/tools.json` with `"isFeatured": true`.
 
+## How to add a blog post
+
+The blog is bilingual and uses MDX files stored in the repository:
+
+- English posts: `content/blog/en/<slug>.mdx`, published at `/blog/<slug>` (index: `/blog`)
+- Bulgarian posts: `content/blog/bg/<slug>.mdx`, published at `/bg/blog/<slug>` (index: `/bg/blog`)
+
+The file name (without `.mdx`) is the slug. Use lowercase Latin letters, digits and hyphens. The English and Bulgarian versions may use different slugs; `translationSlug` links them.
+
+1. Create the English file in `content/blog/en/` and the Bulgarian file in `content/blog/bg/`.
+2. Add the frontmatter below, then write the article in Markdown/MDX. Start sections with `##` (these become the table of contents); use `###` for subsections.
+3. Run `npm run build` to check the post. The build fails with a clear message if a required field is missing or if `relatedTools` or a `<ToolCard slug="…" />` refers to a slug that does not exist in `data/tools.json`.
+4. Commit and push to `main`. Vercel deploys automatically. `lib/blog-alternates.json` (used by the header language switcher) is regenerated automatically before `npm run dev` and `npm run build`; commit it if it changes.
+
+Frontmatter template:
+
+```yaml
+---
+title: "Post title"
+description: "Short summary shown on the blog cards, in search results and in social previews."
+date: 2027-01-01            # publication date, YYYY-MM-DD
+updated: 2027-02-15         # optional, date of the last revision
+author: "ekomko team"       # optional, defaults to "ekomko team"
+tags:
+  - smart irrigation
+  - soil moisture
+category: "Smart agriculture"   # used by the category filter on the blog index
+coverImage: "/blog/example-cover.jpg"   # optional, path under public/
+translationSlug: "slug-of-the-same-post-in-the-other-language"
+relatedTools:               # slugs from data/tools.json, shown as cards under the article
+  - sensecap-s2104
+  - aranet-soil-moisture-sensor
+---
+```
+
+`readingTime` is computed automatically from the text (about 200 words per minute) and is not written in the frontmatter.
+
+MDX components available in posts:
+
+| Component | Usage |
+| --- | --- |
+| Callout / Note | `<Callout type="note">Text</Callout>`, `type` can be `note`, `tip` or `warning`; optional `title="…"`. `<Note>` is an alias. |
+| Table | Standard Markdown tables (GitHub Flavored Markdown) are rendered as styled, scrollable comparison tables. |
+| Figure | `<Figure src="/blog/image.jpg" alt="Description" caption="Optional caption" />` for an image with a caption. Put image files in `public/blog/`. |
+| ToolCard | `<ToolCard slug="sensecap-s2104" />` embeds an existing directory entry as a card linking to its page in the same language. |
+
+Links to directory entries should use the language of the post: `/tool/<slug>` in English posts and `/bg/tool/<slug>` in Bulgarian posts. External links open in a new tab. Do not add affiliate links in posts; outbound affiliate links come only from the `affiliateUrl` field of directory entries.
+
+Each post automatically gets metadata and OpenGraph tags, hreflang alternates to its translation, Article JSON-LD, sitemap entries, a place in the RSS feeds (`/blog/rss.xml`, `/bg/blog/rss.xml`) and, if it is among the newest three, a card in the latest-posts strip on the home page.
+
 ## Project structure
 
 ```
@@ -138,17 +189,20 @@ app/(en)/                  English root layout and home page (/)
 app/(en)/tool/[slug]/      English tool pages (/tool/<slug>)
 app/(en)/hardware/         English Smart Sensors & IoT section (/hardware)
 app/(en)/travel/           English Eco Stays & Green Travel section (/travel)
+app/(en)/blog/             English blog index, posts (/blog/<slug>) and RSS feed (/blog/rss.xml)
 app/(en)/submit/           English submit page (/submit)
 app/(en)/about|privacy|terms/  English About, Privacy Policy and Terms pages
 app/bg/                    Bulgarian root layout and home page (/bg)
 app/bg/tool/[slug]/        Bulgarian tool pages (/bg/tool/<slug>)
 app/bg/hardware/           Bulgarian Smart Sensors & IoT section (/bg/hardware)
 app/bg/travel/             Bulgarian Eco Stays & Green Travel section (/bg/travel)
+app/bg/blog/               Bulgarian blog index, posts (/bg/blog/<slug>) and RSS feed (/bg/blog/rss.xml)
 app/bg/submit/             Bulgarian submit page (/bg/submit)
 app/bg/about|privacy|terms/    Bulgarian About, Privacy Policy and Terms pages
 app/sitemap.ts             Dynamic sitemap.xml (home + hardware section + travel section + submit + info/legal + all tool pages, EN and BG, hreflang alternates)
 app/robots.ts              robots.txt pointing to the sitemap
 components/                Header, LanguageSwitcher, HomePage, Directory (search + filters), ToolCard, ToolDetail, SubmitForm, InfoPage, Footer
+content/blog/en|bg/        Blog posts as MDX files with frontmatter
 data/tools.json            Tool database (categories + tools, bilingual texts)
 lib/                       Types, data access, outbound links, validation, UI translations (i18n), SEO helpers (URLs, page metadata), bilingual info/legal page content
 ```

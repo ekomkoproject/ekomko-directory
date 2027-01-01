@@ -1,0 +1,18 @@
+{
+  "/blog": {
+    "en": "/blog",
+    "bg": "/bg/blog"
+  },
+  "/bg/blog": {
+    "en": "/blog",
+    "bg": "/bg/blog"
+  },
+  "/blog/smart-irrigation-soil-moisture-sensors": {
+    "en": "/blog/smart-irrigation-soil-moisture-sensors",
+    "bg": "/bg/blog/smart-irrigation-soil-moisture-sensors"
+  },
+  "/bg/blog/smart-irrigation-soil-moisture-sensors": {
+    "en": "/blog/smart-irrigation-soil-moisture-sensors",
+    "bg": "/bg/blog/smart-irrigation-soil-moisture-sensors"
+  }
+}

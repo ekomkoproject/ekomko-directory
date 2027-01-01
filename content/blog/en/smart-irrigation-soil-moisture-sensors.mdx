@@ -1,0 +1,146 @@
+---
+title: "Smart irrigation and wireless soil moisture sensors"
+description: "How soil moisture sensors work, which wireless technology to choose, where to place the probes and how to turn readings into a sensible irrigation schedule."
+date: 2027-01-01
+author: "ekomko team"
+tags:
+  - smart irrigation
+  - soil moisture
+  - LoRaWAN
+  - smart agriculture
+category: "Smart agriculture"
+translationSlug: "smart-irrigation-soil-moisture-sensors"
+relatedTools:
+  - sensecap-s2104
+  - aranet-soil-moisture-sensor
+  - sensecap-s2120
+---
+
+Watering on a fixed timer is convenient, but it ignores what the soil actually holds. After rain the sprinklers still run; during a heatwave the same schedule may leave roots short of water. Soil moisture sensors close this gap: they measure the water available in the root zone and let a controller, or the person managing the system, irrigate when the plants need it.
+
+This guide explains how the main sensor types work, which wireless options to choose, where to place the probes and how to turn readings into an irrigation schedule.
+
+## How soil moisture sensors work
+
+Most sensors do not measure water directly. They measure a soil property that changes with water content, or the force with which the soil holds on to that water.
+
+### Resistive sensors
+
+A resistive sensor passes a small current between two electrodes and measures how easily it flows. Wet soil conducts better than dry soil, so resistance drops as moisture rises. These sensors are cheap and common in hobby kits, but the electrodes touch the soil directly and corrode over time. Salts and fertilisers also change conductivity independently of moisture. They are a weak basis for automatic irrigation.
+
+### Capacitive sensors
+
+A capacitive sensor treats the soil as part of a capacitor. Water has a much higher dielectric permittivity than dry minerals or air, so the measured capacitance changes with volumetric water content. The electrodes are sealed behind a coating, so capacitive probes do not corrode like resistive ones. They are affordable, respond quickly and are used in many wireless agricultural sensors. Accuracy depends on good soil contact, so calibration for the local soil helps.
+
+### TDR and FDR sensors
+
+Time domain reflectometry (TDR) sends an electromagnetic pulse along metal rods and measures how long it takes to return; the wetter the soil, the slower the pulse. Frequency domain reflectometry (FDR) uses a related principle but looks at how the soil changes the frequency response of an oscillator. The [Alabama Cooperative Extension System](https://www.aces.edu/blog/topics/crop-production/installation-of-soil-sensors-for-irrigation-scheduling/) notes that TDR sensors are well known for accurate volumetric water content data, although installing them may be more complex than installing matric potential or capacitance sensors.
+
+### Tensiometers and matric potential sensors
+
+Tensiometers and granular matrix sensors measure soil water tension, or matric potential: how strongly the soil holds water. Plants care about how hard they must work to extract water, and sandy and clay soils with the same water content can feel very different to a root. Tensiometers need maintenance and have a limited range, while granular matrix sensors respond more slowly to rapid changes.
+
+| Sensor type | What it measures | Strengths | Limitations |
+| --- | --- | --- | --- |
+| Resistive | Electrical resistance | Very cheap, simple | Electrodes corrode; sensitive to salts and fertilisers |
+| Capacitive | Dielectric permittivity | Affordable, fast, sealed electrodes | Needs good soil contact; benefits from calibration |
+| TDR / FDR | Travel time or frequency response of a signal | Accurate volumetric water content | Higher cost; TDR installation can be more demanding |
+| Tensiometer / matric potential | Soil water tension | Shows how hard it is for roots to take up water | Maintenance; limited range or slower response |
+
+## Wireless options: LoRaWAN, Zigbee, Wi-Fi and BLE
+
+The radio technology decides range, power consumption and infrastructure.
+
+- **LoRaWAN** sends small amounts of data over long distances with very low power. It suits fields and large gardens, but needs a gateway. The [SenseCAP S2104](/tool/sensecap-s2104) is a battery-powered LoRaWAN soil moisture and temperature sensor.
+- **Zigbee** is a low-power mesh technology in which mains-powered devices can relay messages. It needs a hub and works best over shorter distances, such as a greenhouse.
+- **Wi-Fi** connects directly to an existing router and is easy to set up, but uses more energy, so battery sensors need larger batteries or more frequent charging. Range is limited to the Wi-Fi network.
+- **Bluetooth Low Energy (BLE)** suits handheld readings or sensors close to a phone or gateway. Its short range means continuous remote monitoring usually needs a gateway.
+
+For a small garden, Wi-Fi or a hub-based system may be enough. For larger plots or sites without mains power, LoRaWAN or another long-range radio is usually more practical. The [Aranet Soil Moisture Sensor](/tool/aranet-soil-moisture-sensor), for example, uses Aranet's own sub-GHz radio to reach an Aranet PRO base station.
+
+<ToolCard slug="sensecap-s2104" />
+
+## Sensor placement and depth
+
+Placement affects the usefulness of the data more than small differences between models. The Alabama Cooperative Extension System recommends installing sensors at the depth where most of the roots are, and at sites that represent the irrigated area. Early in the season, sensors should monitor about one-third of the root zone depth; at peak water use, at least two-thirds. 
+- **Choose a representative spot.** Avoid waterways, low spots where water collects and field edges.
+- **Cover variability.** If soil type or terrain changes significantly, use one sensor per zone with similar water-holding characteristics.
+- **Stay near the roots and the water.** In drip irrigation, place the probe within the wetted area of an emitter, not between dry rows.
+- **Ensure good soil contact.** Air gaps around the probe lead to misleading readings. The extension guide describes probes surrounded by air gaps that barely reacted to changes in soil water and falsely suggested the plants were well watered.
+
+## Thresholds and irrigation scheduling
+
+Two reference points guide irrigation decisions:
+
+- **Field capacity** is the water the soil holds after excess water has drained away.
+- **The refill point** is the level at which irrigation should start, before plants begin to suffer from water stress.
+
+The aim is to let the soil dry towards the refill point and then irrigate back to field capacity, without going much beyond it. Water above field capacity drains below the root zone and is lost to the plants.
+
+Because soils differ, set thresholds by observing your own soil. After thorough irrigation or heavy rain, let the soil drain for a day or two and note the reading: this is close to field capacity. Then follow the readings as the soil dries and compare them with the crop. Afternoon wilting, slower growth or dull leaves indicate that the refill point has been passed. After a few cycles you can set the trigger slightly before stress appears.
+
+The data also shows how quickly the soil dries, which helps decide how much water to apply and how often.
+
+## Integration with controllers
+
+Wireless sensors can be used in two ways:
+
+1. **Monitoring and manual decisions.** Readings appear in an app or dashboard, and you decide when to irrigate.
+2. **Automatic control.** The sensor platform is linked to an irrigation controller, which skips or starts cycles based on moisture, for example by allowing a scheduled cycle only when the soil is below the trigger level.
+
+Before buying, check that the sensor, gateway and controller can exchange data.
+
+Weather data adds context. A station such as the [SenseCAP S2120](/tool/sensecap-s2120) records rainfall, temperature, humidity and wind, which helps explain changes in soil moisture.
+
+<Callout type="tip" title="Keep checking the plants">
+Sensors support decisions, but they do not replace looking at the crop. If the readings suggest no irrigation is needed while the plants show stress, check the installation: the probe may have poor soil contact or sit in an unrepresentative spot.
+</Callout>
+
+## Water savings
+
+The main saving comes from avoiding unnecessary watering. The US Environmental Protection Agency's [WaterSense programme](https://www.epa.gov/watersense/watersense-labeled-controllers) estimates that as much as 50 percent of the water used for landscape irrigation in the United States is wasted through overwatering caused by inefficient methods and systems. Soil moisture-based controllers, it explains, monitor moisture in the soil to prevent irrigation when water is not needed.
+
+Actual savings depend on climate, soil, crop and how carefully thresholds are set, and a poorly installed sensor can lead to over- or under-irrigation.
+
+## Practical setup checklist
+
+1. Define zones with similar soil, plants and sun exposure.
+2. Choose the sensor type: capacitive or TDR/FDR for volumetric water content, matric potential sensors for readings tied to plant water stress.
+3. Choose the wireless technology based on distance, power and existing infrastructure.
+4. Test the radio link from the planned sensor positions to the gateway.
+5. Install probes in the root zone, in representative spots, with firm soil contact and no air gaps.
+6. Record readings after thorough watering to estimate field capacity, and observe the plants as the soil dries to find the refill point.
+7. Set alerts or controller rules based on these thresholds.
+8. Compare sensor data with rainfall and weather information.
+9. Inspect the installation regularly and review thresholds as roots grow deeper.
+
+## Frequently asked questions
+
+### Which soil moisture sensor is best for a home garden?
+
+For most gardens a capacitive sensor balances price, durability and ease of use. Correct placement matters most.
+
+### How deep should I install a soil moisture sensor?
+
+At the depth where most of the roots are. For deeper-rooted plants, use sensors at two or more depths.
+
+### How many sensors do I need?
+
+At least one per irrigation zone with similar soil and plants. Areas with different soils, slopes or crops should have their own sensor.
+
+### Can a soil moisture sensor control irrigation automatically?
+
+Yes, if the sensor platform or controller supports it. A common approach is to run the schedule only when soil moisture is below the trigger level.
+
+### Is LoRaWAN better than Wi-Fi for soil sensors?
+
+Not always. LoRaWAN offers long range and low power consumption but needs a gateway. Wi-Fi is simpler where coverage and power are available.
+
+### Do I still need to check the soil and plants myself?
+
+Yes. Occasional manual checks confirm that the readings match reality.
+
+## Sources
+
+- US EPA WaterSense, [WaterSense Labeled Controllers](https://www.epa.gov/watersense/watersense-labeled-controllers)
+- Alabama Cooperative Extension System, [Installation of Soil Sensors for Irrigation Scheduling (ANR-2775)](https://www.aces.edu/blog/topics/crop-production/installation-of-soil-sensors-for-irrigation-scheduling/)

@@ -1,13 +1,16 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/types";
 import { getDictionary, localePath } from "@/lib/i18n";
-import { hardwarePath, submitPath, travelPath } from "@/lib/seo";
+import { blogPath, hardwarePath, submitPath, travelPath } from "@/lib/seo";
+import blogAlternates from "@/lib/blog-alternates.json";
+import { getBlogDictionary } from "@/lib/blog-i18n";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 
 export default function Header({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
   const home = localePath(locale);
+  const b = getBlogDictionary(locale);
   const link = "whitespace-nowrap text-sm font-medium text-gray-600 transition-colors hover:text-forest-900";
 
   return (
@@ -28,6 +31,9 @@ export default function Header({ locale }: { locale: Locale }) {
             <Link href={travelPath(locale)} className={link} aria-label={t.travelTitle}>
               {t.travelNavLabel}
             </Link>
+            <Link href={blogPath(locale)} className={link}>
+              {b.navBlog}
+            </Link>
             <a href={`${home}#about`} className={link}>
               {t.navAbout}
             </a>
@@ -38,7 +44,7 @@ export default function Header({ locale }: { locale: Locale }) {
           >
             {t.navSubmit}
           </Link>
-          <LanguageSwitcher locale={locale} />
+          <LanguageSwitcher locale={locale} blogAlternates={blogAlternates} />
         </div>
       </div>
     </header>

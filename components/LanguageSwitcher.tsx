@@ -35,10 +35,18 @@ export function localizedPaths(pathname: string | null): Record<Locale, string> 
   return { en: "/", bg: "/bg" };
 }
 
-export default function LanguageSwitcher({ locale }: { locale: Locale }) {
+export default function LanguageSwitcher({
+  locale,
+  blogAlternates,
+}: {
+  locale: Locale;
+  /** Blog path pairs (/blog/<en-slug> <-> /bg/blog/<bg-slug>), computed on the server. */
+  blogAlternates?: Record<string, Record<Locale, string>>;
+}) {
   const t = getDictionary(locale);
   const pathname = usePathname();
-  const paths = localizedPaths(pathname);
+  const normalized = (pathname ?? "/").replace(/\/+$/, "") || "/";
+  const paths = blogAlternates?.[normalized] ?? localizedPaths(pathname);
   const base = "rounded-md px-2.5 py-1 text-sm font-semibold transition-colors";
   const active = "bg-forest-900 text-white";
   const inactive = "text-forest-900 hover:bg-forest-50";
