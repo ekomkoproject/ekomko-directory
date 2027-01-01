@@ -1,0 +1,152 @@
+---
+title: "Modern STEM classrooms: sensors, IoT and hands-on environmental science"
+description: "How to organise a STEM classroom, which sensors and equipment to choose, and practical projects that teach science, programming and environmental awareness through real data."
+date: 2027-01-01
+author: "ekomko team"
+tags:
+  - STEM education
+  - sensors
+  - IoT
+  - environmental science
+category: "STEM education"
+coverImage: "/blog/modern-stem-classrooms/cover.webp"
+coverImageAlt: "Students working on sensor circuits and a small plant experiment in a STEM classroom with a weather instrument and a 3D printer"
+translationSlug: "modern-stem-classrooms"
+relatedTools:
+  - aranet4-home
+  - dfrobot-gravity-analog-ph-sensor-v2
+  - sensecap-s2120
+  - sensecap-s2104
+  - switchbot-indoor-outdoor-thermo-hygrometer
+---
+
+A modern STEM classroom brings science, technology, engineering and mathematics together through practical work. Students ask a question, build or connect a measuring device, collect data and explain what the results mean. Environmental projects are a good way to start, because every school has air, water, weather and plants that can be measured.
+
+## The Bulgarian context
+
+In Bulgaria, the Ministry of Education and Science (MON) has supported school STEM environments through more than one funding route. The national programme „Изграждане на училищна STEM среда“ (Building a school STEM environment) was among the national programmes for 2020; its documents are now on the ministry's [archive page for the programme](https://www.mon.bg/dokumentatsiya/programi-i-proekti/arhiv-natsionalni-programi/natsionalni-programi-2020/21-np-izgrazhdane-na-uchilishtna-stem-sreda/).
+
+Later, the investment project „STEM центрове и иновации в образованието“ (STEM centres and innovation in education) was carried out under the National Recovery and Resilience Plan. The ministry's [Recovery and Resilience Plan page](https://www.mon.bg/mon/natsionalen-plan-za-vazstanovyavane-i-ustoychivost/) lists its procedures for creating national and regional STEM centres and for school STEM environments as completed. For schools that already have this equipment, the main task is to fill the rooms with regular, well-prepared lessons.
+
+## Zones and layout
+
+Even a single classroom can be divided into a few functional areas. Movable tables are more useful than fixed rows, because the same room can host a short introduction, group experiments and presentations.
+
+- **Team work area.** Groups of tables with easy access to power sockets. Each team gets a labelled box containing a microcontroller, cables and basic sensors, which makes setup and clean-up faster.
+- **Data and presentation area.** A shared screen where students compare graphs and present findings. Laptops or tablets can be stored on a charging trolley.
+- **Wet and growing area.** A bench near a sink for water samples and plants, with trays to catch spills. Keep liquids away from the electronics.
+- **Making and robotics area.** A 3D printer, hand tools and a clear floor space or mat where robots can run. Place the printer where ventilation can be provided.
+- **Outdoor connection.** A window, courtyard or school garden where weather stations and soil sensors can stay all term.
+
+If students can easily find and return every part, more of the lesson is spent on the investigation.
+
+## Core equipment
+
+### Microcontrollers and programming
+
+Microcontroller kits let students read sensors and control outputs such as LEDs, displays or small pumps. Boards with block-based programming suit younger students, and the same hardware often supports text-based code later. Using one main platform across the school simplifies training.
+
+### Environmental sensors
+
+- **Air quality and CO₂.** Start with temperature and humidity, then add a CO₂ monitor. The [Aranet4 HOME](/tool/aranet4-home), for example, measures CO₂, temperature, humidity and atmospheric pressure and shows the readings on its display.
+- **Weather.** Outdoor temperature, humidity, rainfall, wind and light let a class follow the seasons. A fixed station such as the [SenseCAP S2120](/tool/sensecap-s2120) can serve several classes.
+- **Soil.** Moisture sensors show how quickly different soils dry out and whether watering reaches the roots.
+- **Water pH and EC.** pH indicates how acidic or basic water is. According to the [US Geological Survey](https://www.usgs.gov/water-science-school/science/ph-and-water), the pH of a stream affects organisms living in it, and a change in pH can indicate pollution or another environmental factor. Electrical conductivity (EC) adds information about dissolved ions. Both require clean probes and regular calibration.
+
+<ToolCard slug="dfrobot-gravity-analog-ph-sensor-v2" />
+
+### Data logging, 3D printing and robotics
+
+A data logger records readings over time, so students can study periods when they are not in the room, such as a night or a weekend. Check whether a device stores data itself or needs a gateway, and whether results can be exported as CSV to a spreadsheet.
+
+A 3D printer turns measurements into engineering tasks: students can design a bracket for a soil sensor or a cover for an outdoor probe. Robotics kits add motion and decision-making, such as a rover that follows a line.
+
+## Projects by age group
+
+### Primary school: observing and comparing
+
+Younger students can record temperature and humidity at the same time each day, using a ready-made sensor with a display. They draw the results, compare a sunny windowsill with a shaded corner and watch seeds germinate. This teaches careful observation and repeated measurement. The [SwitchBot Indoor/Outdoor Thermo-Hygrometer](/tool/switchbot-indoor-outdoor-thermo-hygrometer), for example, stores data and exports it as CSV if a reading is missed.
+
+### Lower secondary: classroom CO₂ and ventilation
+
+Students record CO₂ during lessons and compare days with different ventilation routines. They note the number of people in the room and whether windows or doors are open. The class then discusses the trends and proposes a ventilation routine.
+
+### Upper primary to secondary: a school weather station
+
+A class installs a weather station in an open place, away from heat sources and, as far as possible, from walls that shade it. Students plot the daily values and compare them with a public forecast. Younger groups can begin with a simple rain gauge and thermometer.
+
+### Secondary: a smart garden
+
+Teams build planters and connect a soil moisture sensor to a microcontroller. The first version lights an LED when the soil is dry; a later one controls a small low-voltage pump. Students test different amounts of water and measure plant growth, and can compare their setup with a dedicated probe such as the [SenseCAP S2104](/tool/sensecap-s2104). Our guide to [smart irrigation and wireless soil moisture sensors](/blog/smart-irrigation-soil-moisture-sensors) explains placement and thresholds in more detail.
+
+### Upper secondary: a water-quality study
+
+Students might compare tap water, rainwater and water from different parts of a local stream. They calibrate the pH probe, measure temperature, pH and EC, and repeat the sampling. They then calculate averages and discuss sources of error. Before fieldwork, check that the site is safe and obtain any required permissions. Treat samples as potentially contaminated: wear gloves and do not taste anything.
+
+## Connectivity and safety
+
+USB-connected sensors avoid network setup and are suitable for short lessons. Bluetooth works for devices close to a laptop or tablet. Wi-Fi sends data directly to a dashboard, while LoRaWAN is useful for outdoor sensors spread across a school grounds but requires a gateway or access to a network.
+
+Involve the school's IT staff before buying connected devices. A separate network for teaching devices keeps them apart from administrative systems. Use school accounts rather than students' personal accounts, and change default passwords. Do not publish students' names together with project data.
+
+For physical safety:
+
+- Use low-voltage, battery or USB-powered circuits for student experiments, and disconnect power before rewiring.
+- Secure cables, and keep water and soil away from power strips.
+- Limit soldering and use of cutting tools to supervised sessions, with protective equipment where needed.
+- Provide ventilation for 3D printers. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/schools/3d-printers) notes that 3D printers produce fine and ultrafine particles, volatile organic compounds and heavy metals, and recommends enclosing printers and exhausting emissions directly outside.
+
+<Callout type="tip" title="Teach students to question the data">
+A surprising reading is a good lesson. Ask students whether the probe was calibrated, whether it was placed in the right spot and whether a repeated measurement gives the same result.
+</Callout>
+
+## Teacher training
+
+Equipment is used regularly when teachers feel confident with it. Plan training before or alongside purchasing, and include teachers from different subjects so that science, mathematics and computing lessons can share projects.
+
+Useful training covers one complete lesson: preparing the kits, running the activity, analysing the data and fixing common faults. A shared library of lesson plans, wiring diagrams and troubleshooting notes helps new colleagues.
+
+In Bulgaria, the Ministry of Education and Science [announced in May 2026](https://www.mon.bg/news/trite-regionalni-stem-czentara-otvoriha-vrati-za-obucheniya-na-ucheniczi-i-uchiteli/) that three regional STEM centres built under the Recovery and Resilience Plan had opened for training students and teachers. In [October 2026](https://www.mon.bg/news/platforma-na-mon-osiguryava-uchebni-resursi-za-stem-i-izkustven-intelekt-za-uchitelite-v-czyalata-strana/), the ministry also presented free teaching resources for STEM and artificial intelligence on the platform sfi.mon.bg, intended for students in grades 3 to 12.
+
+## Budget tiers
+
+Buy according to the lessons you want to teach. The tiers below describe scope; prices vary by supplier and number of students.
+
+| Tier | Typical equipment | What students can do |
+| --- | --- | --- |
+| Starter | A few microcontroller kits, basic temperature, humidity and light sensors, one ready-made CO₂ monitor, a simple pH meter or test strips, storage boxes | Observe, record and compare data; build first circuits; run the CO₂ lesson |
+| Intermediate | Enough microcontroller and sensor kits for every team, soil moisture and EC sensors, pH probes with calibration solutions, data loggers, a portable robotics set | Run parallel group projects, automate a smart garden, carry out water-quality studies |
+| Advanced | Outdoor weather station and wireless sensor network with gateway, 3D printer with ventilation, more capable robots, several classroom dashboards | Collect data over a whole school year, combine indoor and outdoor measurements, design and build custom equipment |
+
+Set aside part of every budget for consumables and maintenance: batteries, calibration solutions, replacement probes, printer filament and damaged cables.
+
+## Frequently asked questions
+
+### Can a small school start without a dedicated STEM room?
+
+Yes. A mobile set of kits and sensors stored in labelled boxes can be used in an ordinary classroom. A dedicated room becomes more useful as the range of equipment grows.
+
+### Which sensor should a school buy first?
+
+A temperature and humidity sensor or a CO₂ monitor is a practical first choice, because the whole class can use the classroom itself as the subject of the experiment.
+
+### Do students need programming experience?
+
+No. Ready-made sensors can be used without programming. Students can then move to block-based programming and, later, to written code.
+
+### Are classroom measurements scientifically reliable?
+
+They are useful for learning if students calibrate instruments, repeat measurements and record conditions. Compare them with a reference instrument when accuracy matters.
+
+### How can several teachers share one STEM classroom?
+
+Use a timetable for the room and an inventory for each kit, and assign one teacher or technician to check the equipment periodically.
+
+## Sources
+
+- Ministry of Education and Science of Bulgaria, [National programme „Изграждане на училищна STEM среда“ (2020 archive)](https://www.mon.bg/dokumentatsiya/programi-i-proekti/arhiv-natsionalni-programi/natsionalni-programi-2020/21-np-izgrazhdane-na-uchilishtna-stem-sreda/)
+- Ministry of Education and Science of Bulgaria, [National Recovery and Resilience Plan](https://www.mon.bg/mon/natsionalen-plan-za-vazstanovyavane-i-ustoychivost/)
+- Ministry of Education and Science of Bulgaria, [Opening of the three regional STEM centres for training (28 May 2026)](https://www.mon.bg/news/trite-regionalni-stem-czentara-otvoriha-vrati-za-obucheniya-na-ucheniczi-i-uchiteli/)
+- Ministry of Education and Science of Bulgaria, [Platform with teaching resources for STEM and artificial intelligence (5 October 2026)](https://www.mon.bg/news/platforma-na-mon-osiguryava-uchebni-resursi-za-stem-i-izkustven-intelekt-za-uchitelite-v-czyalata-strana/)
+- US Geological Survey, [pH and Water](https://www.usgs.gov/water-science-school/science/ph-and-water)
+- Washington State Department of Health, [3D Printers](https://doh.wa.gov/community-and-environment/schools/3d-printers)
