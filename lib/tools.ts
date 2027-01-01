@@ -1,6 +1,6 @@
 import db from "@/data/tools.json";
 import type { Category, Tool, ToolsDatabase } from "./types";
-import { sortFeaturedFirst, validateToolFields } from "./tool-links";
+import { isHardwareTool, sortFeaturedFirst, validateToolFields } from "./tool-links";
 
 validateToolFields(db);
 
@@ -16,6 +16,17 @@ export function getCategories(): Category[] {
  */
 export function getTools(): Tool[] {
   return sortFeaturedFirst([...database.tools].sort((a, b) => a.name.localeCompare(b.name)));
+}
+
+/** Hardware listings (smart sensors and IoT devices), in the same order as getTools(). */
+export function getHardwareTools(): Tool[] {
+  return getTools().filter(isHardwareTool);
+}
+
+/** Categories that contain at least one of the given tools. */
+export function getCategoriesForTools(tools: readonly Tool[]): Category[] {
+  const used = new Set(tools.map((tool) => tool.category));
+  return database.categories.filter((category) => used.has(category.id));
 }
 
 export function getToolBySlug(slug: string): Tool | undefined {

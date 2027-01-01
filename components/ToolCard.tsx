@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Category, Locale, Tool } from "@/lib/types";
 import { getDictionary } from "@/lib/i18n";
 import { toolPath } from "@/lib/seo";
-import { isFeaturedTool } from "@/lib/tool-links";
+import { isFeaturedTool, isHardwareTool } from "@/lib/tool-links";
 
 interface Props {
   tool: Tool;
@@ -50,6 +50,11 @@ export default function ToolCard({ tool, category, locale }: Props) {
                   <path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z" />
                 </svg>
                 {t.featuredBadge}
+              </span>
+            )}
+            {isHardwareTool(tool) && (
+              <span className="inline-flex shrink-0 items-center rounded-full border border-forest-700 bg-white px-2.5 py-1 text-xs font-medium text-forest-800">
+                {t.hardwareBadge}
               </span>
             )}
             {tool.aiPowered && (

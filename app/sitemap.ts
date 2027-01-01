@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl, homePath, infoPagePath, submitPath, toolPath, type InfoPageSlug } from "@/lib/seo";
+import { absoluteUrl, hardwarePath, homePath, infoPagePath, submitPath, toolPath, type InfoPageSlug } from "@/lib/seo";
 import { getDatabaseMeta, getTools } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -32,6 +32,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
       alternates: { languages: submitLanguages },
+    });
+  }
+
+  const hardwareLanguages = {
+    en: absoluteUrl(hardwarePath("en")),
+    bg: absoluteUrl(hardwarePath("bg")),
+    "x-default": absoluteUrl(hardwarePath("en")),
+  };
+
+  for (const locale of ["en", "bg"] as const) {
+    entries.push({
+      url: absoluteUrl(hardwarePath(locale)),
+      lastModified: new Date(updatedAt),
+      changeFrequency: "weekly",
+      priority: 0.8,
+      alternates: { languages: hardwareLanguages },
     });
   }
 

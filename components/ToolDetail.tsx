@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Locale, Tool } from "@/lib/types";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { getCategoryById, getRelatedTools } from "@/lib/tools";
-import { getToolExternalLink, isFeaturedTool } from "@/lib/tool-links";
-import { absoluteUrl, homePath, toolPath } from "@/lib/seo";
+import { getToolExternalLink, isFeaturedTool, isHardwareTool } from "@/lib/tool-links";
+import { absoluteUrl, hardwarePath, homePath, toolPath } from "@/lib/seo";
 import Footer from "./Footer";
 import Header from "./Header";
 import ToolCard from "./ToolCard";
@@ -34,9 +34,14 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
   const related = getRelatedTools(tool, 3);
   const aiLabel = tool.aiPowered ? t.aiBadge : t.aiStandard;
   const isFeatured = isFeaturedTool(tool);
+  const isHardware = isHardwareTool(tool);
+  const measures = tool.measures?.[locale] ?? [];
+  const connectivity = tool.connectivity ?? [];
+  const hasHardwareSpecs =
+    isHardware && (measures.length > 0 || connectivity.length > 0 || Boolean(tool.power) || Boolean(tool.priceRange));
   const { href: externalHref, rel: externalRel } = getToolExternalLink(tool);
 
-  const jsonLd = {
+  const softwareJsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: tool.name,
@@ -55,12 +60,33 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
     },
   };
 
+  const jsonLd = isHardware
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        name: tool.name,
+        url: absoluteUrl(toolPath(locale, tool.slug)),
+        sameAs: tool.url,
+        description: paragraphs.join(" "),
+        category: category?.name[locale],
+        inLanguage: locale,
+        keywords: tool.tags[locale].join(", "),
+        audience: {
+          "@type": tool.audience === "consumer" ? "PeopleAudience" : "BusinessAudience",
+          audienceType: t.audiences[tool.audience],
+        },
+      }
+    : softwareJsonLd;
+
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: t.breadcrumbHome, item: absoluteUrl(homePath(locale)) },
-      { "@type": "ListItem", position: 2, name: tool.name, item: absoluteUrl(toolPath(locale, tool.slug)) },
+      ...(isHardware
+        ? [{ "@type": "ListItem", position: 2, name: t.navHardware, item: absoluteUrl(hardwarePath(locale)) }]
+        : []),
+      { "@type": "ListItem", position: isHardware ? 3 : 2, name: tool.name, item: absoluteUrl(toolPath(locale, tool.slug)) },
     ],
   };
 
@@ -93,6 +119,18 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 <li aria-hidden="true" className="text-gray-400">
                   /
                 </li>
+                {isHardware && (
+                  <>
+                    <li>
+                      <Link href={hardwarePath(locale)} className="font-medium text-forest-800 hover:underline">
+                        {t.navHardware}
+                      </Link>
+                    </li>
+                    <li aria-hidden="true" className="text-gray-400">
+                      /
+                    </li>
+                  </>
+                )}
                 <li aria-current="page" className="text-gray-700">
                   {tool.name}
                 </li>
@@ -117,6 +155,11 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 </div>
                 <p className="mt-5 text-lg leading-relaxed text-gray-700">{tool.tagline[locale]}</p>
                 <div className="mt-5 flex flex-wrap gap-2">
+                  {isHardware && (
+                    <span className="rounded-full border border-forest-700 bg-white px-3 py-1 text-xs font-medium text-forest-800">
+                      {t.hardwareBadge}
+                    </span>
+                  )}
                   {isFeatured && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-forest-800 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
                       <svg viewBox="0 0 24 24" className="h-3 w-3" fill="currentColor" aria-hidden="true">
@@ -175,6 +218,50 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                 ))}
               </div>
 
+              {hasHardwareSpecs && (
+                <div className="mt-10 rounded-2xl border border-line bg-mist p-6">
+                  <h2 className="text-xl font-semibold tracking-tight text-forest-900">{t.hardwareSpecsTitle}</h2>
+                  <dl className="mt-3">
+                    {measures.length > 0 && (
+                      <div className={metaRow}>
+                        <dt className={metaLabel}>{t.measuresLabel}</dt>
+                        <dd className="flex flex-wrap gap-2 sm:justify-end">
+                          {measures.map((item) => (
+                            <span key={item} className="rounded-full border border-line bg-white px-2.5 py-0.5 text-xs text-gray-600">
+                              {item}
+                            </span>
+                          ))}
+                        </dd>
+                      </div>
+                    )}
+                    {connectivity.length > 0 && (
+                      <div className={metaRow}>
+                        <dt className={metaLabel}>{t.connectivityLabel}</dt>
+                        <dd className="flex flex-wrap gap-2 sm:justify-end">
+                          {connectivity.map((item) => (
+                            <span key={item} className="rounded-full border border-line bg-white px-2.5 py-0.5 text-xs text-gray-600">
+                              {item}
+                            </span>
+                          ))}
+                        </dd>
+                      </div>
+                    )}
+                    {tool.power && (
+                      <div className={metaRow}>
+                        <dt className={metaLabel}>{t.powerLabel}</dt>
+                        <dd className={metaValue}>{tool.power[locale]}</dd>
+                      </div>
+                    )}
+                    {tool.priceRange && (
+                      <div className={metaRow}>
+                        <dt className={metaLabel}>{t.priceRangeLabel}</dt>
+                        <dd className={metaValue}>{tool.priceRange}</dd>
+                      </div>
+                    )}
+                  </dl>
+                </div>
+              )}
+
               {features.length > 0 && (
                 <>
                   <h2 className="mt-10 text-2xl font-semibold tracking-tight text-forest-900">{t.featuresTitle}</h2>
@@ -200,13 +287,13 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
 
               <div className="mt-10">
                 <Link
-                  href={home}
+                  href={isHardware ? hardwarePath(locale) : home}
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-800 hover:text-forest-900 hover:underline"
                 >
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                     <path d="M19 12H5M11 6l-6 6 6 6" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
-                  {t.backToDirectory}
+                  {isHardware ? t.backToHardware : t.backToDirectory}
                 </Link>
               </div>
             </div>
@@ -215,6 +302,10 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
               <div className={`rounded-2xl border bg-mist p-6 ${isFeatured ? "border-forest-800 ring-1 ring-forest-800" : "border-line"}`}>
                 <h2 className="text-base font-semibold text-forest-900">{t.detailsTitle}</h2>
                 <dl className="mt-3">
+                  <div className={metaRow}>
+                    <dt className={metaLabel}>{t.typeLabel}</dt>
+                    <dd className={metaValue}>{isHardware ? t.typeHardware : t.typeSoftware}</dd>
+                  </div>
                   <div className={metaRow}>
                     <dt className={metaLabel}>{t.category}</dt>
                     <dd className={metaValue}>{category?.name[locale] ?? tool.category}</dd>

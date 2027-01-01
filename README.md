@@ -6,6 +6,7 @@ Bilingual (English / Bulgarian) directory of digital tools, SaaS and AI applicat
 - Bulgarian: `/bg`
 - Tool pages (English): `/tool/<slug>` (e.g. `/tool/watershed`)
 - Tool pages (Bulgarian): `/bg/tool/<slug>` (e.g. `/bg/tool/watershed`)
+- Smart Sensors & IoT section (hardware): `/hardware` (English) and `/bg/hardware` (Bulgarian), linked from the “Smart Sensors & IoT” / “Смарт сензори и IoT” item in the header and from a teaser block on the home page.
 - Submit pages: `/submit` (English) and `/bg/submit` (Bulgarian), linked from the “+ Submit Tool” / “+ Добави инструмент” button in the top-right header.
 - Informational and legal pages: `/about`, `/privacy`, `/terms` (English) and `/bg/about`, `/bg/privacy`, `/bg/terms` (Bulgarian), linked from the footer.
 - Language switcher (EN / BG) in the top-right header; on a tool page it switches to the same tool in the other language, and on a submit page or an informational page it switches to the same page in the other language.
@@ -81,10 +82,16 @@ Field values:
 
 - `slug`: unique, lowercase, hyphens only. It becomes the URL: `/tool/<slug>` and `/bg/tool/<slug>`. The tool page, its metadata and the sitemap entry are generated automatically.
 - `url`: official website of the tool (absolute HTTP or HTTPS URL). Outbound links on the tool page open it in a new tab with UTM parameters, unless a non-empty `affiliateUrl` is set. JSON-LD (`sameAs`) and the displayed hostname always use this official URL.
-- `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`). Add a new category there with `en` and `bg` names if needed.
+- `category`: one of the `id` values in the `categories` list (`carbon-accounting`, `esg-reporting`, `energy-management`, `green-cloud-it`, `environmental-monitoring`, `smart-agriculture`). Add a new category there with `en` and `bg` names if needed.
 - `audience`: `b2b`, `consumer` or `both`.
 - `pricing`: `free`, `freemium`, `paid` or `enterprise`.
 - `aiPowered`: `true` or `false`.
+- `type` (optional): `software` or `hardware`. Omitted means `software`, so existing software records need no change. Hardware listings appear in the “Smart Sensors & IoT” section, show a “Hardware” / “Хардуер” badge, and can be selected with the Type filter in the directory. Affiliate, sponsored and featured behaviour is the same for both types.
+- Hardware-only optional fields (shown in the “Device specifications” block on the tool page only when `type` is `hardware`):
+  - `measures`: localized list of measured parameters, e.g. `{ "en": ["CO₂", "Temperature"], "bg": ["CO₂", "Температура"] }`.
+  - `connectivity`: list of connectivity standards, not localized, e.g. `["Wi-Fi", "Bluetooth"]`.
+  - `power`: localized power source, e.g. `{ "en": "Battery (2 × AA)", "bg": "Батерии (2 × AA)" }`.
+  - `priceRange`: indicative price range as a string, e.g. `"€150–250"`; include only if verified.
 - `isFeatured` (optional): `true` or `false` (default `false`). Tools with `isFeatured: true` (including paid Featured Listings) are always pinned at the top of the directory, category and search results, and related tools, keeping the existing order within the featured and non-featured groups. The main directory is alphabetical within each group. Featured tools show a “Featured” (EN) / “Препоръчан” (BG) badge and a dark-green highlight border on the card and the tool page. This field does not affect the outbound link’s `rel` attribute. It replaces the legacy `featured` field; use `isFeatured` for new and updated tools. Legacy `featured` is still read only if `isFeatured` is omitted.
 - `isSponsored` (optional): `true` or `false` (default `false`). When `true`, both outbound links on the tool page use `rel="nofollow sponsored"`. When `false` or omitted, they use `rel="noopener noreferrer"`. Set this to `true` for sponsored listings and whenever an affiliate link is added, so the link is disclosed to search engines.
 - `affiliateUrl` (optional): affiliate (partner) link, or `""` if there is none. When it is a non-empty URL, the “Visit official website” button and the official website link on the tool page open `affiliateUrl` unchanged in a new tab. When it is empty or omitted, they open `url` with `utm_source=ekomko.com&utm_medium=directory`. Existing query parameters and fragments are preserved, and a UTM parameter that is already present is not duplicated or overwritten. The `rel` attribute is determined only by `isSponsored`. The hostname shown under the button and in the details panel always stays the official website (`url`).
@@ -124,13 +131,15 @@ The form (`components/SubmitForm.tsx`) sends the submission to the [Web3Forms](h
 ```
 app/(en)/                  English root layout and home page (/)
 app/(en)/tool/[slug]/      English tool pages (/tool/<slug>)
+app/(en)/hardware/         English Smart Sensors & IoT section (/hardware)
 app/(en)/submit/           English submit page (/submit)
 app/(en)/about|privacy|terms/  English About, Privacy Policy and Terms pages
 app/bg/                    Bulgarian root layout and home page (/bg)
 app/bg/tool/[slug]/        Bulgarian tool pages (/bg/tool/<slug>)
+app/bg/hardware/           Bulgarian Smart Sensors & IoT section (/bg/hardware)
 app/bg/submit/             Bulgarian submit page (/bg/submit)
 app/bg/about|privacy|terms/    Bulgarian About, Privacy Policy and Terms pages
-app/sitemap.ts             Dynamic sitemap.xml (home + submit + info/legal + all tool pages, EN and BG, hreflang alternates)
+app/sitemap.ts             Dynamic sitemap.xml (home + hardware section + submit + info/legal + all tool pages, EN and BG, hreflang alternates)
 app/robots.ts              robots.txt pointing to the sitemap
 components/                Header, LanguageSwitcher, HomePage, Directory (search + filters), ToolCard, ToolDetail, SubmitForm, InfoPage, Footer
 data/tools.json            Tool database (categories + tools, bilingual texts)

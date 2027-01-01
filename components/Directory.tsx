@@ -1,16 +1,20 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import type { Audience, Category, Locale, Pricing, Tool } from "@/lib/types";
+import type { Audience, Category, Locale, Pricing, Tool, ToolType } from "@/lib/types";
 import { getDictionary } from "@/lib/i18n";
 import ToolCard from "./ToolCard";
-import { sortFeaturedFirst } from "@/lib/tool-links";
+import { getToolType, sortFeaturedFirst } from "@/lib/tool-links";
 
 interface Props {
   tools: Tool[];
   categories: Category[];
   locale: Locale;
+  /** Show the software/hardware type filter (default true). Hidden on the hardware-only section page. */
+  showTypeFilter?: boolean;
 }
+
+const toolTypes: ToolType[] = ["software", "hardware"];
 
 const audiences: Audience[] = ["b2b", "consumer", "both"];
 const pricingOptions: Pricing[] = ["free", "freemium", "paid", "enterprise"];
@@ -19,13 +23,14 @@ function normalize(value: string) {
   return value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
-export default function Directory({ tools, categories, locale }: Props) {
+export default function Directory({ tools, categories, locale, showTypeFilter = true }: Props) {
   const t = getDictionary(locale);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [audience, setAudience] = useState<"all" | Audience>("all");
   const [pricing, setPricing] = useState<"all" | Pricing>("all");
   const [aiOnly, setAiOnly] = useState(false);
+  const [type, setType] = useState<"all" | ToolType>("all");
 
   const categoryById = useMemo(() => new Map(categories.map((c) => [c.id, c])), [categories]);
 
@@ -37,6 +42,7 @@ export default function Directory({ tools, categories, locale }: Props) {
       if (audience !== "all" && tool.audience !== audience && tool.audience !== "both") return false;
       if (pricing !== "all" && tool.pricing !== pricing) return false;
       if (aiOnly && !tool.aiPowered) return false;
+      if (type !== "all" && getToolType(tool) !== type) return false;
       if (!q) return true;
       const cat = categoryById.get(tool.category);
       const haystack = normalize(
@@ -50,6 +56,9 @@ export default function Directory({ tools, categories, locale }: Props) {
           ...(tool.fullDescription?.bg ?? []),
           ...(tool.features?.en ?? []),
           ...(tool.features?.bg ?? []),
+          ...(tool.measures?.en ?? []),
+          ...(tool.measures?.bg ?? []),
+          ...(tool.connectivity ?? []),
           cat?.name.en ?? "",
           cat?.name.bg ?? "",
           ...tool.tags.en,
@@ -58,9 +67,9 @@ export default function Directory({ tools, categories, locale }: Props) {
       );
       return q.split(/\s+/).every((word) => haystack.includes(word));
     }));
-  }, [tools, query, category, audience, pricing, aiOnly, categoryById]);
+  }, [tools, query, category, audience, pricing, aiOnly, type, categoryById]);
 
-  const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly;
+  const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly || type !== "all";
 
   function reset() {
     setQuery("");
@@ -68,6 +77,7 @@ export default function Directory({ tools, categories, locale }: Props) {
     setAudience("all");
     setPricing("all");
     setAiOnly(false);
+    setType("all");
   }
 
   const selectClass =
@@ -103,7 +113,27 @@ export default function Directory({ tools, categories, locale }: Props) {
           />
         </div>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className={`mt-4 grid gap-4 sm:grid-cols-2 ${showTypeFilter ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
+          {showTypeFilter && (
+            <div>
+              <label htmlFor="filter-type" className={labelClass}>
+                {t.typeLabel}
+              </label>
+              <select
+                id="filter-type"
+                value={type}
+                onChange={(e) => setType(e.target.value as "all" | ToolType)}
+                className={selectClass}
+              >
+                <option value="all">{t.allTypes}</option>
+                {toolTypes.map((option) => (
+                  <option key={option} value={option}>
+                    {option === "hardware" ? t.typeHardware : t.typeSoftware}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
           <div>
             <label htmlFor="filter-category" className={labelClass}>
               {t.category}

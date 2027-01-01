@@ -9,12 +9,15 @@ import { getDictionary } from "@/lib/i18n";
  * Maps the current path to its English and Bulgarian equivalents, so the switcher
  * keeps the visitor on the same page (e.g. /tool/watershed <-> /bg/tool/watershed,
  * /submit <-> /bg/submit, /about <-> /bg/about, /privacy <-> /bg/privacy,
- * /terms <-> /bg/terms).
+ * /terms <-> /bg/terms, /hardware <-> /bg/hardware).
  */
 export function localizedPaths(pathname: string | null): Record<Locale, string> {
   const path = (pathname ?? "/").replace(/\/+$/, "") || "/";
   if (path === "/submit" || path === "/bg/submit") {
     return { en: "/submit", bg: "/bg/submit" };
+  }
+  if (path === "/hardware" || path === "/bg/hardware") {
+    return { en: "/hardware", bg: "/bg/hardware" };
   }
   const infoMatch = path.match(/^\/(?:bg\/)?(about|privacy|terms)$/);
   if (infoMatch) {

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/types";
 import { getDictionary, localePath } from "@/lib/i18n";
-import { submitPath } from "@/lib/seo";
+import { hardwarePath, submitPath } from "@/lib/seo";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 
@@ -22,6 +22,9 @@ export default function Header({ locale }: { locale: Locale }) {
             <a href={`${home}#categories`} className={link}>
               {t.navCategories}
             </a>
+            <Link href={hardwarePath(locale)} className={link}>
+              {t.navHardware}
+            </Link>
             <a href={`${home}#about`} className={link}>
               {t.navAbout}
             </a>

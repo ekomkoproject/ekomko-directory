@@ -1,8 +1,17 @@
-import type { Tool } from "./types";
+import type { Tool, ToolType } from "./types";
 
 /** Explicit isFeatured takes precedence; legacy "featured" is only a fallback. */
 export function isFeaturedTool(tool: Tool): boolean {
   return (tool.isFeatured ?? tool.featured) === true;
+}
+
+/** Listing type; records without "type" are software. */
+export function getToolType(tool: Tool): ToolType {
+  return tool.type === "hardware" ? "hardware" : "software";
+}
+
+export function isHardwareTool(tool: Tool): boolean {
+  return getToolType(tool) === "hardware";
 }
 
 /** Stable sort: featured tools first, preserving the existing order within both groups. */
@@ -35,6 +44,28 @@ export function validateToolFields(data: unknown): void {
     const label = typeof tool.slug === "string" ? tool.slug : "tools[" + index + "]";
     if ("affiliateUrl" in tool && typeof tool.affiliateUrl !== "string") {
       throw new Error("data/tools.json: " + label + ".affiliateUrl must be a string.");
+    }
+    if ("type" in tool && tool.type !== "software" && tool.type !== "hardware") {
+      throw new Error("data/tools.json: " + label + ".type must be \"software\" or \"hardware\".");
+    }
+    const isStringArray = (value: unknown) => Array.isArray(value) && value.every((item) => typeof item === "string");
+    if ("connectivity" in tool && !isStringArray(tool.connectivity)) {
+      throw new Error("data/tools.json: " + label + ".connectivity must be an array of strings.");
+    }
+    if ("measures" in tool) {
+      const m = tool.measures as Record<string, unknown> | null;
+      if (!m || typeof m !== "object" || !isStringArray(m.en) || !isStringArray(m.bg)) {
+        throw new Error("data/tools.json: " + label + ".measures must have \"en\" and \"bg\" arrays of strings.");
+      }
+    }
+    if ("power" in tool) {
+      const p = tool.power as Record<string, unknown> | null;
+      if (!p || typeof p !== "object" || typeof p.en !== "string" || typeof p.bg !== "string") {
+        throw new Error("data/tools.json: " + label + ".power must have \"en\" and \"bg\" strings.");
+      }
+    }
+    if ("priceRange" in tool && typeof tool.priceRange !== "string") {
+      throw new Error("data/tools.json: " + label + ".priceRange must be a string.");
     }
     for (const field of ["isSponsored", "isFeatured", "featured"]) {
       if (field in tool && typeof tool[field] !== "boolean") {

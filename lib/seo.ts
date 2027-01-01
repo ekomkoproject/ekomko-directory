@@ -14,6 +14,10 @@ export function toolPath(locale: Locale, slug: string): string {
   return locale === "bg" ? `/bg/tool/${slug}` : `/tool/${slug}`;
 }
 
+export function hardwarePath(locale: Locale): string {
+  return locale === "bg" ? "/bg/hardware" : "/hardware";
+}
+
 export function submitPath(locale: Locale): string {
   return locale === "bg" ? "/bg/submit" : "/submit";
 }
@@ -55,6 +59,38 @@ export function submitMetadata(locale: Locale): Metadata {
       card: "summary",
       title: t.submitMetaTitle,
       description: t.submitMetaDescription,
+    },
+  };
+}
+
+/** Metadata for the "Smart Sensors & IoT" section pages. */
+export function hardwareMetadata(locale: Locale): Metadata {
+  const t = getDictionary(locale);
+  const canonical = absoluteUrl(hardwarePath(locale));
+  const languages = {
+    en: absoluteUrl(hardwarePath("en")),
+    bg: absoluteUrl(hardwarePath("bg")),
+    "x-default": absoluteUrl(hardwarePath("en")),
+  };
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: t.hardwareMetaTitle,
+    description: t.hardwareMetaDescription,
+    alternates: { canonical: hardwarePath(locale), languages },
+    openGraph: {
+      title: t.hardwareMetaTitle,
+      description: t.hardwareMetaDescription,
+      url: canonical,
+      siteName: "Ekomko",
+      locale: locale === "bg" ? "bg_BG" : "en_US",
+      alternateLocale: locale === "bg" ? ["en_US"] : ["bg_BG"],
+      type: "website",
+    },
+    twitter: {
+      card: "summary",
+      title: t.hardwareMetaTitle,
+      description: t.hardwareMetaDescription,
     },
   };
 }

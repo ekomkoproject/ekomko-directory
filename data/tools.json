@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "categories": [
     {
       "id": "carbon-accounting",
@@ -28,6 +28,20 @@
       "name": {
         "en": "Green Cloud & IT",
         "bg": "Зелен облак и ИТ"
+      }
+    },
+    {
+      "id": "environmental-monitoring",
+      "name": {
+        "en": "Environmental Monitoring",
+        "bg": "Мониторинг на околната среда"
+      }
+    },
+    {
+      "id": "smart-agriculture",
+      "name": {
+        "en": "Smart Agriculture",
+        "bg": "Интелигентно земеделие"
       }
     }
   ],
@@ -1553,6 +1567,7 @@
       "audience": "consumer",
       "pricing": "paid",
       "aiPowered": true,
+      "type": "hardware",
       "affiliateUrl": "",
       "isSponsored": false,
       "isFeatured": false,
@@ -1610,6 +1625,878 @@
           "Зареждане на електрически автомобили според цената на електроенергията или със слънчева енергия от дома",
           "Гласово управление чрез Alexa, Google и Apple и интеграция с Matter"
         ]
+      },
+      "measures": {
+        "en": [
+          "Temperature"
+        ],
+        "bg": [
+          "Температура"
+        ]
+      }
+    },
+    {
+      "slug": "aranet4-home",
+      "name": "Aranet4 HOME",
+      "url": "https://aranet.com/en/home/products/aranet4-home",
+      "category": "environmental-monitoring",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Portable NDIR CO₂ monitor for homes, offices and classrooms",
+        "bg": "Преносим NDIR монитор за CO₂ за дома, офиса и класната стая"
+      },
+      "description": {
+        "en": "Aranet4 HOME measures indoor CO₂ with a true NDIR sensor, together with temperature, humidity and atmospheric pressure. Its E-Ink display and battery operation of up to 4 years make it a practical choice for homes, offices and schools.",
+        "bg": "Aranet4 HOME измерва CO₂ в помещенията с истински NDIR сензор, заедно с температурата, влажността и атмосферното налягане. E-Ink дисплеят и работата на батерии до 4 години го правят практичен избор за домове, офиси и училища."
+      },
+      "tags": {
+        "en": [
+          "CO₂ monitor",
+          "Indoor air quality",
+          "Classrooms",
+          "Ventilation",
+          "Education"
+        ],
+        "bg": [
+          "Монитор за CO₂",
+          "Качество на въздуха в помещения",
+          "Класни стаи",
+          "Вентилация",
+          "Образование"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Aranet4 HOME is a portable indoor air quality monitor from Aranet, a brand of the Latvian company SAF Tehnika. It uses a true NDIR (non-dispersive infrared) sensor to measure carbon dioxide directly, rather than estimating it, and also tracks temperature, relative humidity and atmospheric pressure in real time.",
+          "Indoor CO₂ concentration is a widely used indicator of how well a room is ventilated. Aranet4 HOME is designed for bedrooms, home offices and classrooms, where it helps users notice poor ventilation and rising CO₂ levels during the day and overnight. A configurable buzzer can warn when CO₂ reaches a chosen threshold.",
+          "The low-power E-Ink display allows battery operation of up to 4 years with no subscription. The device connects to the Aranet Home app over Bluetooth for trends, alerts, historical data and data export. It comes with a 2-year warranty, which can be extended."
+        ],
+        "bg": [
+          "Aranet4 HOME е преносим монитор за качеството на въздуха в помещения от Aranet – марка на латвийската компания SAF Tehnika. Той използва истински NDIR сензор (недисперсионен инфрачервен), който измерва въглеродния диоксид директно, а не го изчислява приблизително, и следи в реално време температурата, относителната влажност и атмосферното налягане.",
+          "Концентрацията на CO₂ в помещенията е широко използван показател за това колко добре се проветрява дадено помещение. Aranet4 HOME е предназначен за спални, домашни офиси и класни стаи, където помага да се забележат слабата вентилация и повишаващите се нива на CO₂ през деня и през нощта. Настройваем звуков сигнал може да предупреди, когато CO₂ достигне избрана граница.",
+          "Икономичният E-Ink дисплей позволява работа на батерии до 4 години без абонамент. Устройството се свързва с приложението Aranet Home чрез Bluetooth за тенденции, известия, история и експорт на данните. Предлага се с 2 години гаранция, която може да бъде удължена."
+        ]
+      },
+      "features": {
+        "en": [
+          "True NDIR sensor for accurate CO₂ readings",
+          "Also measures temperature, relative humidity and atmospheric pressure",
+          "E-Ink display and battery life of up to 4 years",
+          "Configurable buzzer and alarm thresholds",
+          "Aranet Home app with trends, alerts and data export",
+          "No subscription required"
+        ],
+        "bg": [
+          "Истински NDIR сензор за точни показания на CO₂",
+          "Измерва също температура, относителна влажност и атмосферно налягане",
+          "E-Ink дисплей и живот на батериите до 4 години",
+          "Настройваем звуков сигнал и прагове за предупреждение",
+          "Приложение Aranet Home с тенденции, известия и експорт на данни",
+          "Без абонамент"
+        ]
+      },
+      "measures": {
+        "en": [
+          "CO₂",
+          "Temperature",
+          "Relative humidity",
+          "Atmospheric pressure"
+        ],
+        "bg": [
+          "CO₂",
+          "Температура",
+          "Относителна влажност",
+          "Атмосферно налягане"
+        ]
+      },
+      "connectivity": [
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Battery (2 × AA)",
+        "bg": "Батерии (2 × AA)"
+      }
+    },
+    {
+      "slug": "aranet-soil-moisture-sensor",
+      "name": "Aranet Soil Moisture Sensor",
+      "url": "https://aranet.com/en/pro/products/soil_moisture_sensor_5_m",
+      "category": "smart-agriculture",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Wireless soil moisture sensor for smarter irrigation in agriculture",
+        "bg": "Безжичен сензор за почвена влажност за по-интелигентно напояване в земеделието"
+      },
+      "description": {
+        "en": "The Aranet Soil Moisture Sensor measures soil moisture from 0 to 100% and sends the data wirelessly to an Aranet PRO base station. With an IP67 transmitter, cable lengths up to 20 m and long battery life, it supports irrigation decisions in fields, greenhouses and orchards.",
+        "bg": "Сензорът за почвена влажност Aranet измерва влажността на почвата от 0 до 100% и изпраща данните безжично към базова станция Aranet PRO. С предавател IP67, кабел с дължина до 20 m и дълъг живот на батерията той подпомага решенията за напояване в полета, оранжерии и овощни градини."
+      },
+      "tags": {
+        "en": [
+          "Soil moisture",
+          "Irrigation",
+          "Precision agriculture",
+          "Wireless sensors",
+          "Greenhouses"
+        ],
+        "bg": [
+          "Почвена влажност",
+          "Напояване",
+          "Прецизно земеделие",
+          "Безжични сензори",
+          "Оранжерии"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The Aranet Soil Moisture Sensor belongs to the Aranet PRO sensor series and is designed to help growers maintain the watering level needed for optimal plant growth. It measures volumetric soil moisture in the range of 0–100% with 0.1% resolution and transmits the readings wirelessly over the Aranet sub-GHz radio to an Aranet PRO base station.",
+          "The probe measures 153 × 25 × 15 mm and is connected to the transmitter by a cable available in 1.5, 5, 10 or 20 m lengths, so the transmitter can be placed above ground while the probe sits in the root zone. The IP67 transmitter is powered by a single AA battery and can send data every 1, 2, 5 or 10 minutes, with a line-of-sight radio range of up to 3 km.",
+          "Battery life depends on the measurement interval: according to the manufacturer it ranges from about 1.7 years at a 1-minute interval to more than 10 years at a 10-minute interval with alkaline batteries. Versions are available for the EU868, US920, AS923 and JP923 radio bands."
+        ],
+        "bg": [
+          "Сензорът за почвена влажност Aranet е част от серията сензори Aranet PRO и е създаден да помага на земеделските производители да поддържат нивото на поливане, необходимо за оптимален растеж на растенията. Той измерва обемната почвена влажност в диапазона 0–100% с разделителна способност 0,1% и предава показанията безжично чрез радиовръзката Aranet в sub-GHz обхвата към базова станция Aranet PRO.",
+          "Сондата е с размери 153 × 25 × 15 mm и е свързана с предавателя чрез кабел с дължина 1,5, 5, 10 или 20 m, така че предавателят може да бъде над земята, а сондата – в кореновата зона. Предавателят с клас на защита IP67 се захранва от една батерия AA и може да изпраща данни на всеки 1, 2, 5 или 10 минути, с радиообхват до 3 km при пряка видимост.",
+          "Животът на батерията зависи от интервала на измерване: според производителя той е от около 1,7 години при интервал от 1 минута до над 10 години при интервал от 10 минути с алкални батерии. Предлагат се варианти за радиочестотните обхвати EU868, US920, AS923 и JP923."
+        ]
+      },
+      "features": {
+        "en": [
+          "Soil moisture measurement from 0 to 100% with 0.1% resolution",
+          "Wireless Aranet sub-GHz radio with up to 3 km line-of-sight range",
+          "Probe cable lengths of 1.5, 5, 10 or 20 m",
+          "IP67 transmitter powered by one AA battery",
+          "Measurement interval of 1, 2, 5 or 10 minutes",
+          "Works with the Aranet PRO base station for remote monitoring"
+        ],
+        "bg": [
+          "Измерване на почвената влажност от 0 до 100% с разделителна способност 0,1%",
+          "Безжична радиовръзка Aranet в sub-GHz обхвата с обхват до 3 km при пряка видимост",
+          "Кабел на сондата с дължина 1,5, 5, 10 или 20 m",
+          "Предавател IP67, захранван от една батерия AA",
+          "Интервал на измерване 1, 2, 5 или 10 минути",
+          "Работи с базова станция Aranet PRO за дистанционен мониторинг"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Soil moisture"
+        ],
+        "bg": [
+          "Почвена влажност"
+        ]
+      },
+      "connectivity": [
+        "Aranet radio (sub-GHz)"
+      ],
+      "power": {
+        "en": "Battery (1 × AA)",
+        "bg": "Батерия (1 × AA)"
+      }
+    },
+    {
+      "slug": "aranet-radon-plus",
+      "name": "Aranet Radon Plus",
+      "url": "https://aranet.com/en/home/products/aranet-radon-sensor",
+      "category": "environmental-monitoring",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Continuous digital radon monitoring for homes, schools and workplaces",
+        "bg": "Непрекъснат цифров мониторинг на радон за домове, училища и работни места"
+      },
+      "description": {
+        "en": "Aranet Radon Plus is a battery-powered digital radon detector that shows its first reading in 10 minutes and provides reliable 1-hour averages. It displays radon in pCi/L and Bq/m³ and also measures temperature, humidity and pressure.",
+        "bg": "Aranet Radon Plus е цифров детектор за радон на батерии, който показва първото си измерване след 10 минути и дава надеждни средни стойности за 1 час. Показва радона в pCi/L и Bq/m³ и измерва също температурата, влажността и налягането."
+      },
+      "tags": {
+        "en": [
+          "Radon detector",
+          "Indoor air quality",
+          "Environmental monitoring",
+          "Schools",
+          "Workplaces"
+        ],
+        "bg": [
+          "Детектор за радон",
+          "Качество на въздуха в помещения",
+          "Мониторинг на околната среда",
+          "Училища",
+          "Работни места"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Aranet Radon Plus is a digital radon gas detector from Aranet (SAF Tehnika) for continuous monitoring in homes, schools and workplaces. Radon is an invisible, odourless radioactive gas that seeps from the ground into buildings, and testing is the only way to know the exposure level.",
+          "The detector uses an ionization chamber that detects alpha decay events and relies on patented technology for detecting low-intensity alpha particles. It shows a first reading in 10 minutes, gives a reliable 1-hour average and states ±8% accuracy for 24-hour, 7-day and 30-day averages. Results are displayed in pCi/L and Bq/m³, alongside temperature, relative humidity and atmospheric pressure.",
+          "Designed for fixed placement in basements and living spaces, it runs on batteries for multiple years with an E-Ink display and needs no subscription or mail-in test kits. It syncs with the Aranet Home app for history, trends and alerts."
+        ],
+        "bg": [
+          "Aranet Radon Plus е цифров детектор за радон от Aranet (SAF Tehnika) за непрекъснат мониторинг в домове, училища и работни места. Радонът е невидим радиоактивен газ без мирис, който прониква от почвата в сградите, а измерването е единственият начин да се установи нивото на облъчване.",
+          "Детекторът използва йонизационна камера, която отчита събитията на алфа-разпад, и разчита на патентована технология за откриване на алфа-частици с ниска интензивност. Показва първо измерване след 10 минути, дава надеждна средна стойност за 1 час и посочва точност ±8% за средните стойности за 24 часа, 7 дни и 30 дни. Резултатите се показват в pCi/L и Bq/m³, заедно с температурата, относителната влажност и атмосферното налягане.",
+          "Предназначен за постоянно поставяне в мазета и жилищни помещения, той работи на батерии в продължение на няколко години с E-Ink дисплей и не изисква абонамент или лабораторни тестове по пощата. Синхронизира се с приложението Aranet Home за история, тенденции и известия."
+        ]
+      },
+      "features": {
+        "en": [
+          "First radon reading displayed in 10 minutes",
+          "Reliable 1-hour average and long-term averages",
+          "Readings in pCi/L and Bq/m³",
+          "Also measures temperature, humidity and atmospheric pressure",
+          "Battery life of up to 7 years with E-Ink display",
+          "Aranet Home app for history, trends and alerts, no subscription"
+        ],
+        "bg": [
+          "Първо измерване на радона след 10 минути",
+          "Надеждна средна стойност за 1 час и дългосрочни средни стойности",
+          "Показания в pCi/L и Bq/m³",
+          "Измерва също температура, влажност и атмосферно налягане",
+          "Живот на батериите до 7 години с E-Ink дисплей",
+          "Приложение Aranet Home за история, тенденции и известия, без абонамент"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Radon",
+          "Temperature",
+          "Relative humidity",
+          "Atmospheric pressure"
+        ],
+        "bg": [
+          "Радон",
+          "Температура",
+          "Относителна влажност",
+          "Атмосферно налягане"
+        ]
+      },
+      "power": {
+        "en": "Battery (2 × AA)",
+        "bg": "Батерии (2 × AA)"
+      }
+    },
+    {
+      "slug": "netatmo-smart-weather-station",
+      "name": "Netatmo Smart Weather Station",
+      "url": "https://www.netatmo.com/smart-weather-station",
+      "category": "environmental-monitoring",
+      "audience": "consumer",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Connected indoor and outdoor weather station with air quality monitoring",
+        "bg": "Свързана метеорологична станция за вътре и вън с мониторинг на качеството на въздуха"
+      },
+      "description": {
+        "en": "The Netatmo Smart Weather Station uses an indoor and an outdoor module to measure temperature, humidity, atmospheric pressure and indoor CO₂ in real time. The app provides remote monitoring, history, personalised alerts and a 7-day forecast.",
+        "bg": "Смарт метеорологичната станция Netatmo използва вътрешен и външен модул, за да измерва в реално време температурата, влажността, атмосферното налягане и CO₂ в помещенията. Приложението предлага дистанционен мониторинг, история, персонализирани известия и 7-дневна прогноза."
+      },
+      "tags": {
+        "en": [
+          "Weather station",
+          "Indoor air quality",
+          "CO₂",
+          "Smart home",
+          "Environmental monitoring"
+        ],
+        "bg": [
+          "Метеорологична станция",
+          "Качество на въздуха в помещения",
+          "CO₂",
+          "Интелигентен дом",
+          "Мониторинг на околната среда"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The Netatmo Smart Weather Station is a connected weather station made up of two modules: an indoor module and a wireless outdoor module. Together they provide real-time measurements of temperature, humidity and atmospheric pressure, while the indoor module also monitors indoor CO₂ levels.",
+          "A coloured light on the station indicates the room's CO₂ level, and the smartphone app sends a notification when it is time to air the room. Users can set personalised alerts, for example when the outdoor temperature falls below zero, and review indoor and outdoor measurement history remotely. The station also provides a 7-day weather forecast.",
+          "The outdoor module sends its measurements to the indoor module by radio, and the indoor module transmits the data over Wi-Fi to the user's Netatmo account. The indoor module is mains powered, and the outdoor module runs on AAA batteries (included). Optional accessories include an additional indoor module, a Smart Rain Gauge and a Smart Anemometer, and the station can be viewed on the Netatmo Weathermap community map."
+        ],
+        "bg": [
+          "Смарт метеорологичната станция Netatmo е свързана метеорологична станция, съставена от два модула: вътрешен модул и безжичен външен модул. Заедно те осигуряват измервания в реално време на температурата, влажността и атмосферното налягане, а вътрешният модул следи и нивото на CO₂ в помещението.",
+          "Цветна светлина на станцията показва нивото на CO₂ в стаята, а приложението за смартфон изпраща известие, когато е време помещението да се проветри. Потребителите могат да задават персонализирани известия, например когато външната температура падне под нулата, и да преглеждат дистанционно историята на вътрешните и външните измервания. Станцията предоставя и 7-дневна прогноза за времето.",
+          "Външният модул изпраща измерванията си към вътрешния по радиовръзка, а вътрешният модул предава данните чрез Wi-Fi към акаунта на потребителя в Netatmo. Вътрешният модул се захранва от електрическата мрежа, а външният работи с батерии AAA (включени в комплекта). Допълнителните аксесоари включват допълнителен вътрешен модул, интелигентен дъждомер и интелигентен анемометър, а станцията може да се види на общностната карта Netatmo Weathermap."
+        ]
+      },
+      "features": {
+        "en": [
+          "Indoor and outdoor temperature, humidity and atmospheric pressure",
+          "Indoor CO₂ monitoring with coloured light indicator",
+          "Remote monitoring and history in the Netatmo app",
+          "Personalised alerts on your smartphone",
+          "7-day weather forecast",
+          "Optional rain gauge, anemometer and additional indoor modules"
+        ],
+        "bg": [
+          "Вътрешна и външна температура, влажност и атмосферно налягане",
+          "Мониторинг на CO₂ в помещенията с цветен светлинен индикатор",
+          "Дистанционен мониторинг и история в приложението Netatmo",
+          "Персонализирани известия на смартфона",
+          "7-дневна прогноза за времето",
+          "Опционални дъждомер, анемометър и допълнителни вътрешни модули"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Temperature",
+          "Humidity",
+          "Atmospheric pressure",
+          "Indoor CO₂"
+        ],
+        "bg": [
+          "Температура",
+          "Влажност",
+          "Атмосферно налягане",
+          "CO₂ в помещенията"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi"
+      ],
+      "power": {
+        "en": "Indoor module: mains; outdoor module: AAA batteries",
+        "bg": "Вътрешен модул: електрическа мрежа; външен модул: батерии AAA"
+      }
+    },
+    {
+      "slug": "shelly-pro-3em",
+      "name": "Shelly Pro 3EM",
+      "url": "https://www.shelly.com/products/shelly-pro-3em-v2",
+      "category": "energy-management",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "DIN-rail three-phase energy meter for professional power monitoring",
+        "bg": "Трифазен електромер за DIN шина за професионален мониторинг на енергията"
+      },
+      "description": {
+        "en": "Shelly Pro 3EM is a DIN-rail single or three-phase energy meter with current transformers. It reports accumulated energy and real-time voltage, current, active and apparent power per phase, stores data locally and connects over LAN or Wi-Fi.",
+        "bg": "Shelly Pro 3EM е еднофазен или трифазен електромер за DIN шина с токови трансформатори. Той отчита натрупаната енергия и в реално време напрежението, тока, активната и пълната мощност по фази, съхранява данните локално и се свързва чрез LAN или Wi-Fi."
+      },
+      "tags": {
+        "en": [
+          "Energy meter",
+          "Three-phase",
+          "Power monitoring",
+          "Photovoltaics",
+          "Industry"
+        ],
+        "bg": [
+          "Електромер",
+          "Трифазен",
+          "Мониторинг на мощността",
+          "Фотоволтаици",
+          "Индустрия"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Shelly Pro 3EM is a next-generation DIN-rail mountable energy meter for single-phase or three-phase installations. It measures up to 120 A per phase and the neutral using three 120 A current transformers, which allow non-contact measurement without interrupting the conductors.",
+          "The meter reports accumulated energy as well as instantaneous voltage, current, active and apparent power per phase in real time, with 4-quadrant measurement that makes it suitable for photovoltaic systems. It is Accuracy Class B for active energy and stores data in non-volatile memory that can be retrieved later.",
+          "Shelly Pro 3EM can work standalone in a local LAN and/or Wi-Fi network or through cloud services, and supports MQTT, HTTP and WebSocket, with TLS for inbound connections. It has an embedded web interface, a real-time clock and is Matter-ready. The device has no built-in relay; contactor control is available with the Shelly 3EM Switch Add-on."
+        ],
+        "bg": [
+          "Shelly Pro 3EM е електромер от ново поколение за монтаж на DIN шина в еднофазни или трифазни инсталации. Той измерва до 120 A на фаза и неутралата с помощта на три токови трансформатора 120 A, които позволяват безконтактно измерване без прекъсване на проводниците.",
+          "Електромерът отчита натрупаната енергия, както и моментните стойности на напрежението, тока, активната и пълната мощност по фази в реално време, с 4-квадрантно измерване, което го прави подходящ за фотоволтаични системи. Той е с клас на точност B за активна енергия и съхранява данните в енергонезависима памет, откъдето могат да бъдат извлечени по-късно.",
+          "Shelly Pro 3EM може да работи самостоятелно в локална LAN и/или Wi-Fi мрежа или чрез облачни услуги и поддържа MQTT, HTTP и WebSocket, с TLS за входящите връзки. Има вграден уеб интерфейс, часовник за реално време и е готов за Matter. Устройството няма вградено реле; управлението на контактор е възможно с добавката Shelly 3EM Switch Add-on."
+        ]
+      },
+      "features": {
+        "en": [
+          "Single-phase or three-phase measurement up to 120 A per phase",
+          "4-quadrant measurement, photovoltaic ready",
+          "Accuracy Class B for active energy",
+          "Non-contact measurement with current transformers",
+          "LAN and Wi-Fi connectivity with MQTT, HTTP and WebSocket",
+          "Local data logs and embedded web interface"
+        ],
+        "bg": [
+          "Еднофазно или трифазно измерване до 120 A на фаза",
+          "4-квадрантно измерване, готовност за фотоволтаични системи",
+          "Клас на точност B за активна енергия",
+          "Безконтактно измерване с токови трансформатори",
+          "Свързаност LAN и Wi-Fi с MQTT, HTTP и WebSocket",
+          "Локални записи на данни и вграден уеб интерфейс"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Energy",
+          "Voltage",
+          "Current",
+          "Active power",
+          "Apparent power"
+        ],
+        "bg": [
+          "Енергия",
+          "Напрежение",
+          "Ток",
+          "Активна мощност",
+          "Пълна мощност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi",
+        "LAN",
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Mains",
+        "bg": "Електрическа мрежа"
+      }
+    },
+    {
+      "slug": "tapo-p110m",
+      "name": "Tapo P110M",
+      "url": "https://www.tapo.com/en/product/tapo-p110m-smart-plug/v1/1-pack",
+      "category": "energy-management",
+      "audience": "consumer",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Mini Wi-Fi smart plug with energy monitoring",
+        "bg": "Мини смарт Wi-Fi контакт с мониторинг на енергията"
+      },
+      "description": {
+        "en": "Tapo P110M is a compact Wi-Fi smart plug that tracks the energy use of connected devices and allows an electricity rate to be entered for bill estimates. It supports remote control, schedules, auto-off and Matter.",
+        "bg": "Tapo P110M е компактен смарт Wi-Fi контакт, който следи потреблението на енергия на свързаните уреди и позволява въвеждане на цена на електроенергията за оценка на сметките. Поддържа дистанционно управление, графици, автоматично изключване и Matter."
+      },
+      "tags": {
+        "en": [
+          "Smart plug",
+          "Energy monitoring",
+          "Matter",
+          "Energy savings",
+          "Smart home"
+        ],
+        "bg": [
+          "Смарт контакт",
+          "Мониторинг на енергията",
+          "Matter",
+          "Спестяване на енергия",
+          "Интелигентен дом"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Tapo P110M is a mini smart Wi-Fi plug from TP-Link's Tapo range with built-in energy monitoring. It tracks the energy used by the connected device and lets users enter their electricity rate to estimate costs, with visualised energy consumption in the Tapo app.",
+          "The plug can be switched on and off remotely through the Tapo app or by voice via Amazon Alexa or Google Assistant. Schedules, an auto-off timer and Away Mode help avoid devices being left on unnecessarily, which supports energy savings at home or in small offices.",
+          "Its compact design avoids blocking adjacent outlets. Tapo P110M supports Matter for compatibility across smart home platforms, WPA3 network security, and safety features such as overload protection, flame-retardant material and a child safety shutter."
+        ],
+        "bg": [
+          "Tapo P110M е мини смарт Wi-Fi контакт от серията Tapo на TP-Link с вграден мониторинг на енергията. Той следи енергията, използвана от свързания уред, и позволява на потребителите да въведат цената на електроенергията, за да оценят разходите, с визуализация на потреблението в приложението Tapo.",
+          "Контактът може да се включва и изключва дистанционно чрез приложението Tapo или с глас чрез Amazon Alexa или Google Assistant. Графиците, таймерът за автоматично изключване и режимът „Извън дома“ помагат уредите да не остават включени без нужда, което подпомага пестенето на енергия у дома или в малки офиси.",
+          "Компактният дизайн не блокира съседните контакти. Tapo P110M поддържа Matter за съвместимост между платформите за интелигентен дом, мрежова сигурност WPA3 и защитни функции като защита от претоварване, огнеустойчив материал и защита за деца."
+        ]
+      },
+      "features": {
+        "en": [
+          "Energy monitoring of connected devices",
+          "Electricity rate input for bill estimates",
+          "Remote and voice control via the Tapo app, Alexa and Google Assistant",
+          "Schedules, auto-off timer and Away Mode",
+          "Matter support for cross-platform smart homes",
+          "Compact design with overload protection and child safety shutter"
+        ],
+        "bg": [
+          "Мониторинг на енергията на свързаните уреди",
+          "Въвеждане на цена на електроенергията за оценка на сметките",
+          "Дистанционно и гласово управление чрез приложението Tapo, Alexa и Google Assistant",
+          "Графици, таймер за автоматично изключване и режим „Извън дома“",
+          "Поддръжка на Matter за различни платформи за интелигентен дом",
+          "Компактен дизайн със защита от претоварване и защита за деца"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Energy consumption of connected devices"
+        ],
+        "bg": [
+          "Консумация на енергия на свързаните уреди"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi",
+        "Matter"
+      ],
+      "power": {
+        "en": "Mains",
+        "bg": "Електрическа мрежа"
+      }
+    },
+    {
+      "slug": "switchbot-meter-pro-co2",
+      "name": "SwitchBot Meter Pro (CO2 Monitor)",
+      "url": "https://eu.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
+      "category": "environmental-monitoring",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "5-in-1 CO₂ monitor with NDIR sensor for homes, offices and classrooms",
+        "bg": "CO₂ монитор 5 в 1 с NDIR сензор за дома, офиса и класната стая"
+      },
+      "description": {
+        "en": "SwitchBot Meter Pro (CO2 Monitor) shows CO₂, temperature, humidity, time and comfort level on one screen. It uses an NDIR sensor and can warn with audible, screen and app alerts when levels exceed set thresholds.",
+        "bg": "SwitchBot Meter Pro (CO2 Monitor) показва CO₂, температурата, влажността, часа и нивото на комфорт на един екран. Използва NDIR сензор и може да предупреждава със звукови и екранни сигнали и с известия в приложението, когато стойностите надхвърлят зададените прагове."
+      },
+      "tags": {
+        "en": [
+          "CO₂ monitor",
+          "Indoor air quality",
+          "Temperature",
+          "Humidity",
+          "Classrooms"
+        ],
+        "bg": [
+          "Монитор за CO₂",
+          "Качество на въздуха в помещения",
+          "Температура",
+          "Влажност",
+          "Класни стаи"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "SwitchBot Meter Pro (CO2 Monitor) is a 5-in-1 air quality monitor that displays CO₂, temperature, humidity, time and comfort levels on a single screen, helping users know when to ventilate. It is suitable for bedrooms, offices, nurseries and classrooms.",
+          "The monitor uses NDIR technology for CO₂ readings in the range of 400–9999 ppm. Readings are updated every second when powered over USB-C, or at longer intervals in battery mode, which offers up to 12 months of battery life. It can stand on a surface at an adjustable angle or be mounted on a wall.",
+          "Audible, screen and app notifications warn when CO₂, temperature or humidity exceed safe thresholds. Through the SwitchBot app, users can export locally stored data or cloud data, and the monitor can work with the SwitchBot ecosystem for automated ventilation. A SwitchBot Hub is required for app alerts and smart features."
+        ],
+        "bg": [
+          "SwitchBot Meter Pro (CO2 Monitor) е монитор за качеството на въздуха 5 в 1, който показва CO₂, температурата, влажността, часа и нивото на комфорт на един екран и помага на потребителите да знаят кога да проветрят. Подходящ е за спални, офиси, детски стаи и класни стаи.",
+          "Мониторът използва NDIR технология за измерване на CO₂ в диапазона 400–9999 ppm. Показанията се обновяват всяка секунда при захранване през USB-C или през по-дълги интервали в режим на батерии, който осигурява до 12 месеца работа. Може да се постави на повърхност под регулируем ъгъл или да се монтира на стена.",
+          "Звукови и екранни сигнали и известия в приложението предупреждават, когато CO₂, температурата или влажността надхвърлят безопасните прагове. Чрез приложението SwitchBot потребителите могат да експортират локално съхранените или облачните данни, а мониторът може да работи с екосистемата SwitchBot за автоматично проветряване. За известията в приложението и смарт функциите е необходим SwitchBot Hub."
+        ]
+      },
+      "features": {
+        "en": [
+          "CO₂, temperature, humidity, time and comfort level on one screen",
+          "NDIR CO₂ sensor, 400–9999 ppm",
+          "Audible, screen and app alerts with custom thresholds",
+          "USB-C power or up to 12 months of battery life",
+          "Wall-mountable or adjustable stand",
+          "Data export via the SwitchBot app"
+        ],
+        "bg": [
+          "CO₂, температура, влажност, час и ниво на комфорт на един екран",
+          "NDIR сензор за CO₂, 400–9999 ppm",
+          "Звукови и екранни сигнали и известия в приложението с персонализирани прагове",
+          "Захранване през USB-C или до 12 месеца работа на батерии",
+          "Монтаж на стена или регулируема стойка",
+          "Експорт на данни чрез приложението SwitchBot"
+        ]
+      },
+      "measures": {
+        "en": [
+          "CO₂",
+          "Temperature",
+          "Humidity"
+        ],
+        "bg": [
+          "CO₂",
+          "Температура",
+          "Влажност"
+        ]
+      },
+      "connectivity": [
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Battery or USB-C",
+        "bg": "Батерии или USB-C"
+      }
+    },
+    {
+      "slug": "switchbot-indoor-outdoor-thermo-hygrometer",
+      "name": "SwitchBot Indoor/Outdoor Thermo-Hygrometer",
+      "url": "https://eu.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "IP65 wireless temperature and humidity sensor for greenhouses and storage",
+        "bg": "Безжичен сензор IP65 за температура и влажност за оранжерии и складове"
+      },
+      "description": {
+        "en": "The SwitchBot Indoor/Outdoor Thermo-Hygrometer is an IP65 dustproof and waterproof sensor with a Swiss Sensirion sensor. It tracks temperature, humidity, dew point and VPD, stores data on board and exports it as CSV.",
+        "bg": "SwitchBot Indoor/Outdoor Thermo-Hygrometer е прахо- и водоустойчив сензор IP65 с швейцарски сензор Sensirion. Той следи температурата, влажността, точката на оросяване и VPD, съхранява данни в устройството и ги експортира като CSV."
+      },
+      "tags": {
+        "en": [
+          "Thermo-hygrometer",
+          "Greenhouses",
+          "Temperature",
+          "Humidity",
+          "IP65"
+        ],
+        "bg": [
+          "Термохигрометър",
+          "Оранжерии",
+          "Температура",
+          "Влажност",
+          "IP65"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The SwitchBot Indoor/Outdoor Thermo-Hygrometer is a compact wireless sensor for monitoring temperature and humidity indoors and outdoors. With an IP65 dustproof and waterproof rating, it can work safely on rainy days and is suitable for greenhouses, storage rooms, basements, terrariums and similar spaces.",
+          "It uses an industrial Swiss Sensirion sensor with accuracy up to ±1.8% RH and samples every 4 seconds. Besides temperature and humidity, it supports dew point and VPD readings, which are useful for plant care and climate control.",
+          "The sensor stores up to 68 days of data on board and up to 2 years in the app, with unlimited cloud storage when a SwitchBot Hub is added. Data can be exported as a CSV file. With its low-power design it runs for up to two years on its batteries, and with a SwitchBot Hub it can send push notifications when preset values are exceeded."
+        ],
+        "bg": [
+          "SwitchBot Indoor/Outdoor Thermo-Hygrometer е компактен безжичен сензор за следене на температурата и влажността на закрито и на открито. С клас на защита IP65 срещу прах и вода той може да работи безопасно и в дъждовни дни и е подходящ за оранжерии, складове, мазета, терариуми и подобни пространства.",
+          "Използва индустриален швейцарски сензор Sensirion с точност до ±1,8% RH и измерва на всеки 4 секунди. Освен температура и влажност поддържа показания за точката на оросяване и VPD, които са полезни за грижата за растенията и контрола на микроклимата.",
+          "Сензорът съхранява до 68 дни данни в устройството и до 2 години в приложението, с неограничено облачно съхранение при добавен SwitchBot Hub. Данните могат да се експортират като CSV файл. Благодарение на икономичния си дизайн работи до две години с батериите си, а с SwitchBot Hub може да изпраща push известия при превишаване на зададените стойности."
+        ]
+      },
+      "features": {
+        "en": [
+          "IP65 dustproof and waterproof for indoor and outdoor use",
+          "Swiss Sensirion sensor with accuracy up to ±1.8% RH",
+          "Temperature, humidity, dew point and VPD readings",
+          "Up to 68 days of on-board data storage and CSV export",
+          "Up to two years of battery life",
+          "Push notifications with a SwitchBot Hub"
+        ],
+        "bg": [
+          "Защита IP65 срещу прах и вода за употреба на закрито и открито",
+          "Швейцарски сензор Sensirion с точност до ±1,8% RH",
+          "Показания за температура, влажност, точка на оросяване и VPD",
+          "До 68 дни съхранение на данни в устройството и експорт в CSV",
+          "До две години живот на батериите",
+          "Push известия с SwitchBot Hub"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Temperature",
+          "Humidity",
+          "Dew point",
+          "VPD"
+        ],
+        "bg": [
+          "Температура",
+          "Влажност",
+          "Точка на оросяване",
+          "VPD"
+        ]
+      },
+      "connectivity": [
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Battery",
+        "bg": "Батерии"
+      }
+    },
+    {
+      "slug": "govee-wifi-thermo-hygrometer",
+      "name": "Govee Wi-Fi Thermo-Hygrometer",
+      "url": "https://eu.govee.com/products/wi-fi-thermo-hygrometer",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Wi-Fi temperature and humidity monitor with app alerts and data export",
+        "bg": "Wi-Fi монитор за температура и влажност с известия в приложението и експорт на данни"
+      },
+      "description": {
+        "en": "The Govee Wi-Fi Thermo-Hygrometer (H5179) monitors temperature and humidity with ±0.3 °C and ±3% RH accuracy and refreshes every 2 seconds. It connects over Wi-Fi and Bluetooth to the Govee Home app for alerts, history and CSV export.",
+        "bg": "Govee Wi-Fi Thermo-Hygrometer (H5179) следи температурата и влажността с точност ±0,3 °C и ±3% RH и обновява показанията на всеки 2 секунди. Свързва се чрез Wi-Fi и Bluetooth с приложението Govee Home за известия, история и експорт в CSV."
+      },
+      "tags": {
+        "en": [
+          "Thermo-hygrometer",
+          "Wi-Fi",
+          "Temperature",
+          "Humidity",
+          "Plant growing"
+        ],
+        "bg": [
+          "Термохигрометър",
+          "Wi-Fi",
+          "Температура",
+          "Влажност",
+          "Отглеждане на растения"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The Govee Wi-Fi Thermo-Hygrometer (model H5179) is a smart sensor for monitoring temperature and humidity. Govee suggests using it in plant terrariums, incubators, wine cellars and bedrooms, which also makes it useful for small growing spaces and storage.",
+          "The sensor offers accuracy of ±0.3 °C for temperature and ±3% RH for humidity and updates its readings every 2 seconds. Users can set temperature and humidity ranges and receive an instant app alert whenever levels fall outside them.",
+          "It connects to the Govee Home app over 2.4 GHz Wi-Fi and Bluetooth, so readings can be checked remotely. Up to 2 years of data can be stored and exported, including as CSV. The device runs on three AA batteries for about 7 months and can be hung using its lanyard loop."
+        ],
+        "bg": [
+          "Govee Wi-Fi Thermo-Hygrometer (модел H5179) е смарт сензор за следене на температурата и влажността. Govee предлага използването му в терариуми за растения, инкубатори, винарски изби и спални, което го прави полезен и за малки пространства за отглеждане на растения и за съхранение.",
+          "Сензорът осигурява точност ±0,3 °C за температурата и ±3% RH за влажността и обновява показанията си на всеки 2 секунди. Потребителите могат да зададат диапазони за температура и влажност и да получат незабавно известие в приложението, когато стойностите излязат извън тях.",
+          "Свързва се с приложението Govee Home чрез Wi-Fi 2,4 GHz и Bluetooth, така че показанията могат да се проверяват дистанционно. Могат да се съхраняват и експортират данни за период до 2 години, включително като CSV. Устройството работи с три батерии AA около 7 месеца и може да се окачи чрез халката за връзка."
+        ]
+      },
+      "features": {
+        "en": [
+          "Temperature accuracy ±0.3 °C and humidity accuracy ±3% RH",
+          "Readings refreshed every 2 seconds",
+          "Wi-Fi and Bluetooth connection to the Govee Home app",
+          "Instant app alerts for preset ranges",
+          "Up to 2 years of data storage and CSV export",
+          "Compact design with lanyard loop"
+        ],
+        "bg": [
+          "Точност ±0,3 °C за температурата и ±3% RH за влажността",
+          "Обновяване на показанията на всеки 2 секунди",
+          "Връзка чрез Wi-Fi и Bluetooth с приложението Govee Home",
+          "Незабавни известия в приложението за зададени диапазони",
+          "До 2 години съхранение на данни и експорт в CSV",
+          "Компактен дизайн с халка за окачване"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Temperature",
+          "Humidity"
+        ],
+        "bg": [
+          "Температура",
+          "Влажност"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi (2.4 GHz)",
+        "Bluetooth"
+      ],
+      "power": {
+        "en": "Battery (3 × AA)",
+        "bg": "Батерии (3 × AA)"
+      }
+    },
+    {
+      "slug": "x-sense-radon-detector",
+      "name": "X-Sense XR0A-SR Radon Detector",
+      "url": "https://www.x-sense.com/products/xr0a-sr-radon-detector",
+      "category": "environmental-monitoring",
+      "audience": "consumer",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-01",
+      "tagline": {
+        "en": "Portable digital radon detector with app and shareable reports",
+        "bg": "Преносим цифров детектор за радон с приложение и отчети за споделяне"
+      },
+      "description": {
+        "en": "The X-Sense XR0A-SR is a battery-powered digital radon detector that provides detection results within 24 hours and shows multiple short- and long-term averages. A smart app lets users review data and generate a report to share with a radon professional.",
+        "bg": "X-Sense XR0A-SR е цифров детектор за радон на батерии, който дава резултати до 24 часа и показва няколко краткосрочни и дългосрочни средни стойности. Смарт приложението позволява преглед на данните и генериране на отчет, който може да се сподели със специалист по радон."
+      },
+      "tags": {
+        "en": [
+          "Radon detector",
+          "Indoor air quality",
+          "Environmental monitoring",
+          "Home safety"
+        ],
+        "bg": [
+          "Детектор за радон",
+          "Качество на въздуха в помещения",
+          "Мониторинг на околната среда",
+          "Безопасност в дома"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The X-Sense XR0A-SR is a portable digital radon detector for home monitoring. Radon is a radioactive gas that can accumulate indoors, and testing is the way to find out the level in a building.",
+          "The detector uses a passive diffusion chamber and continuous alpha spectrometry, with a detection range of 0–500 pCi/L (0–9999 Bq/m³). It provides detection results within 24 hours and displays multiple short- and long-term averages. Reliable data is obtained within 4 to 24 hours, and the manufacturer recommends a single detection period of at least 7 days.",
+          "A one-button reset allows the same device to be used for multi-room monitoring. The smart app lets users review measurements and generate a clear report to share with a radon professional. The detector runs on three AA alkaline batteries with a battery life of 2 years and comes with a 5-year warranty."
+        ],
+        "bg": [
+          "X-Sense XR0A-SR е преносим цифров детектор за радон за мониторинг в дома. Радонът е радиоактивен газ, който може да се натрупва в помещенията, а измерването е начинът да се установи нивото му в сградата.",
+          "Детекторът използва пасивна дифузионна камера и непрекъсната алфа-спектрометрия, с диапазон на измерване 0–500 pCi/L (0–9999 Bq/m³). Той дава резултати до 24 часа и показва няколко краткосрочни и дългосрочни средни стойности. Надеждни данни се получават в рамките на 4 до 24 часа, а производителят препоръчва едно измерване да продължи поне 7 дни.",
+          "Нулирането с един бутон позволява едно и също устройство да се използва за мониторинг в няколко помещения. Смарт приложението позволява преглед на измерванията и генериране на ясен отчет, който може да се сподели със специалист по радон. Детекторът работи с три алкални батерии AA с живот 2 години и се предлага с 5 години гаранция."
+        ]
+      },
+      "features": {
+        "en": [
+          "Detection results within 24 hours",
+          "Multiple short- and long-term averages",
+          "Detection range 0–500 pCi/L (0–9999 Bq/m³)",
+          "One-button reset for multi-room monitoring",
+          "Smart app with shareable reports",
+          "2-year battery life and 5-year warranty"
+        ],
+        "bg": [
+          "Резултати от измерването до 24 часа",
+          "Няколко краткосрочни и дългосрочни средни стойности",
+          "Диапазон на измерване 0–500 pCi/L (0–9999 Bq/m³)",
+          "Нулиране с един бутон за мониторинг в няколко помещения",
+          "Смарт приложение с отчети за споделяне",
+          "2 години живот на батериите и 5 години гаранция"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Radon"
+        ],
+        "bg": [
+          "Радон"
+        ]
+      },
+      "power": {
+        "en": "Battery (3 × AA)",
+        "bg": "Батерии (3 × AA)"
       }
     }
   ]

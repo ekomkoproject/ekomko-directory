@@ -8,6 +8,8 @@ export type Audience = "b2b" | "consumer" | "both";
 
 export type Pricing = "free" | "freemium" | "paid" | "enterprise";
 
+export type ToolType = "software" | "hardware";
+
 export interface Category {
   id: string;
   name: Localized;
@@ -17,6 +19,8 @@ export interface Tool {
   /** Unique, URL-safe identifier (lowercase, hyphens). Used in /tool/<slug> and /bg/tool/<slug>. */
   slug: string;
   name: string;
+  /** Optional listing type: "software" (default when omitted) or "hardware" (smart sensors and IoT devices). */
+  type?: ToolType;
   /** Official website of the tool. */
   url: string;
   /** Optional affiliate (partner) link. When non-empty, outbound links open it unchanged. Otherwise they open "url" with UTM parameters. */
@@ -42,6 +46,14 @@ export interface Tool {
   fullDescription?: LocalizedList;
   /** Optional key benefits / features for the tool page: 5–6 bullet points per language. */
   features?: LocalizedList;
+  /** Hardware only: measured parameters, localized. */
+  measures?: LocalizedList;
+  /** Hardware only: connectivity standards, e.g. "Wi-Fi", "Bluetooth", "LoRaWAN". Not localized. */
+  connectivity?: string[];
+  /** Hardware only: power source, localized, e.g. "Battery" / "Батерия". */
+  power?: Localized;
+  /** Hardware only: indicative price range, e.g. "€150–250". Include only if verified. */
+  priceRange?: string;
 }
 
 export interface ToolsDatabase {
