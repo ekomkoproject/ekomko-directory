@@ -30,7 +30,7 @@ export default function HardwarePage({ locale }: { locale: Locale }) {
             <h2 className="text-2xl font-semibold tracking-tight text-forest-900 sm:text-3xl">{t.hardwareDirectoryTitle}</h2>
             <p className="mt-2 text-gray-600">{t.hardwareDirectorySubtitle}</p>
             <div className="mt-8">
-              <Directory tools={tools} categories={categories} locale={locale} showTypeFilter={false} />
+              <Directory tools={tools} categories={categories} locale={locale} showTypeFilter={false} hardwareOnly />
             </div>
           </div>
         </section>

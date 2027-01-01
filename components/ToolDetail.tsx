@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Locale, Tool } from "@/lib/types";
+import { connectivityLabel } from "@/lib/connectivity";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { getCategoryById, getRelatedTools } from "@/lib/tools";
 import { getToolExternalLink, isFeaturedTool, isHardwareTool } from "@/lib/tool-links";
@@ -239,7 +240,7 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                         <dt className={metaLabel}>{t.connectivityLabel}</dt>
                         <dd className="flex flex-wrap gap-2 sm:justify-end">
                           {connectivity.map((item) => (
-                            <span key={item} className="rounded-full border border-line bg-white px-2.5 py-0.5 text-xs text-gray-600">
+                            <span key={connectivityLabel(item, locale)} className="rounded-full border border-line bg-white px-2.5 py-0.5 text-xs text-gray-600">
                               {item}
                             </span>
                           ))}

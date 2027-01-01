@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { Audience, Category, Locale, Pricing, Tool, ToolType } from "@/lib/types";
+import { connectivityLabel, getConnectivityOptions, toolHasConnectivity } from "@/lib/connectivity";
 import { getDictionary } from "@/lib/i18n";
 import ToolCard from "./ToolCard";
 import { getToolType, sortFeaturedFirst } from "@/lib/tool-links";
@@ -12,6 +13,8 @@ interface Props {
   locale: Locale;
   /** Show the software/hardware type filter (default true). Hidden on the hardware-only section page. */
   showTypeFilter?: boolean;
+  /** Hardware-only directory: always show the connectivity filter instead of the pricing filter. */
+  hardwareOnly?: boolean;
 }
 
 const toolTypes: ToolType[] = ["software", "hardware"];
@@ -23,7 +26,7 @@ function normalize(value: string) {
   return value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
-export default function Directory({ tools, categories, locale, showTypeFilter = true }: Props) {
+export default function Directory({ tools, categories, locale, showTypeFilter = true, hardwareOnly = false }: Props) {
   const t = getDictionary(locale);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
@@ -31,6 +34,15 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
   const [pricing, setPricing] = useState<"all" | Pricing>("all");
   const [aiOnly, setAiOnly] = useState(false);
   const [type, setType] = useState<"all" | ToolType>("all");
+  const [connectivity, setConnectivity] = useState("all");
+  const useConnectivityFilter = hardwareOnly || type === "hardware";
+  const connectivityOptions = useMemo(() => getConnectivityOptions(tools), [tools]);
+
+  function changeType(next: "all" | ToolType) {
+    setType(next);
+    if (hardwareOnly || next === "hardware") setPricing("all");
+    else setConnectivity("all");
+  }
 
   const categoryById = useMemo(() => new Map(categories.map((c) => [c.id, c])), [categories]);
 
@@ -40,7 +52,8 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
       if (category !== "all" && tool.category !== category) return false;
       // "Both" tools serve B2B and consumers, so they appear under either audience filter.
       if (audience !== "all" && tool.audience !== audience && tool.audience !== "both") return false;
-      if (pricing !== "all" && tool.pricing !== pricing) return false;
+      if (!useConnectivityFilter && pricing !== "all" && tool.pricing !== pricing) return false;
+      if (useConnectivityFilter && connectivity !== "all" && !toolHasConnectivity(tool, connectivity)) return false;
       if (aiOnly && !tool.aiPowered) return false;
       if (type !== "all" && getToolType(tool) !== type) return false;
       if (!q) return true;
@@ -59,6 +72,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
           ...(tool.measures?.en ?? []),
           ...(tool.measures?.bg ?? []),
           ...(tool.connectivity ?? []),
+          ...(tool.connectivity ?? []).map((value) => connectivityLabel(value, locale)),
           cat?.name.en ?? "",
           cat?.name.bg ?? "",
           ...tool.tags.en,
@@ -67,9 +81,9 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
       );
       return q.split(/\s+/).every((word) => haystack.includes(word));
     }));
-  }, [tools, query, category, audience, pricing, aiOnly, type, categoryById]);
+  }, [tools, query, category, audience, pricing, aiOnly, type, connectivity, useConnectivityFilter, locale, categoryById]);
 
-  const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly || type !== "all";
+  const hasFilters = query !== "" || category !== "all" || audience !== "all" || pricing !== "all" || aiOnly || type !== "all" || connectivity !== "all";
 
   function reset() {
     setQuery("");
@@ -78,6 +92,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
     setPricing("all");
     setAiOnly(false);
     setType("all");
+    setConnectivity("all");
   }
 
   const selectClass =
@@ -122,7 +137,7 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
               <select
                 id="filter-type"
                 value={type}
-                onChange={(e) => setType(e.target.value as "all" | ToolType)}
+                onChange={(e) => changeType(e.target.value as "all" | ToolType)}
                 className={selectClass}
               >
                 <option value="all">{t.allTypes}</option>
@@ -170,24 +185,45 @@ export default function Directory({ tools, categories, locale, showTypeFilter = 
               ))}
             </select>
           </div>
-          <div>
-            <label htmlFor="filter-pricing" className={labelClass}>
-              {t.pricing}
-            </label>
-            <select
-              id="filter-pricing"
-              value={pricing}
-              onChange={(e) => setPricing(e.target.value as "all" | Pricing)}
-              className={selectClass}
-            >
-              <option value="all">{t.allPricing}</option>
-              {pricingOptions.map((p) => (
-                <option key={p} value={p}>
-                  {t.pricingLabels[p]}
-                </option>
-              ))}
-            </select>
-          </div>
+          {useConnectivityFilter ? (
+            <div>
+              <label htmlFor="filter-connectivity" className={labelClass}>
+                {t.connectivityFilter}
+              </label>
+              <select
+                id="filter-connectivity"
+                value={connectivity}
+                onChange={(e) => setConnectivity(e.target.value)}
+                className={selectClass}
+              >
+                <option value="all">{t.allConnectivity}</option>
+                {connectivityOptions.map((option) => (
+                  <option key={option.id} value={option.id}>
+                    {option.label} ({option.count})
+                  </option>
+                ))}
+              </select>
+            </div>
+          ) : (
+            <div>
+              <label htmlFor="filter-pricing" className={labelClass}>
+                {t.pricing}
+              </label>
+              <select
+                id="filter-pricing"
+                value={pricing}
+                onChange={(e) => setPricing(e.target.value as "all" | Pricing)}
+                className={selectClass}
+              >
+                <option value="all">{t.allPricing}</option>
+                {pricingOptions.map((p) => (
+                  <option key={p} value={p}>
+                    {t.pricingLabels[p]}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
           <div className="flex items-end">
             <label className="flex w-full cursor-pointer items-center gap-2.5 rounded-lg border border-line bg-white px-3 py-2 text-sm text-gray-800">
               <input

@@ -48,7 +48,7 @@ export interface Tool {
   features?: LocalizedList;
   /** Hardware only: measured parameters, localized. */
   measures?: LocalizedList;
-  /** Hardware only: connectivity standards, e.g. "Wi-Fi", "Bluetooth", "LoRaWAN". Not localized. */
+  /** Hardware only: connectivity standards, e.g. "Wi-Fi", "Matter", "Bluetooth", "RF (Aranet sub-GHz)". Mapped to filter groups in lib/connectivity.ts. */
   connectivity?: string[];
   /** Hardware only: power source, localized, e.g. "Battery" / "Батерия". */
   power?: Localized;

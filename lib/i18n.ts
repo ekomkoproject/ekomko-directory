@@ -25,7 +25,7 @@ export const dictionary = {
     hardwareIntro:
       "Connected measuring devices that help companies, farms, schools and households track air quality, energy, weather, soil and indoor climate, and act on the data to save energy and resources.",
     hardwareDirectoryTitle: "Smart sensors and IoT devices",
-    hardwareDirectorySubtitle: "Search and filter devices by category, audience and pricing.",
+    hardwareDirectorySubtitle: "Search and filter devices by category, audience, protocol and connectivity.",
     hardwareTeaserText:
       "Discover connected measuring devices for air quality, energy, weather, soil and indoor climate monitoring in industry, agriculture, environmental monitoring and education.",
     hardwareTeaserCta: "Explore smart sensors & IoT",
@@ -117,6 +117,8 @@ export const dictionary = {
     audience: "Audience",
     allAudiences: "All audiences",
     pricing: "Pricing",
+    connectivityFilter: "Protocol / Connectivity",
+    allConnectivity: "All protocols",
     allPricing: "All pricing",
     aiOnly: "AI-powered only",
     reset: "Reset filters",
@@ -181,7 +183,7 @@ export const dictionary = {
     hardwareIntro:
       "Свързани измервателни устройства, които помагат на компании, стопанства, училища и домакинства да следят качеството на въздуха, енергията, времето, почвата и микроклимата в помещенията и да използват данните за пестене на енергия и ресурси.",
     hardwareDirectoryTitle: "Смарт сензори и IoT устройства",
-    hardwareDirectorySubtitle: "Търсете и филтрирайте устройства по категория, аудитория и ценови модел.",
+    hardwareDirectorySubtitle: "Търсете и филтрирайте устройства по категория, аудитория, протокол и свързаност.",
     hardwareTeaserText:
       "Открийте свързани измервателни устройства за мониторинг на качеството на въздуха, енергията, времето, почвата и микроклимата в индустрията, селското стопанство, екологията и образованието.",
     hardwareTeaserCta: "Разгледай смарт сензорите и IoT",
@@ -273,6 +275,8 @@ export const dictionary = {
     audience: "Аудитория",
     allAudiences: "Всички аудитории",
     pricing: "Ценови модел",
+    connectivityFilter: "Протокол / Свързаност",
+    allConnectivity: "Всички протоколи",
     allPricing: "Всички ценови модели",
     aiOnly: "Само с изкуствен интелект",
     reset: "Изчисти филтрите",
