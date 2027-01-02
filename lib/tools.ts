@@ -16,8 +16,11 @@ const database: ToolsDatabase = {
   }),
 };
 
+/** Categories that currently contain at least one listing. Empty categories reappear automatically when listings are added. */
 export function getCategories(): Category[] {
-  return database.categories;
+  return database.categories.filter((category) =>
+    database.tools.some((tool) => tool.category === category.id),
+  );
 }
 
 /**
