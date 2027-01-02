@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "categories": [
     {
       "id": "carbon-accounting",
@@ -4461,6 +4461,88 @@
         "signupUrl": "https://www.smoobu.com/en/ambassador/",
         "commission": "10% recurring, up to €1,000 per referral; last click",
         "notes": "No need to be a Smoobu customer; requires an audience related to rentals or SaaS."
+      }
+    },
+    {
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "service",
+      "isFeatured": false,
+      "isSponsored": true,
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3207427",
+      "addedAt": "2027-01-02",
+      "slug": "simbye",
+      "name": "Simbye",
+      "url": "https://simbye.com/",
+      "category": "responsible-travel",
+      "audience": "consumer",
+      "tagline": {
+        "en": "Get prepaid travel data in 190+ countries without a physical SIM card",
+        "bg": "Предплатен мобилен интернет в над 190 държави без физическа SIM карта"
+      },
+      "description": {
+        "en": "Buy a digital travel eSIM before you leave, install it over Wi-Fi and get online at your destination without swapping SIM cards or relying on your home operator's roaming.",
+        "bg": "Купете дигитална eSIM за пътуване още преди да тръгнете, инсталирайте я през Wi-Fi и се свържете с интернет на място, без да сменяте SIM карти и без да разчитате на роуминга на своя оператор."
+      },
+      "tags": {
+        "en": [
+          "eSIM",
+          "Travel internet",
+          "Mobile data",
+          "Prepaid"
+        ],
+        "bg": [
+          "eSIM",
+          "Интернет при пътуване",
+          "Мобилни данни",
+          "Предплатени пакети"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "Simbye offers prepaid digital eSIMs for travellers in more than 190 countries. Choose your destination and a plan on the Simbye website or in its app, and your eSIM arrives digitally, usually by email within a few minutes. There is no physical SIM card to buy at the airport, ship or swap.",
+          "Depending on the destination, you can choose data plans starting at 1 GB or unlimited plans with 7 to 180 days of validity, as well as regional plans and eSIMs with their own phone number. Unlimited plans are subject to fair-use limits. The official site lists plans from $1.99; prices vary by destination and plan, and you can top up the same eSIM if your data runs low.",
+          "Install the eSIM over Wi-Fi before your trip, automatically, with a QR code or by entering a code, then switch it on when you arrive. Keep your own SIM active for calls and texts while using Simbye for mobile data. You need an eSIM-compatible phone that is not carrier-locked."
+        ],
+        "bg": [
+          "Simbye предлага предплатени дигитални eSIM карти за пътуващи в повече от 190 държави. Изберете дестинация и пакет на сайта на Simbye или в приложението и ще получите eSIM-а по електронен път, обикновено по имейл до няколко минути. Няма да се налага да купувате физическа SIM карта на летището, да чакате доставка или да сменяте карти.",
+          "В зависимост от дестинацията можете да избирате между пакети с данни от 1 GB и неограничени пакети с валидност от 7 до 180 дни, както и между регионални пакети и eSIM със собствен телефонен номер. За неограничените пакети важат условия за справедливо ползване. На официалния сайт са посочени пакети с цени от $1.99; цените зависят от дестинацията и пакета, а ако данните ви привършат, можете да заредите същия eSIM.",
+          "Инсталирайте eSIM-а през Wi-Fi преди пътуването – автоматично, с QR код или чрез въвеждане на код – и го включете, когато пристигнете. Можете да запазите своята SIM карта активна за разговори и SMS-и, а Simbye да използвате за мобилен интернет. Необходим е телефон, който поддържа eSIM и не е блокиран за конкретен оператор."
+        ]
+      },
+      "features": {
+        "en": [
+          "Prepaid travel eSIMs for 190+ countries, with no contract",
+          "Digital delivery by email or through the Simbye app",
+          "Country-specific, regional and worldwide data plans",
+          "Data plans from 1 GB, unlimited plans and top-ups",
+          "Works alongside your own SIM so you keep your number",
+          "Optional eSIMs with a separate phone number"
+        ],
+        "bg": [
+          "Предплатени eSIM карти за над 190 държави, без договор",
+          "Дигитално получаване по имейл или през приложението Simbye",
+          "Пакети за отделни държави, региони и за целия свят",
+          "Пакети от 1 GB, неограничени пакети и допълнително зареждане",
+          "Работи заедно с вашата SIM карта, така че запазвате номера си",
+          "Възможност за eSIM с отделен телефонен номер"
+        ]
+      },
+      "service": {
+        "regions": [
+          "europe",
+          "worldwide"
+        ],
+        "sustainability": {
+          "en": "The eSIM is delivered and installed digitally, so travellers do not need a new plastic SIM card or postal delivery for their mobile data.",
+          "bg": "eSIM картата се получава и инсталира дигитално, така че за мобилния интернет при пътуване не са нужни нова пластмасова SIM карта и пощенска доставка."
+        }
+      },
+      "affiliateProgram": {
+        "network": "Awin",
+        "signupUrl": "https://ui.awin.com/merchant-profile/107814",
+        "commission": "15% standard; 20% for editorial/review sites; 30-day cookie",
+        "notes": "Awin advertiser 107814. Status: joined on 2027-01-02; commission group not yet confirmed. Awin noted that Simbye exceeded its credit limit (Exposure Level 2) and pays in 32 days on average."
       }
     }
   ]
