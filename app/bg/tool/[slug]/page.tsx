@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ToolDetail from "@/components/ToolDetail";
 import { toolMetadata } from "@/lib/seo";
-import { getToolBySlug, getTools } from "@/lib/tools";
+import { getBgShopUrl, getToolBySlug, getTools } from "@/lib/tools";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,5 +23,5 @@ export default async function BulgarianToolPage({ params }: Props) {
   const { slug } = await params;
   const tool = getToolBySlug(slug);
   if (!tool) notFound();
-  return <ToolDetail tool={tool} locale="bg" />;
+  return <ToolDetail tool={tool} locale="bg" bgShopUrl={getBgShopUrl(slug)} />;
 }

@@ -4544,6 +4544,475 @@
         "commission": "15% standard; 20% for editorial/review sites; 30-day cookie",
         "notes": "Awin advertiser 107814. Status: joined on 2027-01-02; commission group not yet confirmed. Awin noted that Simbye exceeded its credit limit (Exposure Level 2) and pays in 32 days on average."
       }
+    },
+    {
+      "slug": "cwt-soil-dl-4g-e",
+      "name": "CWT-Soil-DL-4G(E)",
+      "url": "https://store.comwintop.com/products/low-consumption-soil-moisture-temperature-humidity-ec-ph-npk-7-in-1-parameters-4g-data-logger-soil-tester-with-built-in-battery?variant=45034982080739",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-02",
+      "tagline": {
+        "en": "4G soil data logger for NPK, temperature, moisture, EC and pH",
+        "bg": "4G регистратор на данни за почвата: NPK, температура, влага, проводимост и pH"
+      },
+      "description": {
+        "en": "CWT-Soil-DL-4G(E) measures, logs and sends soil nitrogen, phosphorus, potassium, temperature, moisture, conductivity and pH over the 4G mobile network. With 128M memory, an IP68 enclosure and a built-in rechargeable battery that can be charged from a solar panel, it suits fields, greenhouses and orchards without Wi-Fi coverage.",
+        "bg": "CWT-Soil-DL-4G(E) измерва, записва и изпраща по мобилната 4G мрежа данни за азот, фосфор, калий, температура, влага, проводимост и pH на почвата. С памет 128M, корпус IP68 и вградена акумулаторна батерия, която може да се зарежда от соларен панел, той е подходящ за полета, оранжерии и овощни градини без Wi-Fi покритие."
+      },
+      "tags": {
+        "en": [
+          "Soil sensor",
+          "Data logger",
+          "4G",
+          "NPK",
+          "Precision agriculture"
+        ],
+        "bg": [
+          "Почвен сензор",
+          "Регистратор на данни",
+          "4G",
+          "NPK",
+          "Прецизно земеделие"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "CWT-Soil-DL-4G(E) from Comwintop is a complete kit for measuring, logging and transmitting soil data over 4G. The buried probe measures seven parameters: nitrogen (N), phosphorus (P), potassium (K), soil temperature, soil moisture, conductivity (EC) and pH. The (E) version uses the European 4G frequency bands, including LTE-FDD B1/3/5/7/8/20/28.",
+          "The logger stores readings in 128M memory with a logging interval adjustable from 1 minute to 24 hours, and uploads them at an interval that can also be set between 1 minute and 24 hours. Data goes to TCP/IP servers or to the free CWT cloud, where it can be viewed on the website and in the app and exported as logs. The logger is configured from a PC through its USB configuration port.",
+          "The logger has an IP68 enclosure and is powered by a built-in rechargeable lithium battery, with a solar panel connected directly for charging; an external 12–24 V DC supply is also supported. According to the manufacturer, the battery can last up to 1 year when data is sent every 30 minutes. The probe is corrosion-resistant, fully waterproof and designed to stay buried in the soil for long periods. Comwintop notes that electronic NPK measurement shows only the trend of NPK changes, so those readings should be treated as a reference."
+        ],
+        "bg": [
+          "CWT-Soil-DL-4G(E) на Comwintop е готов комплект за измерване, запис и предаване на данни за почвата по 4G. Заровената сонда измерва седем параметъра: азот (N), фосфор (P), калий (K), температура на почвата, влага на почвата, проводимост (EC) и pH. Версията (E) работи в европейските 4G честотни ленти, включително LTE-FDD B1/3/5/7/8/20/28.",
+          "Регистраторът записва показанията в памет 128M с интервал, който се настройва от 1 минута до 24 часа, и ги качва през интервал, който също се задава между 1 минута и 24 часа. Данните отиват към TCP/IP сървъри или към безплатния облак CWT, където могат да се преглеждат на уебсайта и в приложението и да се експортират като записи. Регистраторът се конфигурира от компютър през USB порт за конфигурация.",
+          "Регистраторът е със защита IP68 и се захранва от вградена акумулаторна литиева батерия, която може да се зарежда директно от соларен панел; поддържа се и външно захранване 12–24 V DC. Според производителя батерията може да издържи до 1 година, ако данните се изпращат на всеки 30 минути. Сондата е устойчива на корозия, напълно водоустойчива и е предназначена за продължително заравяне в почвата. Comwintop отбелязва, че електронното измерване на NPK показва само тенденцията на промяна, затова тези показания трябва да се приемат като ориентировъчни."
+        ]
+      },
+      "features": {
+        "en": [
+          "Measures soil NPK, temperature, moisture, conductivity and pH",
+          "Built-in industrial 4G module for the European frequency bands",
+          "128M memory, logging and upload intervals from 1 minute to 24 hours",
+          "Free CWT cloud with real-time view on website and app and log export",
+          "Built-in rechargeable battery with direct solar panel charging",
+          "IP68 protection for continuous outdoor use"
+        ],
+        "bg": [
+          "Измерва NPK, температура, влага, проводимост и pH на почвата",
+          "Вграден индустриален 4G модул за европейските честотни ленти",
+          "Памет 128M, интервали на запис и качване от 1 минута до 24 часа",
+          "Безплатен облак CWT с преглед в реално време на уебсайт и в приложение и експорт на записите",
+          "Вградена акумулаторна батерия с директно зареждане от соларен панел",
+          "Защита IP68 за постоянна работа на открито"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Nitrogen (N)",
+          "Phosphorus (P)",
+          "Potassium (K)",
+          "Soil temperature",
+          "Soil moisture",
+          "Soil conductivity (EC)",
+          "Soil pH"
+        ],
+        "bg": [
+          "Азот (N)",
+          "Фосфор (P)",
+          "Калий (K)",
+          "Температура на почвата",
+          "Влага на почвата",
+          "Проводимост на почвата (EC)",
+          "pH на почвата"
+        ]
+      },
+      "connectivity": [
+        "4G"
+      ],
+      "power": {
+        "en": "Built-in rechargeable lithium battery, solar panel charging, external 12–24 V DC",
+        "bg": "Вградена акумулаторна литиева батерия, зареждане от соларен панел, външно захранване 12–24 V DC"
+      },
+      "bgShopUrl": "https://bioevibul.com/9222-cwt-soil-dl-4g%28e%29-4g-izmervatel-i-registrator-na-azot-fosfor-kaliy-temperatura-vlaga-provodimost-i-rn-na-pochvata-?utm_source=ekomko.com&utm_medium=directory&utm_campaign=bg_buy"
+    },
+    {
+      "slug": "cwt-soil-dl-wifi",
+      "name": "CWT-Soil-DL-WiFi",
+      "url": "https://store.comwintop.com/products/low-consumption-soil-moisture-temperature-humidity-ec-ph-npk-7-in-1-parameters-4g-data-logger-soil-tester-with-built-in-battery?variant=45276980773091",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-02",
+      "tagline": {
+        "en": "Wi-Fi soil data logger for NPK, temperature, moisture, EC and pH",
+        "bg": "Wi-Fi регистратор на данни за почвата: NPK, температура, влага, проводимост и pH"
+      },
+      "description": {
+        "en": "CWT-Soil-DL-WiFi measures, logs and sends soil nitrogen, phosphorus, potassium, temperature, moisture, conductivity and pH over the Wi-Fi network on site, with no SIM card needed. With 128M memory, an IP68 enclosure and a built-in rechargeable battery that can be charged from a solar panel, it suits greenhouses, gardens and farms with Wi-Fi coverage.",
+        "bg": "CWT-Soil-DL-WiFi измерва, записва и изпраща по местната Wi-Fi мрежа данни за азот, фосфор, калий, температура, влага, проводимост и pH на почвата, без да е нужна SIM карта. С памет 128M, корпус IP68 и вградена акумулаторна батерия, която може да се зарежда от соларен панел, той е подходящ за оранжерии, градини и стопанства с Wi-Fi покритие."
+      },
+      "tags": {
+        "en": [
+          "Soil sensor",
+          "Data logger",
+          "Wi-Fi",
+          "NPK",
+          "Greenhouses"
+        ],
+        "bg": [
+          "Почвен сензор",
+          "Регистратор на данни",
+          "Wi-Fi",
+          "NPK",
+          "Оранжерии"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "CWT-Soil-DL-WiFi from Comwintop is a complete kit for measuring, logging and transmitting soil data over Wi-Fi. The buried probe measures seven parameters: nitrogen (N), phosphorus (P), potassium (K), soil temperature, soil moisture, conductivity (EC) and pH. Unlike the 4G version, it connects to the Wi-Fi access point on site and does not need a SIM card.",
+          "The logger stores readings in 128M memory with a logging interval adjustable from 1 minute to 24 hours, and uploads them at an interval that can also be set between 1 minute and 24 hours. Data goes to TCP/IP servers or to the free CWT cloud, where it can be viewed on the website and in the app and exported as logs. The logger supports sleep mode and wakes up automatically to transmit data, and it is configured from a PC through its USB configuration port.",
+          "The logger has an IP68 enclosure and is powered by a built-in rechargeable lithium battery, with a solar panel connected directly for charging; an external 12–24 V DC supply is also supported. According to the manufacturer, the battery can last up to 1 year when data is sent every 30 minutes. The probe is corrosion-resistant, fully waterproof and designed to stay buried in the soil for long periods. Comwintop notes that electronic NPK measurement shows only the trend of NPK changes, so those readings should be treated as a reference."
+        ],
+        "bg": [
+          "CWT-Soil-DL-WiFi на Comwintop е готов комплект за измерване, запис и предаване на данни за почвата по Wi-Fi. Заровената сонда измерва седем параметъра: азот (N), фосфор (P), калий (K), температура на почвата, влага на почвата, проводимост (EC) и pH. За разлика от 4G версията, той се свързва с Wi-Fi точката за достъп на място и не се нуждае от SIM карта.",
+          "Регистраторът записва показанията в памет 128M с интервал, който се настройва от 1 минута до 24 часа, и ги качва през интервал, който също се задава между 1 минута и 24 часа. Данните отиват към TCP/IP сървъри или към безплатния облак CWT, където могат да се преглеждат на уебсайта и в приложението и да се експортират като записи. Регистраторът поддържа режим на сън и се събужда автоматично, за да предаде данните, а се конфигурира от компютър през USB порт за конфигурация.",
+          "Регистраторът е със защита IP68 и се захранва от вградена акумулаторна литиева батерия, която може да се зарежда директно от соларен панел; поддържа се и външно захранване 12–24 V DC. Според производителя батерията може да издържи до 1 година, ако данните се изпращат на всеки 30 минути. Сондата е устойчива на корозия, напълно водоустойчива и е предназначена за продължително заравяне в почвата. Comwintop отбелязва, че електронното измерване на NPK показва само тенденцията на промяна, затова тези показания трябва да се приемат като ориентировъчни."
+        ]
+      },
+      "features": {
+        "en": [
+          "Measures soil NPK, temperature, moisture, conductivity and pH",
+          "Wi-Fi connection to the access point on site, no SIM card needed",
+          "128M memory, logging and upload intervals from 1 minute to 24 hours",
+          "Free CWT cloud with real-time view on website and app and log export",
+          "Built-in rechargeable battery with direct solar panel charging",
+          "IP68 protection for continuous outdoor use"
+        ],
+        "bg": [
+          "Измерва NPK, температура, влага, проводимост и pH на почвата",
+          "Wi-Fi връзка с точката за достъп на място, без SIM карта",
+          "Памет 128M, интервали на запис и качване от 1 минута до 24 часа",
+          "Безплатен облак CWT с преглед в реално време на уебсайт и в приложение и експорт на записите",
+          "Вградена акумулаторна батерия с директно зареждане от соларен панел",
+          "Защита IP68 за постоянна работа на открито"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Nitrogen (N)",
+          "Phosphorus (P)",
+          "Potassium (K)",
+          "Soil temperature",
+          "Soil moisture",
+          "Soil conductivity (EC)",
+          "Soil pH"
+        ],
+        "bg": [
+          "Азот (N)",
+          "Фосфор (P)",
+          "Калий (K)",
+          "Температура на почвата",
+          "Влага на почвата",
+          "Проводимост на почвата (EC)",
+          "pH на почвата"
+        ]
+      },
+      "connectivity": [
+        "Wi-Fi"
+      ],
+      "power": {
+        "en": "Built-in rechargeable lithium battery, solar panel charging, external 12–24 V DC",
+        "bg": "Вградена акумулаторна литиева батерия, зареждане от соларен панел, външно захранване 12–24 V DC"
+      },
+      "bgShopUrl": "https://bioevibul.com/9223-cwt-soil-dl-wifi-wifi-izmervatel-i-registrator-na-azot-fosfor-kaliy-temperatura-vlaga-predvidimost-i-rn-na-pochvata-?utm_source=ekomko.com&utm_medium=directory&utm_campaign=bg_buy"
+    },
+    {
+      "slug": "cwt-8-in-1-soil-meter-logger",
+      "name": "CWT 8-in-1 Soil Meter & Logger",
+      "url": "https://store.comwintop.com/products/soil-moisture-temperature-humidity-ec-ph-npk-sensor-7-in-1-rapid-soil-tester-meter",
+      "category": "smart-agriculture",
+      "audience": "both",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-02",
+      "tagline": {
+        "en": "Soil meter and logger with a 4.3\" touch screen for moisture, temperature, EC, pH, salinity and NPK",
+        "bg": "Измервател и регистратор на почвата с 4,3\" сензорен екран за влага, температура, EC, pH, соленост и NPK"
+      },
+      "description": {
+        "en": "The CWT 8-in-1 shows soil moisture, temperature, conductivity, pH, salinity and nitrogen, phosphorus and potassium at the same time on a 4.3\" touch screen, in real time, as curves or as logs. It stores up to 1900 logs, exports them to an SD card and runs for up to 48 hours on its built-in rechargeable battery.",
+        "bg": "CWT 8-in-1 показва едновременно влагата, температурата, проводимостта, pH, солеността и съдържанието на азот, фосфор и калий в почвата на 4,3\" сензорен екран – в реално време, като графики или като записи. Съхранява до 1900 записа, експортира ги на SD карта и работи до 48 часа с вградената акумулаторна батерия."
+      },
+      "tags": {
+        "en": [
+          "Soil meter",
+          "Data logger",
+          "Touch screen",
+          "NPK",
+          "Soil salinity"
+        ],
+        "bg": [
+          "Почвен измервател",
+          "Регистратор на данни",
+          "Сензорен екран",
+          "NPK",
+          "Соленост на почвата"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The CWT 8-in-1 from Comwintop is a soil meter and data logger with a 4.3\" TFT LCD touch screen (480 × 272). It measures and displays eight soil parameters: temperature, moisture, pH, conductivity (EC), salinity, nitrogen (N), phosphorus (P) and potassium (K). Results appear in real time for all parameters at once and can be viewed as curves or in a table.",
+          "The device is mainly intended as a stationary meter, but the built-in 5000 mAh rechargeable lithium battery lets it work as a portable meter for up to 48 hours of continuous operation; an AC 110/220 V charger is included. Logging intervals are programmable, up to 1900 logs are stored, and the logs can be exported to the included 1 GB SD card and transferred to a computer.",
+          "The probe connects with a 2 m cable and can stay buried in the soil for long periods; it is corrosion-resistant and fully waterproof. The unit can be used as a portable device or wall-mounted. Comwintop notes that electronic NPK measurement shows only the trend of NPK changes, and that accurate readings require waiting at least 5 minutes for pH and at least 2 minutes for the other parameters."
+        ],
+        "bg": [
+          "CWT 8-in-1 на Comwintop е измервател и регистратор на почвени параметри с 4,3\" TFT LCD сензорен екран (480 × 272). Той измерва и показва осем параметъра на почвата: температура, влага, pH, проводимост (EC), соленост, азот (N), фосфор (P) и калий (K). Резултатите се показват в реално време, едновременно за всички параметри, и могат да се разглеждат като графики или в таблица.",
+          "Уредът е предназначен основно за стационарна употреба, но вградената акумулаторна литиева батерия 5000 mAh позволява да работи като преносим измервател до 48 часа непрекъснато; в комплекта има зарядно за 110/220 V AC. Интервалите на запис се програмират, съхраняват се до 1900 записа, а записите могат да се експортират на включената SD карта от 1 GB и да се прехвърлят на компютър.",
+          "Сондата се свързва с кабел 2 m и може да остане заровена в почвата продължително време; тя е устойчива на корозия и напълно водоустойчива. Уредът може да се използва като преносим или да се монтира на стена. Comwintop отбелязва, че електронното измерване на NPK показва само тенденцията на промяна, а за точно отчитане трябва да се изчака поне 5 минути за pH и поне 2 минути за останалите параметри."
+        ]
+      },
+      "features": {
+        "en": [
+          "Eight soil parameters shown at the same time: moisture, temperature, pH, EC, salinity and NPK",
+          "4.3\" touch screen with real-time values, curves and logs",
+          "Up to 1900 logs with programmable logging interval",
+          "Log export to the included 1 GB SD card",
+          "Built-in rechargeable battery for up to 48 hours of continuous use",
+          "Portable or wall-mounted, 2 m probe cable"
+        ],
+        "bg": [
+          "Осем почвени параметъра едновременно: влага, температура, pH, EC, соленост и NPK",
+          "4,3\" сензорен екран със стойности в реално време, графики и записи",
+          "До 1900 записа с програмируем интервал на запис",
+          "Експорт на записите на включената SD карта от 1 GB",
+          "Вградена акумулаторна батерия за до 48 часа непрекъсната работа",
+          "Преносим или за стенен монтаж, кабел на сондата 2 m"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Soil moisture",
+          "Soil temperature",
+          "Soil pH",
+          "Soil conductivity (EC)",
+          "Salinity",
+          "Nitrogen (N)",
+          "Phosphorus (P)",
+          "Potassium (K)"
+        ],
+        "bg": [
+          "Влага на почвата",
+          "Температура на почвата",
+          "pH на почвата",
+          "Проводимост на почвата (EC)",
+          "Соленост",
+          "Азот (N)",
+          "Фосфор (P)",
+          "Калий (K)"
+        ]
+      },
+      "power": {
+        "en": "Built-in 5000 mAh rechargeable lithium battery (up to 48 hours); AC 110/220 V charger",
+        "bg": "Вградена акумулаторна литиева батерия 5000 mAh (до 48 часа); зарядно за 110/220 V AC"
+      },
+      "bgShopUrl": "https://bioevibul.com/6998-cwt-8-in-1-izmervatel-i-registrator-na-8-pochveni-parametri-?utm_source=ekomko.com&utm_medium=directory&utm_campaign=bg_buy"
+    },
+    {
+      "slug": "cwt-soil-npkphcth-s-7-in-1-probe",
+      "name": "CWT-SOIL-NPKPHCTH-S 7-in-1 Soil Probe",
+      "url": "https://store.comwintop.com/products/rs485-4-20ma-soil-temperature-humidity-moisture-conductivity-ec-ph-sensor?variant=43435240358115",
+      "category": "smart-agriculture",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-02",
+      "tagline": {
+        "en": "RS485 soil probe for NPK, pH, conductivity, temperature and moisture",
+        "bg": "RS485 сонда за почвата: NPK, pH, проводимост, температура и влага"
+      },
+      "description": {
+        "en": "The CWT-SOIL-NPKPHCTH-S is a compact 7-in-1 soil probe with an RS485 output that measures nitrogen, phosphorus, potassium, pH, conductivity, temperature and moisture. It is IP68 rated for long-term burial and connects to an RS485 reader, controller or data logger, which is required to read and record its values.",
+        "bg": "CWT-SOIL-NPKPHCTH-S е компактна сонда за почвата 7 в 1 с изход RS485, която измерва азот, фосфор, калий, pH, проводимост, температура и влага. Тя е със защита IP68 за продължително заравяне и се свързва към RS485 четец, контролер или регистратор на данни, който е необходим за отчитане и запис на стойностите."
+      },
+      "tags": {
+        "en": [
+          "Soil probe",
+          "RS485",
+          "NPK",
+          "Precision agriculture",
+          "Irrigation"
+        ],
+        "bg": [
+          "Почвена сонда",
+          "RS485",
+          "NPK",
+          "Прецизно земеделие",
+          "Напояване"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "The CWT-SOIL-NPKPHCTH-S from Comwintop is a soil probe that measures seven parameters: nitrogen (N), phosphorus (P), potassium (K), pH, conductivity (EC), temperature and moisture. It has a compact design, a stainless steel probe and an RS485 output.",
+          "The probe has no display or memory of its own. To read, display or log the measurements, it must be connected to a separate RS485 reader, controller, display or data logger, such as a Modbus-capable logger or the Comwintop 4.3\" HMI touch screen, which the manufacturer lists as compatible with the NPKPHCTH-S probe.",
+          "It is powered by 4.5–30 V DC with a maximum consumption of 0.5 W at 24 V DC. The IP68 protection allows long-term immersion, and the probe is corrosion-resistant and designed for long-term burial in the soil. The default cable length is 2 m and can be customised. Comwintop notes that electronic NPK measurement shows only the trend of NPK changes, so those readings should be treated as a reference."
+        ],
+        "bg": [
+          "CWT-SOIL-NPKPHCTH-S на Comwintop е почвена сонда, която измерва седем параметъра: азот (N), фосфор (P), калий (K), pH, проводимост (EC), температура и влага. Тя е с компактен дизайн, сонда от неръждаема стомана и изход RS485.",
+          "Сондата няма собствен дисплей и памет. За да се отчитат, показват или записват измерванията, тя трябва да се свърже към отделен RS485 четец, контролер, дисплей или регистратор на данни, например регистратор с поддръжка на Modbus или 4,3\" сензорния HMI екран на Comwintop, който производителят посочва като съвместим със сондата NPKPHCTH-S.",
+          "Захранва се с 4,5–30 V DC, а максималната консумация е 0,5 W при 24 V DC. Защитата IP68 позволява продължително потапяне, а сондата е устойчива на корозия и е предназначена за дългосрочно заравяне в почвата. Стандартната дължина на кабела е 2 m и може да се промени по заявка. Comwintop отбелязва, че електронното измерване на NPK показва само тенденцията на промяна, затова тези показания трябва да се приемат като ориентировъчни."
+        ]
+      },
+      "features": {
+        "en": [
+          "Seven soil parameters: NPK, pH, conductivity, temperature and moisture",
+          "RS485 output for connection to readers, controllers and loggers",
+          "Requires a separate RS485 reader or data logger",
+          "IP68 protection, suitable for long-term burial",
+          "Power supply 4.5–30 V DC, maximum 0.5 W at 24 V DC",
+          "2 m cable by default, customisable"
+        ],
+        "bg": [
+          "Седем почвени параметъра: NPK, pH, проводимост, температура и влага",
+          "Изход RS485 за свързване към четци, контролери и регистратори",
+          "Изисква отделен RS485 четец или регистратор на данни",
+          "Защита IP68, подходяща за продължително заравяне",
+          "Захранване 4,5–30 V DC, максимум 0,5 W при 24 V DC",
+          "Кабел 2 m стандартно, с възможност за друга дължина"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Nitrogen (N)",
+          "Phosphorus (P)",
+          "Potassium (K)",
+          "Soil pH",
+          "Soil conductivity (EC)",
+          "Soil temperature",
+          "Soil moisture"
+        ],
+        "bg": [
+          "Азот (N)",
+          "Фосфор (P)",
+          "Калий (K)",
+          "pH на почвата",
+          "Проводимост на почвата (EC)",
+          "Температура на почвата",
+          "Влага на почвата"
+        ]
+      },
+      "connectivity": [
+        "RS485"
+      ],
+      "power": {
+        "en": "4.5–30 V DC from the connected reader or logger",
+        "bg": "4,5–30 V DC от свързания четец или регистратор"
+      },
+      "bgShopUrl": "https://bioevibul.com/9472-cwt-soil-npkphcth-s-sonda-za-pochvata-7-v-1-?utm_source=ekomko.com&utm_medium=directory&utm_campaign=bg_buy"
+    },
+    {
+      "slug": "cwt-leaf-th-s",
+      "name": "CWT-LEAF-TH-S Leaf Temperature & Wetness Sensor",
+      "url": "https://store.comwintop.com/products/outdoor-leaf-surface-temperature-and-humidity-moisture-sensor-transmitter-with-rs485-4-20ma-0-5v-output?variant=43702719217891",
+      "category": "smart-agriculture",
+      "audience": "b2b",
+      "pricing": "paid",
+      "aiPowered": false,
+      "type": "hardware",
+      "isFeatured": false,
+      "isSponsored": false,
+      "affiliateUrl": "",
+      "addedAt": "2027-01-02",
+      "tagline": {
+        "en": "RS485 Modbus sensor that imitates a leaf to measure leaf temperature and surface wetness",
+        "bg": "RS485 Modbus сензор, който имитира листо и измерва температурата и мокротата на листната повърхност"
+      },
+      "description": {
+        "en": "CWT-LEAF-TH-S imitates the surface of a leaf and measures leaf temperature and surface moisture, detecting even traces of dew, fog or frost. With an RS485 Modbus RTU output and IP67 protection, it supports disease-risk monitoring and smarter spraying in orchards, vineyards and greenhouses when connected to an RS485 reader or data logger.",
+        "bg": "CWT-LEAF-TH-S имитира повърхността на листо и измерва температурата и повърхностната влага на листата, като засича дори следи от роса, мъгла или скреж. С изход RS485 Modbus RTU и защита IP67 той подпомага следенето на риска от болести и по-прецизното пръскане в овощни градини, лозя и оранжерии, когато е свързан към RS485 четец или регистратор на данни."
+      },
+      "tags": {
+        "en": [
+          "Leaf wetness",
+          "Leaf temperature",
+          "RS485 Modbus",
+          "Plant protection",
+          "Greenhouses"
+        ],
+        "bg": [
+          "Мокрота на листата",
+          "Температура на листата",
+          "RS485 Modbus",
+          "Растителна защита",
+          "Оранжерии"
+        ]
+      },
+      "fullDescription": {
+        "en": [
+          "CWT-LEAF-TH-S from Comwintop is an outdoor sensor shaped like a leaf. It measures the temperature of the leaf surface with a thermistor and detects surface moisture through changes in the dielectric constant, so it can register even small traces of moisture left on the leaf. The combination of leaf temperature and how long leaves stay wet is used to assess the risk of fungal and bacterial plant diseases.",
+          "The sensor has an RS485 output using the Modbus RTU protocol. It has no display or memory of its own, so it must be connected to a separate RS485 Modbus reader, controller or data logger to read and record its values.",
+          "It is powered by 10–30 V DC, with a maximum consumption of 0.75 W at 12 V DC, and has IP67 protection with black flame-retardant epoxy resin sealing. The measurement range is −40 °C to +60 °C and 0–100% RH, with accuracy of ±0.5 °C and ±5% RH at 25 °C. The cable is 2 m long. For representative results, the sensor is mounted inside the canopy at a slight angle."
+        ],
+        "bg": [
+          "CWT-LEAF-TH-S на Comwintop е сензор за открито с форма на листо. Той измерва температурата на листната повърхност с термистор и засича повърхностната влага чрез промени в диелектричната константа, така че може да регистрира дори малки следи от влага по листата. Комбинацията от температурата на листата и продължителността на намокрянето им се използва за оценка на риска от гъбични и бактериални болести по растенията.",
+          "Сензорът е с изход RS485 и протокол Modbus RTU. Той няма собствен дисплей и памет, затова трябва да се свърже към отделен RS485 Modbus четец, контролер или регистратор на данни, за да се отчитат и записват стойностите му.",
+          "Захранва се с 10–30 V DC, максималната консумация е 0,75 W при 12 V DC, а защитата е IP67 с уплътняване от черна огнеупорна епоксидна смола. Обхватът на измерване е от −40 °C до +60 °C и от 0 до 100% RH, с точност ±0,5 °C и ±5% RH при 25 °C. Кабелът е с дължина 2 m. За представителни резултати сензорът се монтира вътре в короната под лек наклон."
+        ]
+      },
+      "features": {
+        "en": [
+          "Measures leaf surface temperature and leaf wetness with one sensor",
+          "Leaf-shaped design that simulates a real leaf surface",
+          "Detects traces of dew, fog or frost",
+          "RS485 output with Modbus RTU protocol",
+          "Requires a separate RS485 Modbus reader or data logger",
+          "IP67 protection with epoxy resin sealing, 2 m cable"
+        ],
+        "bg": [
+          "Измерва температурата на листната повърхност и мокротата на листата с един сензор",
+          "Форма на листо, която имитира истинска листна повърхност",
+          "Засича следи от роса, мъгла или скреж",
+          "Изход RS485 с протокол Modbus RTU",
+          "Изисква отделен RS485 Modbus четец или регистратор на данни",
+          "Защита IP67 с уплътняване от епоксидна смола, кабел 2 m"
+        ]
+      },
+      "measures": {
+        "en": [
+          "Leaf surface temperature",
+          "Leaf surface moisture (wetness)"
+        ],
+        "bg": [
+          "Температура на листната повърхност",
+          "Мокрота на листната повърхност"
+        ]
+      },
+      "connectivity": [
+        "RS485 (Modbus RTU)"
+      ],
+      "power": {
+        "en": "10–30 V DC from the connected reader or logger",
+        "bg": "10–30 V DC от свързания четец или регистратор"
+      },
+      "bgShopUrl": "https://bioevibul.com/10734-cwt-leaf-th-s-senzor-za-temperatura-i-mokrota-na-listnata-masa-%28rs485-modbus%29-?utm_source=ekomko.com&utm_medium=directory&utm_campaign=bg_buy"
     }
   ]
 }

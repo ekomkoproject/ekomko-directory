@@ -27,7 +27,8 @@ function hostname(url: string) {
   }
 }
 
-export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Locale }) {
+export default function ToolDetail({ tool, locale, bgShopUrl }: { tool: Tool; locale: Locale; bgShopUrl?: string }) {
+  const showBgShop = locale === "bg" && Boolean(bgShopUrl);
   const t = getDictionary(locale);
   const category = getCategoryById(tool.category);
   const home = localePath(locale);
@@ -226,6 +227,26 @@ export default function ToolDetail({ tool, locale }: { tool: Tool; locale: Local
                   </svg>
                 </a>
                 <p className="mt-2 text-xs text-gray-500">{hostname(tool.url)}</p>
+                {showBgShop && bgShopUrl && (
+                  <div className="mt-4">
+                    <a
+                      href={bgShopUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-lg border-2 border-forest-900 bg-white px-5 py-3 text-sm font-semibold text-forest-900 transition-colors hover:bg-forest-900 hover:text-white"
+                    >
+                      Купи в България
+                      <span className="sr-only">
+                        {" "}
+                        — {tool.name} в bioevibul.com ({t.opensNewTab})
+                      </span>
+                      <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                        <path d="M7 17 17 7M9 7h8v8" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </a>
+                    <p className="mt-2 max-w-xs text-xs text-gray-500">Магазин на Биоевибул ЕООД – оператор на ekomko.com</p>
+                  </div>
+                )}
               </div>
             </div>
           </div>

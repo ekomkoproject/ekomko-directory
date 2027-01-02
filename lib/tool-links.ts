@@ -46,6 +46,15 @@ export function validateToolFields(data: unknown): void {
     }
     const tool = entry as Record<string, unknown>;
     const label = typeof tool.slug === "string" ? tool.slug : "tools[" + index + "]";
+    if ("bgShopUrl" in tool) {
+      let valid = false;
+      try {
+        valid = typeof tool.bgShopUrl === "string" && ["http:", "https:"].includes(new URL(tool.bgShopUrl).protocol);
+      } catch {
+        valid = false;
+      }
+      if (!valid) throw new Error("data/tools.json: " + label + ".bgShopUrl must be an absolute HTTP or HTTPS URL.");
+    }
     if ("affiliateUrl" in tool && typeof tool.affiliateUrl !== "string") {
       throw new Error("data/tools.json: " + label + ".affiliateUrl must be a string.");
     }

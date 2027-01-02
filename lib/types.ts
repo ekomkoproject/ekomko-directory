@@ -52,6 +52,11 @@ export interface Tool {
   connectivity?: string[];
   /** Hardware only: power source, localized, e.g. "Battery" / "Батерия". */
   power?: Localized;
+  /**
+   * Optional Bioevibul product page for the "Купи в България" button.
+   * Rendered only on the Bulgarian listing page (/bg/tool/<slug>); never shown on English pages.
+   */
+  bgShopUrl?: string;
   /** Hardware only: indicative price range, e.g. "€150–250". Include only if verified. */
   priceRange?: string;
   /** Services only. The subgroup is the listing's travel category (eco-stays, green-transport-rentals, responsible-travel, host-tools). */

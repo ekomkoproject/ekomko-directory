@@ -12,6 +12,8 @@ const database: ToolsDatabase = {
   tools: source.tools.map((tool) => {
     const publicTool = { ...tool };
     delete publicTool.affiliateProgram;
+    // The Bioevibul shop link is only for Bulgarian listing pages; keep it out of lists sent to the browser.
+    delete publicTool.bgShopUrl;
     return publicTool;
   }),
 };
@@ -49,6 +51,12 @@ export function getCategoriesForTools(tools: readonly Tool[]): Category[] {
 
 export function getToolBySlug(slug: string): Tool | undefined {
   return database.tools.find((tool) => tool.slug === slug);
+}
+
+/** Bioevibul shop URL for the Bulgarian "Купи в България" button, if the listing has one. */
+export function getBgShopUrl(slug: string): string | undefined {
+  const url = source.tools.find((tool) => tool.slug === slug)?.bgShopUrl;
+  return typeof url === "string" && url.trim() !== "" ? url : undefined;
 }
 
 export function getCategoryById(id: string): Category | undefined {
